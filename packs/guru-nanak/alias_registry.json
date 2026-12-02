@@ -51,6 +51,11 @@
           "a": "alah",
           "lang": "pa",
           "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
         }
       ],
       "id": "m1:concept/allah",
@@ -450,6 +455,23 @@
     {
       "aliases": [
         {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m1:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
           "a": "har",
           "lang": "pa",
           "t": "inflected"
@@ -534,6 +556,23 @@
       "id": "m1:concept/ik-oankaar",
       "kind": "concept",
       "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m1:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
     },
     {
       "aliases": [
@@ -1722,6 +1761,18 @@
       "label": "Mahes"
     },
     {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m1:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
       "aliases": [],
       "id": "m1:person/naarad",
       "kind": "person",
@@ -1820,6 +1871,28 @@
       "id": "m1:place/lankaa",
       "kind": "place",
       "label": "Lankaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "makai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "make",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m1:place/makaa",
+      "kind": "place",
+      "label": "Makaa"
     },
     {
       "aliases": [

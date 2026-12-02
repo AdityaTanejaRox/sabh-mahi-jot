@@ -1,0 +1,172 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [],
+      "id": "bahu:concept/fanaa",
+      "kind": "concept",
+      "label": "Fanaa"
+    },
+    {
+      "aliases": [],
+      "id": "bahu:concept/ghazals",
+      "kind": "concept",
+      "label": "Ghazals"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "khudaaee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "khudaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/khudaa",
+      "kind": "concept",
+      "label": "Khudaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "murshad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "murshid",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/murshid",
+      "kind": "concept",
+      "label": "Murshid (the Guide)"
+    },
+    {
+      "aliases": [],
+      "id": "bahu:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jikar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "zikar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:concept/zikr",
+      "kind": "concept",
+      "label": "Zikr (Remembrance)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mansoor",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:person/mansur",
+      "kind": "person",
+      "label": "Mansur al-Hallaj"
+    },
+    {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "bahu:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
+      "aliases": [],
+      "id": "bahu:person/sultan-bahu",
+      "kind": "person",
+      "label": "Sultan Bahu"
+    }
+  ]
+}

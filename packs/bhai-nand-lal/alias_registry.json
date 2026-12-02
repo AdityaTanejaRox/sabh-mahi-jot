@@ -1,0 +1,668 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dargaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargaho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/dargah",
+      "kind": "concept",
+      "label": "Dargah"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/divan-e-goya-ghazals",
+      "kind": "concept",
+      "label": "Divan-e Goya · Ghazals"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/divan-e-goya-rubaiyia",
+      "kind": "concept",
+      "label": "Divan-e Goya · Rubaiyia"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-eighth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Eighth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-fifth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Fifth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-first-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · First Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-fourth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Fourth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-ninth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Ninth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-second-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Second Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-seventh-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Seventh Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-sixth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Sixth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-tenth-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Tenth Patishahi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/ganj-nama-third-patishahi",
+      "kind": "concept",
+      "label": "Ganj Nama · Third Patishahi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gobid",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govind",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/gobind",
+      "kind": "concept",
+      "label": "Gobind"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "har",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hare",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "haree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "harihaan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/hari",
+      "kind": "concept",
+      "label": "Hari"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hukmah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukme",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/hukam",
+      "kind": "concept",
+      "label": "Hukam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ekankaar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "oankaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/ik-oankaar",
+      "kind": "concept",
+      "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jotee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/jot",
+      "kind": "concept",
+      "label": "Jot"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/jot-bigas-farsi",
+      "kind": "concept",
+      "label": "Jot Bigas · Farsi"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/kaal",
+      "kind": "concept",
+      "label": "Kaal"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/kaam",
+      "kind": "concept",
+      "label": "Kaam"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/karam",
+      "kind": "concept",
+      "label": "Karam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kartaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaaro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "karte",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/kartaar",
+      "kind": "concept",
+      "label": "Kartaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manooaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/man",
+      "kind": "concept",
+      "label": "Man"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naanu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naau",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naavai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/naam",
+      "kind": "concept",
+      "label": "Naam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "niranjnah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjnai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjno",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/niranjan",
+      "kind": "concept",
+      "label": "Niranjan"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameeaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/raam",
+      "kind": "concept",
+      "label": "Raam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sangtah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sangtai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sangto",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satsangat",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/sangat",
+      "kind": "concept",
+      "label": "Sangat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satgur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/satguru",
+      "kind": "concept",
+      "label": "Satguru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "vaah guroo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "vaahguroo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "vaahiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/vaahiguru",
+      "kind": "concept",
+      "label": "Vaahiguru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:concept/zindagi-nama",
+      "kind": "concept",
+      "label": "Zindagi Nama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "amradaas",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:person/amardas",
+      "kind": "person",
+      "label": "Guru Amardas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "angad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:person/angad",
+      "kind": "person",
+      "label": "Guru Angad"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:person/gorakh",
+      "kind": "person",
+      "label": "Gorakh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mansoor",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:person/mansur",
+      "kind": "person",
+      "label": "Mansur al-Hallaj"
+    },
+    {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
+      "aliases": [],
+      "id": "nandlal:person/nand-lal",
+      "kind": "person",
+      "label": "Nand Lal"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamdaas",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:person/ramdas",
+      "kind": "person",
+      "label": "Guru Ramdas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gang",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:place/gangaa",
+      "kind": "place",
+      "label": "Gangaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "makai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "make",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "nandlal:place/makaa",
+      "kind": "place",
+      "label": "Makaa"
+    }
+  ]
+}

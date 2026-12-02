@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Ganjoor (ganjoor.net) public data export, Persian text",
+      "id": "attar",
+      "levels": [
+        "section",
+        "poem",
+        "line"
+      ],
+      "passages": "corpus/attar",
+      "sources": [
+        "src:ganjoor"
+      ],
+      "structure": "corpus/attar.structure.json",
+      "title": "Fariduddin Attar"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (section · poem · line)",
+      "L2 authorship and sections",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings"
+  },
+  "id": "attar",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Classical Persian text (public domain); Ganjoor's export states no licence; attributed to Ganjoor"
+  },
+  "slug": "fariduddin-attar",
+  "sources": [
+    {
+      "id": "src:ganjoor",
+      "lang": "fa",
+      "licence": "Classical Persian text (public domain); Ganjoor's export states no licence; attributed to Ganjoor",
+      "notes": "Original text only; the source's translations and summaries are not used. Each line is one couplet, its two half-lines joined by ' / '.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "320f9c3b2e2f9b9c1ad98ccf3d0c02920c838b41aa851ea817fabd4d8331d7f9",
+      "title": "Ganjoor (ganjoor.net) public data export, Persian text",
+      "url": "https://github.com/ganjoor/ganjoor-data"
+    }
+  ],
+  "thesis": "The Conference of the Birds: thirty birds cross seven valleys to find the Simurgh and find themselves.",
+  "title": {
+    "en": "Fariduddin Attar",
+    "iast": "Attar",
+    "sa": "فریدالدین عطار"
+  },
+  "tradition": "sufi",
+  "ui": {
+    "accent": "#8fbf8f",
+    "accent_light": "#8fbf8f",
+    "order": 20,
+    "short": "Attar"
+  },
+  "version": "2026-12-02"
+}

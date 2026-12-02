@@ -21,9 +21,9 @@
   },
   "corpus": "namdev",
   "levels": [
-    "raag",
+    "section",
     "ang",
-    "pankti"
+    "line"
   ],
   "sections": [],
   "units": [

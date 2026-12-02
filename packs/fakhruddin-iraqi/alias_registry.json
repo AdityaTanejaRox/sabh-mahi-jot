@@ -1,0 +1,248 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/divan-ghazals",
+      "kind": "concept",
+      "label": "Divan · Ghazals"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/divan-qasidas",
+      "kind": "concept",
+      "label": "Divan · Qasidas"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/divan-rubaiyat",
+      "kind": "concept",
+      "label": "Divan · Rubaiyat"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/fanaa",
+      "kind": "concept",
+      "label": "Fanaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "khudaaee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "khudaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/khudaa",
+      "kind": "concept",
+      "label": "Khudaa"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/lama-at",
+      "kind": "concept",
+      "label": "Lama'at"
+    },
+    {
+      "aliases": [
+        {
+          "a": "murshad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "murshid",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/murshid",
+      "kind": "concept",
+      "label": "Murshid (the Guide)"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:concept/ushshaq-nama",
+      "kind": "concept",
+      "label": "Ushshaq-nama"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jikar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "zikar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:concept/zikr",
+      "kind": "concept",
+      "label": "Zikr (Remembrance)"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:person/attar",
+      "kind": "person",
+      "label": "Attar"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:person/fakhruddin-iraqi",
+      "kind": "person",
+      "label": "Fakhruddin Iraqi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "eesaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:person/isa",
+      "kind": "person",
+      "label": "Isa (Jesus)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muhanmad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:person/muhammad",
+      "kind": "person",
+      "label": "Prophet Muhammad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:person/sanai",
+      "kind": "person",
+      "label": "Sanai"
+    },
+    {
+      "aliases": [],
+      "id": "iraqi:person/shams-tabrizi",
+      "kind": "person",
+      "label": "Shams Tabrizi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "makai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "make",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "iraqi:place/makaa",
+      "kind": "place",
+      "label": "Makaa"
+    }
+  ]
+}

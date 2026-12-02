@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Dasam Granth (Gurmukhi), Shabad OS database",
+      "id": "m10",
+      "levels": [
+        "section",
+        "ang",
+        "line"
+      ],
+      "passages": "corpus/m10",
+      "sources": [
+        "src:dasam-shabados"
+      ],
+      "structure": "corpus/m10.structure.json",
+      "title": "Guru Gobind Singh Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (section · ang · line)",
+      "L2 authorship and sections",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings"
+  },
+  "id": "m10",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "MIT (Shabad OS database)"
+  },
+  "slug": "guru-gobind-singh",
+  "sources": [
+    {
+      "id": "src:dasam-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database)",
+      "notes": "Original text only; the source's translations and summaries are not used. Vishraam marks removed for display; romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "6101200ad1e6317957b016eb8ca1f95d7e2888e3feecfaa87caacc7e74e7380e",
+      "title": "Sri Dasam Granth (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The tenth Guru, as gathered in the Dasam Granth: Jaap, Akal Ustat, the Zafarnama. Which compositions are his own is debated among Sikh scholars; this follows the Shabad OS edition.",
+  "title": {
+    "en": "Guru Gobind Singh Ji",
+    "iast": "Dasam Granth",
+    "sa": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#e0a85a",
+    "accent_light": "#e0a85a",
+    "order": 15,
+    "short": "Dasam Granth"
+  },
+  "version": "2026-12-02"
+}

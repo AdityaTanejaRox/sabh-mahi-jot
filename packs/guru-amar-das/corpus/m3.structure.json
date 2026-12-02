@@ -24,9 +24,9 @@
   },
   "corpus": "m3",
   "levels": [
-    "raag",
+    "section",
     "ang",
-    "pankti"
+    "line"
   ],
   "sections": [],
   "units": [

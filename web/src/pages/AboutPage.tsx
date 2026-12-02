@@ -25,8 +25,9 @@ export default function AboutPage() {
           <Reveal className="ab-role">About · ਸਭ ਮਹਿ ਜੋਤਿ</Reveal>
           <Reveal as="h1" className="ab-name" delay={1}>Sabh Mahi Jot</Reveal>
           <Reveal as="p" className="ab-bio" delay={2}>
-            A living map of the Sri Guru Granth Sahib: every one of its {lines ? fmt(lines) : "60,000"} lines in Gurmukhi, read
-            ang by ang, with the voices who sang them, the raags they sang in, and the ideas that run from one bani to the next.
+            A living map of the Sri Guru Granth Sahib and the saints who sang of the same Light: the Dasam Granth, Bhai Gurdas and
+            Bhai Nand Lal, and the Sufi masters Rumi, Iraqi, Attar and Sultan Bahu. {lines ? fmt(lines) : "Over 200,000"} lines in their
+            own script, with the voices who sang them, the raags and works they sang in, and the ideas that run between them.
             Every link on the map names the line of Gurbani it stands on, so you can always go back to the Guru’s own words.
           </Reveal>
           <Reveal as="p" className="ab-bio" delay={3}>
@@ -70,6 +71,10 @@ export default function AboutPage() {
         <dl className="ab-ledger">
           <div><dt>Gurbani</dt><dd>Sri Guru Granth Sahib, standard 1,430-ang pagination, Gurmukhi from the Shabad OS database (MIT).
             Its translations are not used.</dd></div>
+          <div><dt>Dasam Granth, Bhai Gurdas, Bhai Nand Lal</dt><dd>Gurmukhi from the Shabad OS database (MIT). Which parts of
+            the Dasam Granth are Guru Gobind Singh's own is debated; this follows the Shabad OS edition.</dd></div>
+          <div><dt>Rumi, Iraqi, Attar, Sultan Bahu</dt><dd>Persian text from Ganjoor's public data export (ganjoor.net). Classical
+            texts; Ganjoor states no licence for the export, so it is credited here.</dd></div>
           <div><dt>Software</dt><dd>Viśvarūpa by Himanshu Mohanty and contributors (MIT), adapted for Gurbani.</dd></div>
           <div className="ab-lic"><dt>Licences</dt><dd>Code MIT · Graph data and study renderings CC BY 4.0</dd></div>
         </dl>

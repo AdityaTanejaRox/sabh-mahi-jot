@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Vaaran and Kabitt Savaiye of Bhai Gurdas, Shabad OS database",
+      "id": "gurdas",
+      "levels": [
+        "section",
+        "part",
+        "line"
+      ],
+      "passages": "corpus/gurdas",
+      "sources": [
+        "src:gurdas-shabados"
+      ],
+      "structure": "corpus/gurdas.structure.json",
+      "title": "Bhai Gurdas Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (section · part · line)",
+      "L2 authorship and sections",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings"
+  },
+  "id": "gurdas",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "MIT (Shabad OS database)"
+  },
+  "slug": "bhai-gurdas",
+  "sources": [
+    {
+      "id": "src:gurdas-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database)",
+      "notes": "Original text only; the source's translations and summaries are not used. Vishraam marks removed for display; romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "a5740ac05065d2c17f6e2390e4c4d07591088b77266f7774a1f30fa7b1d64a01",
+      "title": "Vaaran and Kabitt Savaiye of Bhai Gurdas, Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The scribe of the first Granth: his Vaaran, called the key to Gurbani, and his Kabitt Savaiye.",
+  "title": {
+    "en": "Bhai Gurdas Ji",
+    "iast": "Bhai Gurdas",
+    "sa": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#c98c7a",
+    "accent_light": "#c98c7a",
+    "order": 16,
+    "short": "Bhai Gurdas"
+  },
+  "version": "2026-12-02"
+}

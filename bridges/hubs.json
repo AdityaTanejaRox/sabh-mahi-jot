@@ -10,8 +10,10 @@
       "label": "Ahankaar",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -29,8 +31,10 @@
       "label": "Akaal Purakh",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m4",
         "m5",
         "m9"
@@ -45,12 +49,18 @@
       "label": "Allah",
       "origin": "auto-cross-text",
       "packs": [
+        "attar",
+        "bahu",
         "farid",
+        "iraqi",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m5",
-        "namdev"
+        "namdev",
+        "nandlal",
+        "rumi"
       ]
     },
     {
@@ -64,8 +74,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -86,8 +98,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -105,8 +119,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -126,8 +142,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -148,8 +166,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -169,8 +189,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhagat",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -189,11 +211,13 @@
       "origin": "auto-cross-text",
       "packs": [
         "farid",
+        "gurdas",
         "kabir",
         "m1",
         "m3",
         "m4",
         "m5",
+        "nandlal",
         "sikh"
       ]
     },
@@ -209,8 +233,10 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -232,8 +258,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -250,10 +278,26 @@
       "label": "Doojaa Bhaau",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "m1",
         "m3",
         "m4",
         "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/fanaa",
+      "keys": [
+        "Fanaa"
+      ],
+      "kind": "concept",
+      "label": "Fanaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "iraqi",
+        "rumi"
       ]
     },
     {
@@ -267,8 +311,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -289,13 +335,16 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas"
       ]
     },
@@ -311,6 +360,7 @@
         "bhagat",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -330,8 +380,10 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -355,6 +407,7 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
         "m2",
@@ -373,9 +426,31 @@
       "label": "Halemi",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
         "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/haq",
+      "keys": [
+        "Haq"
+      ],
+      "kind": "concept",
+      "label": "Haq",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "gurdas",
+        "iraqi",
+        "kabir",
+        "m1",
+        "m10",
+        "m5",
+        "nandlal",
+        "rumi"
       ]
     },
     {
@@ -389,14 +464,17 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -413,8 +491,10 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -434,13 +514,16 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
-        "namdev"
+        "namdev",
+        "nandlal"
       ]
     },
     {
@@ -455,17 +538,39 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "raagmala",
         "ravidas",
         "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/ishq",
+      "keys": [
+        "Ishq"
+      ],
+      "kind": "concept",
+      "label": "Ishq",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "farid",
+        "gurdas",
+        "iraqi",
+        "m1",
+        "m10",
+        "rumi"
       ]
     },
     {
@@ -479,8 +584,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -488,6 +595,19 @@
         "namdev",
         "ravidas",
         "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/jap",
+      "keys": [
+        "Jap"
+      ],
+      "kind": "concept",
+      "label": "Jap",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m10"
       ]
     },
     {
@@ -501,14 +621,17 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -524,13 +647,16 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -546,13 +672,16 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -568,14 +697,17 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas"
       ]
     },
@@ -590,14 +722,17 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -611,11 +746,17 @@
       "label": "Khudaa",
       "origin": "auto-cross-text",
       "packs": [
+        "attar",
+        "bahu",
         "farid",
+        "gurdas",
+        "iraqi",
         "kabir",
         "m1",
+        "m10",
         "m5",
-        "namdev"
+        "namdev",
+        "rumi"
       ]
     },
     {
@@ -629,8 +770,10 @@
       "packs": [
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -652,8 +795,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -674,8 +819,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -693,7 +840,9 @@
       "label": "Maadho",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "m9",
@@ -712,8 +861,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -735,14 +886,17 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -756,7 +910,9 @@
       "label": "Manmukh",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -775,8 +931,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -797,8 +955,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -817,14 +977,31 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
         "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/murshid",
+      "keys": [
+        "Murshid"
+      ],
+      "kind": "concept",
+      "label": "Murshid",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "iraqi",
+        "rumi"
       ]
     },
     {
@@ -839,14 +1016,17 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
         "sikh"
       ]
@@ -862,8 +1042,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -883,8 +1065,10 @@
       "packs": [
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -904,15 +1088,39 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/noor",
+      "keys": [
+        "Noor"
+      ],
+      "kind": "concept",
+      "label": "Noor",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "gurdas",
+        "iraqi",
+        "kabir",
+        "m10",
+        "m5",
+        "nandlal",
+        "rumi",
         "sikh"
       ]
     },
@@ -928,8 +1136,10 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -951,8 +1161,10 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -1470,13 +1682,16 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "raagmala",
         "ravidas",
         "sikh"
@@ -1494,6 +1709,7 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
         "m4",
@@ -1514,8 +1730,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -1535,8 +1753,10 @@
       "packs": [
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -1558,8 +1778,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -1634,13 +1856,16 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "ravidas"
       ]
     },
@@ -1654,8 +1879,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5"
@@ -1673,14 +1900,17 @@
         "bhagat",
         "bhatt",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev",
+        "nandlal",
         "raagmala",
         "ravidas",
         "sikh"
@@ -1697,8 +1927,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m2",
         "m3",
         "m4",
@@ -1720,8 +1952,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -1800,8 +2034,10 @@
       "label": "Thaakur",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -1820,10 +2056,26 @@
       "label": "Trai Gun",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "m1",
         "m3",
         "m4",
         "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/vaahiguru",
+      "keys": [
+        "Vaahiguru"
+      ],
+      "kind": "concept",
+      "label": "Vaahiguru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "gurdas",
+        "m10",
+        "nandlal"
       ]
     },
     {
@@ -1835,9 +2087,44 @@
       "label": "Vismaad",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "m1",
         "m3",
         "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/yaar",
+      "keys": [
+        "Yaar"
+      ],
+      "kind": "concept",
+      "label": "Yaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "gurdas",
+        "iraqi",
+        "m10",
+        "m5",
+        "nandlal",
+        "rumi"
+      ]
+    },
+    {
+      "id": "canon:concept/zikr",
+      "keys": [
+        "Zikr"
+      ],
+      "kind": "concept",
+      "label": "Zikr",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "iraqi",
+        "rumi"
       ]
     },
     {
@@ -1849,12 +2136,28 @@
       "label": "Ajaamal",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "m9",
         "namdev",
         "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/attar",
+      "keys": [
+        "Attar"
+      ],
+      "kind": "person",
+      "label": "Attar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "iraqi",
+        "rumi"
       ]
     },
     {
@@ -1866,6 +2169,8 @@
       "label": "Baalmeek",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
+        "m10",
         "m4",
         "m5"
       ]
@@ -1880,6 +2185,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhagat",
+        "gurdas",
+        "m10",
         "m4",
         "m5"
       ]
@@ -1895,6 +2202,7 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m4",
         "m5"
@@ -1910,8 +2218,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -1928,6 +2238,7 @@
       "label": "Bhagat Namdev",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m4",
         "m5",
@@ -1945,6 +2256,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m4",
         "m5",
@@ -1961,6 +2273,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhagat",
+        "gurdas",
         "m1",
         "m4",
         "m5",
@@ -1978,6 +2291,7 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m4",
         "m5",
@@ -1994,8 +2308,10 @@
       "label": "Biaas",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m5",
         "ravidas"
@@ -2011,7 +2327,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "namdev"
@@ -2027,8 +2345,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5"
@@ -2044,8 +2364,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -2062,7 +2384,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "m9",
@@ -2079,6 +2403,8 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
+        "m10",
         "m4",
         "m5",
         "namdev"
@@ -2094,7 +2420,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
+        "m10",
         "m5",
         "m9",
         "namdev"
@@ -2109,10 +2437,13 @@
       "label": "Gorakh",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m4",
-        "m5"
+        "m5",
+        "nandlal"
       ]
     },
     {
@@ -2125,7 +2456,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
-        "m3"
+        "gurdas",
+        "m10",
+        "m3",
+        "nandlal"
       ]
     },
     {
@@ -2138,8 +2472,11 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
+        "m10",
         "m2",
         "m4",
+        "nandlal",
         "sikh"
       ]
     },
@@ -2153,8 +2490,11 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
+        "m10",
         "m4",
         "m5",
+        "nandlal",
         "sikh"
       ]
     },
@@ -2168,8 +2508,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -2186,12 +2528,29 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m5",
         "namdev",
         "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/isa",
+      "keys": [
+        "Isa"
+      ],
+      "kind": "person",
+      "label": "Isa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "iraqi",
+        "m10",
+        "rumi"
       ]
     },
     {
@@ -2204,7 +2563,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "m1",
+        "m10",
         "m4"
       ]
     },
@@ -2218,7 +2579,9 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "m1",
+        "m10",
         "m4",
         "namdev"
       ]
@@ -2234,8 +2597,10 @@
       "packs": [
         "bhagat",
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -2252,12 +2617,50 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/mansur-al-hallaj",
+      "keys": [
+        "Mansur al-Hallaj"
+      ],
+      "kind": "person",
+      "label": "Mansur al-Hallaj",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "nandlal",
+        "rumi"
+      ]
+    },
+    {
+      "id": "canon:person/musa",
+      "keys": [
+        "Musa"
+      ],
+      "kind": "person",
+      "label": "Musa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "bahu",
+        "gurdas",
+        "iraqi",
+        "kabir",
+        "m1",
+        "m4",
+        "m5",
+        "nandlal",
+        "rumi"
       ]
     },
     {
@@ -2270,8 +2673,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
@@ -2289,12 +2694,30 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/prophet-muhammad",
+      "keys": [
+        "Prophet Muhammad"
+      ],
+      "kind": "person",
+      "label": "Prophet Muhammad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "attar",
+        "gurdas",
+        "iraqi",
+        "m10",
+        "rumi"
       ]
     },
     {
@@ -2307,13 +2730,41 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhagat",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "m9",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/sanai",
+      "keys": [
+        "Sanai"
+      ],
+      "kind": "person",
+      "label": "Sanai",
+      "origin": "auto-cross-text",
+      "packs": [
+        "iraqi",
+        "rumi"
+      ]
+    },
+    {
+      "id": "canon:person/shams-tabrizi",
+      "keys": [
+        "Shams Tabrizi"
+      ],
+      "kind": "person",
+      "label": "Shams Tabrizi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "iraqi",
+        "rumi"
       ]
     },
     {
@@ -2326,6 +2777,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "farid",
+        "m10",
         "m3",
         "m5"
       ]
@@ -2340,10 +2792,26 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/sukdev",
+      "keys": [
+        "Sukdev"
+      ],
+      "kind": "person",
+      "label": "Sukdev",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gurdas",
+        "kabir",
+        "m10"
       ]
     },
     {
@@ -2356,11 +2824,26 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5",
         "m9",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/duaarikaa",
+      "keys": [
+        "Duaarikaa"
+      ],
+      "kind": "place",
+      "label": "Duaarikaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gurdas",
+        "m10"
       ]
     },
     {
@@ -2374,6 +2857,7 @@
       "packs": [
         "bhagat",
         "farid",
+        "gurdas",
         "kabir",
         "m1",
         "m3",
@@ -2393,11 +2877,14 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m4",
         "m5",
         "namdev",
+        "nandlal",
         "sikh"
       ]
     },
@@ -2411,8 +2898,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m4",
         "namdev"
       ]
@@ -2426,12 +2915,27 @@
       "label": "Kaasee",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "m3",
         "m4",
         "m5",
         "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/kailaas",
+      "keys": [
+        "Kailaas"
+      ],
+      "kind": "place",
+      "label": "Kailaas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m10",
+        "m3"
       ]
     },
     {
@@ -2443,6 +2947,7 @@
       "label": "Kedaar",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "m4",
         "m5",
         "namdev"
@@ -2458,8 +2963,10 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhagat",
+        "gurdas",
         "kabir",
         "m1",
+        "m10",
         "namdev"
       ]
     },
@@ -2472,8 +2979,15 @@
       "label": "Makaa",
       "origin": "auto-cross-text",
       "packs": [
+        "attar",
+        "gurdas",
+        "iraqi",
         "kabir",
-        "m5"
+        "m1",
+        "m10",
+        "m5",
+        "nandlal",
+        "rumi"
       ]
     },
     {
@@ -2486,7 +3000,22 @@
       "origin": "auto-cross-text",
       "packs": [
         "bhatt",
+        "gurdas",
+        "m10",
         "m5"
+      ]
+    },
+    {
+      "id": "canon:place/sach-khand",
+      "keys": [
+        "Sach Khand"
+      ],
+      "kind": "place",
+      "label": "Sach Khand",
+      "origin": "auto-cross-text",
+      "packs": [
+        "gurdas",
+        "m1"
       ]
     },
     {
@@ -2498,7 +3027,9 @@
       "label": "Sumer",
       "origin": "auto-cross-text",
       "packs": [
+        "gurdas",
         "kabir",
+        "m10",
         "m4",
         "m5"
       ]

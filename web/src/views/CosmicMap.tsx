@@ -44,7 +44,8 @@ const PLATE_GAP = 14; // least clearance between two neighbouring plates
 /** Plate centres on a wide ellipse, clockwise from the top, for any number of Banis; the largest plate scale
  *  (≤ 1) at which no two plates come closer than PLATE_GAP and every plate stays inside the canvas. */
 function plateSlots(n: number): { slots: P[]; pw: number; ph: number; scale: number } {
-  for (let s = 1; s >= 0.5; s -= 0.025) {
+  for (let k = 0; k <= 26; k++) {  // integer steps (a float loop could skip its last size): 1 → 0.35
+    const s = 1 - k * 0.025;
     const pw = PW0 * s, ph = PH0 * s;
     const ax = W / 2 - EDGE - pw / 2, ay = H / 2 - EDGE - ph / 2;
     const slots: P[] = Array.from({ length: n }, (_, i) => {
@@ -53,7 +54,7 @@ function plateSlots(n: number): { slots: P[]; pw: number; ph: number; scale: num
     });
     const clear = slots.every((a, i) => slots.every((b, j) => j <= i ||
       Math.abs(a[0] - b[0]) >= pw + PLATE_GAP || Math.abs(a[1] - b[1]) >= ph + PLATE_GAP));
-    if (clear || s <= 0.5) return { slots, pw, ph, scale: s };
+    if (clear || k === 26) return { slots, pw, ph, scale: s };
   }
   return { slots: [], pw: PW0, ph: PH0, scale: 1 };
 }
@@ -540,8 +541,8 @@ export default function CosmicMap({ route }: { route: Route }) {
             </div>
             {data && counts ? (
               <Reveal as="p" className="lede cm-lede" delay={2}>
-                The Guru Granth Sahib gathers many voices into one Granth: six Gurus, fifteen Bhagats of every caste and creed, the
-                Bhatts and the Gursikhs. Around the edge sit those voices ({ordered.map((p, i) => (
+                The Guru Granth Sahib gathers many voices into one Granth, and the saints around it sang of the same Light in Gurmukhi,
+                Braj and Persian. Around the edge sit those voices ({ordered.map((p, i) => (
                   <span key={p.id}>{i ? (i === ordered.length - 1 ? " and " : ", ") : ""}<span className="cm-lede-pk" style={{ "--pk": packColor(p.slug) } as CSSProperties}>{shortTitle(p)}</span></span>
                 ))}); each point inside is an idea, raag, figure or place that more than one of them names, and its lines show which.
                 Every link names the line of Gurbani it comes from: {fmt(counts.entities)} people,

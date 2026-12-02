@@ -499,6 +499,12 @@
       "label": "Niranjan"
     },
     {
+      "aliases": [],
+      "id": "sikh:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
       "aliases": [
         {
           "a": "prabhah",

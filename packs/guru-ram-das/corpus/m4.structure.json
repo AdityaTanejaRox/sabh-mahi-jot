@@ -37,9 +37,9 @@
   },
   "corpus": "m4",
   "levels": [
-    "raag",
+    "section",
     "ang",
-    "pankti"
+    "line"
   ],
   "sections": [],
   "units": [

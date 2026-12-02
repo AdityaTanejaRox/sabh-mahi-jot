@@ -39,6 +39,11 @@
           "a": "alah",
           "lang": "pa",
           "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
         }
       ],
       "id": "namdev:concept/allah",

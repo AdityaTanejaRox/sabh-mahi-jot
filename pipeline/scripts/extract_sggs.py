@@ -26,7 +26,8 @@ def load(kind: str, ident: str):
     return tomllib.loads(p.read_text(encoding="utf-8"))
 
 
-src = load("sources", "SGGS")
+SRC_ID = sys.argv[3] if len(sys.argv) > 3 else "SGGS"
+src = load("sources", SRC_ID)
 authors = {}
 recs = []
 seq = 0
@@ -43,13 +44,13 @@ for si, sec_id in enumerate(src["sections"]):
             authors[a] = ad["name"].get("Latn", a)
         for lid in lg["lines"]:
             ln = load("lines", lid)
-            prim = [c for c in ln.get("content", []) if c.get("type") == "primary" and "page" in c]
+            prim = [c for c in ln.get("content", []) if c.get("type") == "primary"]
             if not prim:
                 continue
             c = prim[0]
             seq += 1
             recs.append({
-                "seq": seq, "ang": c["page"], "line": c.get("line"), "section_idx": si,
+                "seq": seq, "ang": c.get("page"), "line": c.get("line"), "section_idx": si,
                 "section": sec_name, "author": a, "author_latn": authors.get(a, a),
                 "shabad": lg_id, "shabad_seq": shabad_seq, "line_id": lid,
                 "gurmukhi": c["data"], "asset": c["asset"],

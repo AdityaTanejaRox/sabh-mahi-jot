@@ -12,6 +12,11 @@
           "a": "alah",
           "lang": "pa",
           "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
         }
       ],
       "id": "farid:concept/allah",
@@ -122,6 +127,23 @@
       "id": "farid:concept/ik-oankaar",
       "kind": "concept",
       "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
     },
     {
       "aliases": [

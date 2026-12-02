@@ -57,7 +57,59 @@ PACKS = [
      ["SETB", "SNDR"]),
     ("raagmala", "raagmala", "Raagmala", "ਰਾਗਮਾਲਾ", "Raagmala", "#9a9a9a",
      "The closing catalogue of raags and raaginis (authorship debated).", []),
+    ("guru-gobind-singh", "m10", "Guru Gobind Singh Ji", "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ", "Dasam Granth", "#e0a85a",
+     "The tenth Guru, as gathered in the Dasam Granth: Jaap, Akal Ustat, the Zafarnama. Which compositions are his own "
+     "is debated among Sikh scholars; this follows the Shabad OS edition.", ["GGSN"]),
+    ("bhai-gurdas", "gurdas", "Bhai Gurdas Ji", "ਭਾਈ ਗੁਰਦਾਸ ਜੀ", "Bhai Gurdas", "#c98c7a",
+     "The scribe of the first Granth: his Vaaran, called the key to Gurbani, and his Kabitt Savaiye.", ["BGDB", "BGSJ"]),
+    ("bhai-nand-lal", "nandlal", "Bhai Nand Lal Ji", "ਭਾਈ ਨੰਦ ਲਾਲ ਜੀ", "Nand Lal (Goya)", "#86b0c9",
+     "The Persian poet of Guru Gobind Singh's court, Goya: ghazals of longing for the Guru, the Ganj Nama and the "
+     "Zindagi Nama, here in Gurmukhi script.", ["NLGY"]),
+    ("maulana-rumi", "rumi", "Maulana Rumi", "مولانا جلال‌الدین رومی", "Rumi", "#d97a8c",
+     "Maulana Jalaluddin Rumi (Maulana Rum): the Masnavi, the reed's lament of separation, and the Divan of his "
+     "master Shams Tabrizi, sung in Shams's name.", ["RUMI"]),
+    ("fakhruddin-iraqi", "iraqi", "Fakhruddin Iraqi", "فخرالدین عراقی", "Iraqi", "#b98fd6",
+     "The Sufi poet of divine love: the Lama'at (Divine Flashes) and his ghazals of the Beloved seen in every face.",
+     ["IRAQ"]),
+    ("fariduddin-attar", "attar", "Fariduddin Attar", "فریدالدین عطار", "Attar", "#8fbf8f",
+     "The Conference of the Birds: thirty birds cross seven valleys to find the Simurgh and find themselves.",
+     ["ATTR"]),
+    ("sultan-bahu", "bahu", "Sultan Bahu", "سلطان باهو", "Sultan Bahu", "#c7b36b",
+     "The Punjabi Sufi saint of the Qadiri order: his Persian ghazals of the Name (Hu) and the seeker's heart.",
+     ["BAHU"]),
 ]
+
+# Each source file (data/raw/sggs/<file>) and how its lines are addressed:
+#   page  → section.page.n-th line on the page   (Guru Granth Sahib, Dasam Granth: the printed saroop)
+#   group → section.n-th shabad/pauri.line in it  (Bhai Gurdas, Bhai Nand Lal: no page numbers in the source)
+#   given → section.poem.couplet as extracted     (Ganjoor: Rumi, Iraqi, Attar, Bahu)
+SOURCES = [
+    ("sggs.jsonl", "page", "", "src:sggs-shabados"),
+    ("SDGR.jsonl", "page", "", "src:dasam-shabados"),
+    ("VBGJ.jsonl", "group", "", "src:gurdas-shabados"),
+    ("KSBG.jsonl", "group", "", "src:gurdas-shabados"),
+    ("GZNL.jsonl", "group", "Divan-e Goya · ", "src:nandlal-shabados"),
+    ("JBNL.jsonl", "group", "Jot Bigas · ", "src:nandlal-shabados"),
+    ("GJNL.jsonl", "group", "Ganj Nama · ", "src:nandlal-shabados"),
+    ("ZNNL.jsonl", "group", "", "src:nandlal-shabados"),
+    ("rumi.jsonl", "given", "", "src:ganjoor"),
+    ("iraqi.jsonl", "given", "", "src:ganjoor"),
+    ("attar.jsonl", "given", "", "src:ganjoor"),
+    ("bahu.jsonl", "given", "", "src:ganjoor"),
+]
+SOURCE_META = {
+    "src:sggs-shabados": ("Sri Guru Granth Sahib (Gurmukhi), Shabad OS database", "https://github.com/shabados/database",
+                          "MIT (Shabad OS database); Gurbani itself is not copyrighted"),
+    "src:dasam-shabados": ("Sri Dasam Granth (Gurmukhi), Shabad OS database", "https://github.com/shabados/database",
+                           "MIT (Shabad OS database)"),
+    "src:gurdas-shabados": ("Vaaran and Kabitt Savaiye of Bhai Gurdas, Shabad OS database",
+                            "https://github.com/shabados/database", "MIT (Shabad OS database)"),
+    "src:nandlal-shabados": ("Works of Bhai Nand Lal Goya (Gurmukhi script), Shabad OS database",
+                             "https://github.com/shabados/database", "MIT (Shabad OS database)"),
+    "src:ganjoor": ("Ganjoor (ganjoor.net) public data export, Persian text", "https://github.com/ganjoor/ganjoor-data",
+                    "Classical Persian text (public domain); Ganjoor's export states no licence; attributed to Ganjoor"),
+}
+MID_LABEL = {"page": "Ang", "group": "Part", "given": "Poem"}
 
 # ---------------------------------------------------------------------------------------------- romanisation
 _CONS = {
@@ -72,6 +124,29 @@ _NASAL = {"ੰ", "ਂ"}
 _DIGITS = str.maketrans("੦੧੨੩੪੫੬੭੮੯", "0123456789")
 _VISHRAAM = re.compile(r"[;.,]")
 _DECOMP = {"ਸ਼": "ਸ਼", "ਖ਼": "ਖ਼", "ਗ਼": "ਗ਼", "ਜ਼": "ਜ਼", "ਫ਼": "ਫ਼", "ਲ਼": "ਲ਼"}
+
+
+def _is_gurmukhi(s: str) -> bool:
+    return any("\u0a05" <= ch <= "\u0a74" for ch in s)
+
+
+_AR_DIACRITICS = re.compile("[\u064B-\u065F\u0670\u06D6-\u06ED]")
+_AR_PUNCT = re.compile("[\u060C\u061B\u061F\u06D4«»!?.,:;()\\[\\]\"'/]")
+
+
+def norm_persian(s: str) -> str:
+    """Persian match form: diacritics and tatweel dropped, Arabic yeh/kaf unified, ZWNJ joined"""
+    s = _AR_DIACRITICS.sub("", s).replace("\u0640", "").replace("ي", "ی").replace("ك", "ک").replace("ة", "ه")
+    return s.replace("\u200c", "")
+
+
+def _tokens(text: str) -> tuple[list[str], list[str]]:
+    """(match tokens, the same words as written)"""
+    if _is_gurmukhi(text):
+        t = [t for t in clean_gurmukhi(text).split(" ") if t and not re.fullmatch(r"[॥।੦-੯\d]+", t)]
+        return t, t
+    words = [w for w in _AR_PUNCT.sub(" ", text).split() if norm_persian(w)]
+    return [norm_persian(w) for w in words], words
 
 
 def clean_gurmukhi(s: str) -> str:
@@ -187,8 +262,8 @@ GURBANI_LEXICON: list[tuple[str, str, str, str, list[str]]] = [
     ("concept", "naaraaein", "Naaraaein", "name-of-the-divine", ["ਨਾਰਾਇਣ", "ਨਾਰਾਇਨ", "ਨਰਾਇਣ"]),
     ("concept", "niranjan", "Niranjan", "name-of-the-divine", ["ਨਿਰੰਜਨ", "'ਨਿਰੰਜਨੁ'"]),
     ("concept", "vaahiguru", "Vaahiguru", "name-of-the-divine", ["ਵਾਹਿਗੁਰੂ", "'ਵਾਹਗੁਰੂ'", "'ਵਾਹਿ ਗੁਰੂ'"]),
-    ("concept", "allah", "Allah", "name-of-the-divine", ["'ਅਲਹ'", "'ਅਲਾਹ'", "'ਅਲਹੁ'", "'ਅਲਾਹੁ'", "'ਅਲਹਿ'"]),
-    ("concept", "khudaa", "Khudaa", "name-of-the-divine", ["'ਖੁਦਾਇ'", "'ਖੁਦਾਈ'", "'ਖੁਦਾ'"]),
+    ("concept", "allah", "Allah", "name-of-the-divine", ["'ਅਲਹ'", "'ਅਲਾਹ'", "'ਅਲਹੁ'", "'ਅਲਾਹੁ'", "'ਅਲਹਿ'", "'الله'", "'ਅੱਲਾਹ'"]),
+    ("concept", "khudaa", "Khudaa", "name-of-the-divine", ["'ਖੁਦਾਇ'", "'ਖੁਦਾਈ'", "'ਖੁਦਾ'", "'ਖ਼ੁਦਾ'", "'ਖ਼ੁਦਾਇ'", "'خدا'", "'خدای'", "'خداوند'"]),
     ("concept", "maadho", "Maadho", "name-of-the-divine", ["'ਮਾਧੋ'", "'ਮਾਧਉ'", "'ਮਾਧਵੇ'"]),
     ("concept", "muraar", "Muraar", "name-of-the-divine", ["'ਮੁਰਾਰਿ'", "'ਮੁਰਾਰੀ'", "'ਮੁਰਾਰੇ'"]),
     ("concept", "akaal-purakh", "Akaal Purakh", "name-of-the-divine", ["'ਅਕਾਲ ਪੁਰਖ'", "'ਅਕਾਲ ਪੁਰਖੁ'", "'ਅਕਾਲ ਮੂਰਤਿ'"]),
@@ -271,9 +346,24 @@ GURBANI_LEXICON: list[tuple[str, str, str, str, list[str]]] = [
     ("person", "angad", "Guru Angad", "guru", ["'ਅੰਗਦ'", "'ਅੰਗਦੁ'", "'ਅੰਗਦਿ'"]),
     ("person", "amardas", "Guru Amardas", "guru", ["'ਅਮਰਦਾਸ'", "'ਅਮਰਦਾਸੁ'", "'ਅਮਰਦਾਸਿ'"]),
     ("person", "ramdas", "Guru Ramdas", "guru", ["'ਰਾਮਦਾਸ'", "'ਰਾਮਦਾਸੁ'", "'ਰਾਮਦਾਸਿ'"]),
+    # the Sufi voices (Persian), with the same names where Gurbani uses them
+    ("concept", "ishq", "Ishq", "state", ["'عشق'", "'ਇਸ਼ਕ'", "'ਇਸਕ'", "'ਇਸਕੁ'", "'ਇਸ਼ਕਿ'"]),
+    ("concept", "noor", "Noor", "truth", ["'نور'", "'ਨੂਰ'", "'ਨੂਰੁ'", "'ਨੂਰਿ'"]),
+    ("concept", "haq", "Haq", "truth", ["'حق'", "'ਹੱਕ'", "'ਹਕ'", "'ਹਕੁ'"]),
+    ("concept", "fanaa", "Fanaa", "state", ["'فنا'", "'ਫ਼ਨਾ'"]),
+    ("concept", "yaar", "Yaar (the Beloved)", "the-one", ["'یار'", "'ਯਾਰ'", "'ਯਾਰੁ'"]),
+    ("concept", "murshid", "Murshid (the Guide)", "way", ["'مرشد'", "'پیر'", "'ਮੁਰਸ਼ਦ'", "'ਮੁਰਸ਼ਿਦ'"]),
+    ("concept", "zikr", "Zikr (Remembrance)", "way", ["'ذکر'", "'ਜ਼ਿਕਰ'", "'ਜਿਕਰ'"]),
+    ("person", "shams-tabrizi", "Shams Tabrizi", "sufi", ["'شمس تبریز'", "'شمس تبریزی'", "'شمس الدین'", "'شمس‌الدین'", "'شمس دین'"]),
+    ("person", "mansur", "Mansur al-Hallaj", "sufi", ["'منصور'", "'ਮਨਸੂਰ'"]),
+    ("person", "muhammad", "Prophet Muhammad", "prophet", ["'محمد'", "'مصطفی'", "'ਮੁਹੰਮਦ'", "'ਮੁਹੰਮਦਿ'"]),
+    ("person", "musa", "Musa (Moses)", "prophet", ["'موسی'", "'ਮੂਸਾ'"]),
+    ("person", "isa", "Isa (Jesus)", "prophet", ["'عیسی'", "'ਈਸਾ'"]),
+    ("person", "sanai", "Sanai", "sufi", ["'سنایی'", "'سنائی'"]),
+    ("person", "attar", "Attar", "sufi", ["'عطار'"]),
     # places
     ("place", "kaasee", "Kaasee", "pilgrimage", ["'ਕਾਸੀ'", "'ਕਾਂਸੀ'", "'ਬਨਾਰਸਿ'", "'ਬਨਾਰਸੀ'"]),
-    ("place", "makaa", "Makaa", "pilgrimage", ["'ਮਕਾ'", "'ਮਕੇ'", "'ਮਕੈ'"]),
+    ("place", "makaa", "Makaa", "pilgrimage", ["'ਮਕਾ'", "'ਮਕੇ'", "'ਮਕੈ'", "'مکه'", "'کعبه'", "'ਕਾਬਾ'", "'ਕਅਬਾ'"]),
     ("place", "gangaa", "Gangaa", "pilgrimage", ["'ਗੰਗਾ'", "'ਗੰਗ'", "'ਗੰਗੁ'"]),
     ("place", "jamunaa", "Jamunaa", "pilgrimage", ["'ਜਮੁਨਾ'", "'ਜਮੁਨ'"]),
     ("place", "kedaar", "Kedaar", "pilgrimage", ["'ਕੇਦਾਰ'", "'ਕੇਦਾਰੁ'"]),
@@ -309,6 +399,8 @@ def build_lexicon() -> tuple[dict[str, tuple], list[tuple[list[str], tuple]]]:
     multi: list[tuple[list[str], tuple]] = []
     for entry in GURBANI_LEXICON:
         for f in _forms(entry[4]):
+            if not _is_gurmukhi(f):
+                f = norm_persian(f)
             toks = f.split(" ")
             if len(toks) > 1:
                 multi.append((toks, entry))
@@ -317,18 +409,20 @@ def build_lexicon() -> tuple[dict[str, tuple], list[tuple[list[str], tuple]]]:
     return single, multi
 
 
-def tag_line(tokens: list[str], single: dict, multi: list) -> list[tuple[tuple, str]]:
-    """tokens of one cleaned line → [(entry, verbatim matched words)] (one hit per entry per line)"""
+def tag_line(tokens: list[str], single: dict, multi: list, orig: list[str] | None = None) -> list[tuple[tuple, str]]:
+    """tokens of one cleaned line → [(entry, verbatim matched words)] (one hit per entry per line). `orig` holds the
+    words as written when the tokens are normalised (Persian), so the quote stays verbatim."""
+    orig = orig or tokens
     hits: dict[str, tuple[tuple, str]] = {}
-    joined = " " + " ".join(tokens) + " "
     for toks, entry in multi:
-        phrase = " ".join(toks)
-        if f" {phrase} " in joined and entry[1] not in hits:
-            hits[entry[1]] = (entry, phrase)
-    for t in tokens:
+        n = len(toks)
+        for i in range(len(tokens) - n + 1):
+            if tokens[i:i + n] == toks and entry[1] not in hits:
+                hits[entry[1]] = (entry, " ".join(orig[i:i + n]))
+    for t, o in zip(tokens, orig):
         e = single.get(t)
         if e and e[1] not in hits:
-            hits[e[1]] = (e, t)
+            hits[e[1]] = (e, o)
     return list(hits.values())
 
 
@@ -342,14 +436,37 @@ def _author_slug(latn: str) -> str:
 
 def ingest(src: Path | None = None) -> dict:
     root = repo_root()
-    src = src or root / "data/raw/sggs/sggs.jsonl"
-    raw = src.read_bytes()
-    sha = hashlib.sha256(raw).hexdigest()
-    lines = list(read_jsonl(src))
+    raw_dir = root / "data/raw/sggs"
     by_code = {}
     for slug, pid, *_rest in PACKS:
         for code in _rest[-1]:
             by_code[code] = (slug, pid)
+    lines: list[dict] = []
+    shas: dict[str, str] = {}
+    for si, (fname, mode, prefix, src_id) in enumerate(SOURCES):
+        f = raw_dir / fname
+        if not f.exists():
+            continue
+        shas[src_id] = hashlib.sha256(f.read_bytes() + shas.get(src_id, "").encode()).hexdigest()
+        rows = list(read_jsonl(f))
+        per_ang: Counter = Counter()
+        grp_no: dict[tuple, int] = {}
+        in_grp: Counter = Counter()
+        for r in rows:
+            r["src"], r["mode"], r["srcfile"] = src_id, mode, si
+            r["section"] = prefix + r["section"]
+            if mode == "page":  # pankti number on its page (a printed line can hold two panktis)
+                per_ang[r["ang"]] += 1
+                r["mid"], r["last"] = r["ang"], per_ang[r["ang"]]
+            elif mode == "group":
+                key = (r["section_idx"], r["shabad"])
+                if key not in grp_no:
+                    grp_no[key] = sum(1 for k in grp_no if k[0] == r["section_idx"]) + 1
+                in_grp[key] += 1
+                r["mid"], r["last"] = grp_no[key], in_grp[key]
+            else:
+                r["mid"], r["last"] = r["ang"], r["line"]
+        lines += rows
     bhatt_codes = {r["author"] for r in lines if r["author_latn"].startswith("Bhatt ")}
     for code in bhatt_codes:
         by_code[code] = ("bhatt-bani", "bhatt")
@@ -359,29 +476,35 @@ def ingest(src: Path | None = None) -> dict:
     missing = {r["author_latn"] for r in lines if r["author"] not in by_code}
     if missing:
         raise ValueError(f"authors with no pack: {sorted(missing)}")
-    sec_names: dict[int, str] = {}
-    per_ang: Counter = Counter()
-    for r in lines:  # pankti number on its ang (a printed line of the saroop can hold two panktis)
-        sec_names[r["section_idx"] + 1] = r["section"]
-        per_ang[r["ang"]] += 1
-        r["pankti"] = per_ang[r["ang"]]
     single, multi = build_lexicon()
-    meta = {p[0]: p for p in PACKS}
     per_pack: dict[str, list[dict]] = defaultdict(list)
     for r in lines:
         per_pack[by_code[r["author"]][0]].append(r)
-    report: dict = {"source_sha256": sha, "lines": len(lines), "packs": {}}
+    report: dict = {"lines": len(lines), "packs": {}}
     for order, (slug, pid, title, gtitle, short, accent, thesis, _codes) in enumerate(PACKS, 1):
         rows = per_pack.get(slug, [])
+        if not rows:
+            continue
+        # sections numbered per pack, in reading order across its sources
+        # each source keeps its own section numbers (the Granth's 1 Jap … 51 Raagmala); a pack built from several
+        # sources numbers the later ones after the earlier ones
+        offset: dict[int, int] = {}
+        base = 0
+        for sf in sorted({r["srcfile"] for r in rows}):
+            offset[sf] = base
+            base += max(r["section_idx"] for r in lines if r["srcfile"] == sf) + 1
+        for r in rows:
+            r["sec"] = offset[r["srcfile"]] + r["section_idx"] + 1
+        sec_names = {r["sec"]: r["section"] for r in rows}
         report["packs"][slug] = _write_pack(root, order, slug, pid, title, gtitle, short, accent, thesis, rows,
-                                            sec_names, single, multi, sha, src)
+                                            sec_names, single, multi, shas)
     report["study"] = promote_study(root)  # the English study renderings survive every re-ingest
     return report
 
 
 def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle: str, short: str, accent: str,
-                thesis: str, rows: list[dict], sec_names: dict[int, str], single: dict, multi: list, sha: str,
-                src: Path) -> dict:
+                thesis: str, rows: list[dict], sec_names: dict[int, str], single: dict, multi: list,
+                shas: dict[str, str]) -> dict:
     pack = root / "packs" / slug
     for sub in ("corpus", "nodes", "edges"):
         d = pack / sub
@@ -393,7 +516,7 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
     today = dt.date.today().isoformat()
 
     def loc(r: dict) -> str:
-        return f"{corpus}:{r['section_idx'] + 1}.{r['ang']}.{r['pankti']}"
+        return f"{corpus}:{r['sec']}.{r['mid']}.{r['last']}"
 
     # authors → person nodes in this pack
     authors: dict[str, dict] = {}
@@ -402,7 +525,7 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
                                               "raags": Counter()})
         a["n"] += 1
         a["shabads"].add(r["shabad"])
-        a["raags"][r["section_idx"] + 1] += 1
+        a["raags"][r["sec"]] += 1
     aid = {code: f"{pid}:person/{_author_slug(a['latn'])}" for code, a in authors.items()}
 
     # passages + spine
@@ -414,20 +537,25 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
         if L in seen:
             continue
         seen.add(L)
-        g = clean_gurmukhi(r["gurmukhi"])
-        rec = {"locus": L, "dev": g, "sa": romanise(r["gurmukhi"]), "speaker": aid[r["author"]],
-               "quality": {"dev": "source", "sa": "romanised"},
-               "props": {"ang": r["ang"], "line": r["line"], "pankti": r["pankti"], "shabad": r["shabad"],
-                         "raag": r["section"]}}
-        by_book[str(r["section_idx"] + 1)].append(rec)
-        units[f"{r['section_idx'] + 1}.{r['ang']}"].append(str(r["pankti"]))
+        gm = _is_gurmukhi(r["gurmukhi"])
+        g = clean_gurmukhi(r["gurmukhi"]) if gm else r["gurmukhi"].strip()
+        rec = {"locus": L, "dev": g, "speaker": aid[r["author"]],
+               "quality": {"dev": "source", **({"sa": "romanised"} if gm else {})},
+               "props": {k: v for k, v in {"ang": r["ang"] if r["mode"] == "page" else None,
+                                           "shabad": r["shabad"], "section": r["section"],
+                                           "title": r.get("title"), "url": r.get("url")}.items() if v}}
+        if gm:
+            rec["sa"] = romanise(r["gurmukhi"])
+        by_book[str(r["sec"])].append(rec)
+        units[f"{r['sec']}.{r['mid']}"].append(str(r["last"]))
     for b, recs in by_book.items():
         write_jsonl(pack / "corpus" / corpus / f"{b}.jsonl", recs)
     books = {b: sec_names[int(b)] for b in sorted(by_book, key=int)}
-    spine_units = [{"path": u, "verses": vs, "name": f"{sec_names[int(u.split('.')[0])]} · Ang {u.split('.')[1]}"}
+    mid = MID_LABEL[rows[0]["mode"]]
+    spine_units = [{"path": u, "verses": vs, "name": f"{sec_names[int(u.split('.')[0])]} · {mid} {u.split('.')[1]}"}
                    for u, vs in sorted(units.items(), key=lambda kv: tuple(int(x) for x in kv[0].split(".")))]
     write_json(pack / "corpus" / f"{corpus}.structure.json",
-               {"corpus": corpus, "levels": ["raag", "ang", "pankti"], "units": spine_units, "sections": [],
+               {"corpus": corpus, "levels": ["section", mid.lower(), "line"], "units": spine_units, "sections": [],
                 "books": books})
 
     # shabad segments + SPOKE (author → first line of each shabad)
@@ -456,9 +584,11 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
         for sec, n in sorted(a["raags"].items()):
             name = sec_names[sec]
             rid = f"{pid}:concept/{re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')}"
-            first = next(loc(r) for r in rows if r["author"] == code and r["section_idx"] + 1 == sec)
-            nodes.setdefault(rid, {"id": rid, "kind": "concept", "label": name, "class": "raag", "basis": "text",
-                                   "status": "auto", "props": {"layer": "structural", "raag": sec},
+            first = next(loc(r) for r in rows if r["author"] == code and r["sec"] == sec)
+            is_raag = name.startswith("Raag ") or name == "Siree Raag"
+            nodes.setdefault(rid, {"id": rid, "kind": "concept", "label": name, "class": "raag" if is_raag else "section",
+                                   "basis": "text", "status": "auto",
+                                   "props": {"layer": "structural", ("raag" if is_raag else "section"): sec},
                                    "prov": [{"locus": first, "by": "gurbani-ingest"}]})
             raag_edges.append({"s": aid[code], "p": "COMPOSED_IN", "t": rid, "basis": "text", "status": "auto",
                                "why": f"{a['latn']}: {n} lines in {name}",
@@ -469,8 +599,8 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
     mentions, mcount = [], Counter()
     for r in rows:
         L = loc(r)
-        toks = [t for t in clean_gurmukhi(r["gurmukhi"]).split(" ") if t and not re.fullmatch(r"[॥੦-੯\d]+", t)]
-        for entry, words in tag_line(toks, single, multi):
+        toks, orig = _tokens(r["gurmukhi"])
+        for entry, words in tag_line(toks, single, multi, orig):
             kind, eslug, label, cls, _ = entry
             nid = f"{pid}:{kind}/{eslug.lower()}"
             if nid in nodes and nodes[nid].get("class") == "author":
@@ -497,7 +627,7 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
     reg = []
     for n in sorted(nodes.values(), key=lambda n: n["id"]):
         entry = next((e for e in GURBANI_LEXICON if f"{pid}:{e[0]}/{e[1].lower()}" == n["id"]), None)
-        als = sorted({romanise(f) for f in _forms(entry[4])} - {n["label"].lower()}) if entry else []
+        als = sorted({romanise(f) for f in _forms(entry[4]) if _is_gurmukhi(f)} - {n["label"].lower()}) if entry else []
         als = [{"a": a, "lang": "pa", "t": "inflected"} for a in als if a]
         reg.append({"id": n["id"], "label": n["label"], "kind": n["kind"], "aliases": als})
     write_json(pack / "alias_registry.json", {"contract": "visvarupa.aliases/1", "entities": reg})
@@ -513,31 +643,34 @@ def _write_pack(root: Path, order: int, slug: str, pid: str, title: str, gtitle:
         "predicates": {"COMPOSED_IN": {"domain": ["person"], "range": ["concept"], "layer": "structural",
                                        "desc": "an author composed bani in this raag or section"}},
     })
+    src_ids = list(dict.fromkeys(r["src"] for r in rows))
+    persian = not any(_is_gurmukhi(r["gurmukhi"]) for r in rows[:50])
+    work = SOURCE_META[src_ids[0]][0].split(",")[0]
     manifest = {
         "contract": "visvarupa.pack/1", "id": pid, "slug": slug, "version": today,
         "title": {"en": title, "iast": short, "sa": gtitle},
-        "tradition": "gurmat", "thesis": thesis,
-        "corpora": [{"id": corpus, "title": title,
-                     "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
-                     "levels": ["raag", "ang", "pankti"], "structure": f"corpus/{corpus}.structure.json",
-                     "passages": f"corpus/{corpus}", "sources": ["src:sggs-shabados"]}],
-        "sources": [{"id": "src:sggs-shabados", "role": "primary-text", "lang": "pa",
-                     "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
-                     "url": "https://github.com/shabados/database", "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
-                     "redistribute": True, "sha256": sha, "retrieved": today,
-                     "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's "
-                              "third-party translations are not used. Romanisation by deterministic code."}],
-        "licence": {"graph": "CC-BY-4.0", "text": "Gurbani (public); source data MIT"},
-        "coverage": {"layers": ["L1 spine (raag · ang · pankti)", "L2 shabad authorship and raags",
+        "tradition": "sufi" if persian else "gurmat", "thesis": thesis,
+        "corpora": [{"id": corpus, "title": title, "edition": "; ".join(SOURCE_META[x][0] for x in src_ids),
+                     "levels": ["section", mid.lower(), "line"], "structure": f"corpus/{corpus}.structure.json",
+                     "passages": f"corpus/{corpus}", "sources": src_ids}],
+        "sources": [{"id": x, "role": "primary-text", "lang": "fa" if persian else "pa", "title": SOURCE_META[x][0],
+                     "url": SOURCE_META[x][1], "licence": SOURCE_META[x][2], "redistribute": True,
+                     "sha256": shas.get(x), "retrieved": today,
+                     "notes": ("Original text only; the source's translations and summaries are not used. "
+                               + ("Vishraam marks removed for display; romanisation by deterministic code."
+                                  if not persian else "Each line is one couplet, its two half-lines joined by ' / '."))}
+                    for x in src_ids],
+        "licence": {"graph": "CC-BY-4.0", "text": "; ".join(SOURCE_META[x][2] for x in src_ids)},
+        "coverage": {"layers": [f"L1 spine (section · {mid.lower()} · line)", "L2 authorship and sections",
                                 "L2 lexicon-tagged figures, places and ideas"],
-                     "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"},
+                     "pending": "line-by-line study renderings and the extracted teachings"},
         "ui": {"order": order, "accent": accent, "accent_light": accent, "short": short},
     }
     write_json(pack / "manifest.json", manifest)
     (pack / "README.md").write_text(
-        f"# {title} · {gtitle}\n\n{thesis}\n\nScope: every line of the Sri Guru Granth Sahib attributed to "
+        f"# {title} · {gtitle}\n\n{thesis}\n\nScope: every line of {work} attributed to "
         f"{', '.join(sorted(a['latn'] for a in authors.values()))} ({len(seen)} lines).\n\n"
-        "Loci are `<corpus>:<section>.<ang>.<line>`. Built by `visvarupa ingest-gurbani`; do not edit "
+        f"Loci are `<corpus>:<section>.<{mid.lower()}>.<line>`. Built by `visvarupa ingest-gurbani`; do not edit "
         "structural files by hand.\n", encoding="utf-8")
     return {"lines": len(seen), "authors": len(authors), "nodes": len(nodes), "mentions": len(mentions),
             "shabads": len(segs)}

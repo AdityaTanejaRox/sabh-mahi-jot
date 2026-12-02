@@ -45,9 +45,9 @@
   },
   "corpus": "m5",
   "levels": [
-    "raag",
+    "section",
     "ang",
-    "pankti"
+    "line"
   ],
   "sections": [],
   "units": [

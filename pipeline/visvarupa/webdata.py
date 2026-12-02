@@ -52,9 +52,7 @@ UNIVERSE_BUDGET = 400_000
 # are texts that quote, contain or teach one another (Upaniṣads–Gītā–Mahābhārata–Rāmāyaṇa, Yoga Sūtras beside the
 # Gītā's yoga, the Devī Māhātmya beside Trika's Śakti, the Aṣṭāvakra Gītā between the Vedas' Upaniṣadic heirs).
 # A pack not listed (a contributor's new text) joins the ring at the end.
-UNIVERSE_ORDER = ["guru-nanak", "guru-angad", "guru-amar-das", "guru-ram-das", "guru-arjan", "guru-tegh-bahadur",
-                  "bhagat-kabir", "bhagat-namdev", "bhagat-ravidas", "sheikh-farid", "bhagat-bani", "bhatt-bani",
-                  "gursikh-bani", "raagmala"]  # the order of the Granth's voices
+UNIVERSE_ORDER = ["guru-nanak", "guru-angad", "guru-amar-das", "guru-ram-das", "guru-arjan", "guru-tegh-bahadur", "bhagat-kabir", "bhagat-namdev", "bhagat-ravidas", "sheikh-farid", "bhagat-bani", "bhatt-bani", "gursikh-bani", "raagmala", "guru-gobind-singh", "bhai-gurdas", "bhai-nand-lal", "maulana-rumi", "fakhruddin-iraqi", "fariduddin-attar", "sultan-bahu"]  # the order of the voices
 EPIGRAPH = {"loci": ["m1:4.13.8", "m1:4.13.9"], "parallel": "m1:14.663.14"}  # ਸਭ ਮਹਿ ਜੋਤਿ ਜੋਤਿ ਹੈ ਸੋਇ ॥
 
 

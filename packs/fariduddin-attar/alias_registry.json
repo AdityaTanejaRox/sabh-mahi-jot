@@ -1,0 +1,230 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [],
+      "id": "attar:concept/divan",
+      "kind": "concept",
+      "label": "Divan"
+    },
+    {
+      "aliases": [],
+      "id": "attar:concept/fanaa",
+      "kind": "concept",
+      "label": "Fanaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "khudaaee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "khudaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/khudaa",
+      "kind": "concept",
+      "label": "Khudaa"
+    },
+    {
+      "aliases": [],
+      "id": "attar:concept/mantiq-ut-tair-conference-of-the-birds",
+      "kind": "concept",
+      "label": "Mantiq-ut-Tair (Conference of the Birds)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "murshad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "murshid",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/murshid",
+      "kind": "concept",
+      "label": "Murshid (the Guide)"
+    },
+    {
+      "aliases": [],
+      "id": "attar:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jikar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "zikar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:concept/zikr",
+      "kind": "concept",
+      "label": "Zikr (Remembrance)"
+    },
+    {
+      "aliases": [],
+      "id": "attar:person/attar",
+      "kind": "person",
+      "label": "Attar"
+    },
+    {
+      "aliases": [],
+      "id": "attar:person/fariduddin-attar",
+      "kind": "person",
+      "label": "Fariduddin Attar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "eesaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:person/isa",
+      "kind": "person",
+      "label": "Isa (Jesus)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mansoor",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:person/mansur",
+      "kind": "person",
+      "label": "Mansur al-Hallaj"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muhanmad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:person/muhammad",
+      "kind": "person",
+      "label": "Prophet Muhammad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "makai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "make",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "attar:place/makaa",
+      "kind": "place",
+      "label": "Makaa"
+    }
+  ]
+}

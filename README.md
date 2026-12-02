@@ -10,7 +10,7 @@
 
 > ਸਭ ਮਹਿ ਜੋਤਿ ਜੋਤਿ ਹੈ ਸੋਇ ॥ — *Within all is the Light, and that Light is the One.* (Guru Nanak, Sohila, Ang 13)
 
-Sabh Mahi Jot puts all 60,555 lines of the Sri Guru Granth Sahib into one explorable graph:
+Sabh Mahi Jot puts all 60,555 lines of the Sri Guru Granth Sahib into one explorable graph, beside the saints who sang of the same Light: Guru Gobind Singh (Dasam Granth), Bhai Gurdas, Bhai Nand Lal, and the Sufi masters Maulana Rumi, Fakhruddin Iraqi, Fariduddin Attar and Sultan Bahu (about 227,000 lines in all). A [library](web/public/library/index.html) holds the Kar Naino Deedar discourse guides and the Anurag Sagar.
 
 - **Read** the Granth voice by voice and ang by ang: the Gurmukhi exactly as it stands, a romanisation to read along, and English study renderings where they have been written (Japji Sahib so far).
 - **Study graph** for each voice (Guru Nanak … Guru Tegh Bahadur, Bhagat Kabir, Namdev, Ravidas, Sheikh Farid, the other Bhagats, the Bhatts, the Gursikhs, Raagmala): every figure, place, idea and raag it names.
@@ -28,6 +28,9 @@ This project is a fork of **[Viśvarūpa](https://github.com/himanshumohanty-git
 ## Sources
 
 - **Gurbani:** the [Shabad OS database](https://github.com/shabados/database) (MIT), primary Gurmukhi only, standard 1,430-ang pagination. Its third-party translations are not used.
+- **Dasam Granth, Bhai Gurdas, Bhai Nand Lal:** the same Shabad OS database (MIT).
+- **Rumi, Iraqi, Attar, Sultan Bahu:** Persian text from [Ganjoor's public data export](https://github.com/ganjoor/ganjoor-data) (classical texts; the export states no licence, so it is credited). Extract with `pipeline/scripts/extract_ganjoor.py` and the specs in `pipeline/scripts/ganjoor/`.
+- **Anurag Sagar:** English edition ed. Bhai Jamal (2008), shared unaltered under CC BY-NC-ND 3.0.
 - **English:** study renderings written for this project (CC BY 4.0), marked as such on every line. They are a reading aid, not an authoritative translation.
 
 ## Run it
@@ -36,7 +39,10 @@ This project is a fork of **[Viśvarūpa](https://github.com/himanshumohanty-git
 uv sync && export PYTHONUTF8=1
 # 1. flatten Shabad OS into data/raw/sggs/sggs.jsonl (gitignored)
 git clone --depth 1 https://github.com/shabados/database /tmp/shabados
-python3 -I pipeline/scripts/extract_sggs.py /tmp/shabados/collections data/raw/sggs/sggs.jsonl
+python3 -I pipeline/scripts/extract_sggs.py /tmp/shabados/collections data/raw/sggs/sggs.jsonl SGGS
+for s in SDGR VBGJ KSBG GZNL GJNL JBNL ZNNL; do python3 -I pipeline/scripts/extract_sggs.py /tmp/shabados/collections data/raw/sggs/$s.jsonl $s; done
+# Persian (clone https://github.com/ganjoor/ganjoor-data to /tmp/gd)
+python3 -I pipeline/scripts/extract_ganjoor.py /tmp/gd data/raw/sggs/rumi.jsonl RUMI "Maulana Rumi" pipeline/scripts/ganjoor/rumi.spec.json   # likewise iraqi, attar, bahu
 # 2. build the packs (one per voice) + English study renderings from study/gurbani/*.tsv
 uv run visvarupa ingest-gurbani
 uv run visvarupa validate packs && uv run visvarupa build-bridges

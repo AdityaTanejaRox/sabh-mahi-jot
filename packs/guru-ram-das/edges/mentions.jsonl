@@ -183,6 +183,7 @@
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.29","quote":"ਅੰਮ੍ਰਿਤੁ"}],"s":"m4:5.41.29","status":"auto","t":"m4:concept/amrit"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.30","quote":"ਮਨੁ"}],"s":"m4:5.41.30","status":"auto","t":"m4:concept/man"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.30","quote":"ਹਰਿ"}],"s":"m4:5.41.30","status":"auto","t":"m4:concept/hari"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.33","quote":"ਮੂਸਾ"}],"s":"m4:5.41.33","status":"auto","t":"m4:person/musa"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.34","quote":"ਮਾਇਆ"}],"s":"m4:5.41.34","status":"auto","t":"m4:concept/maaiaa"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.34","quote":"ਮਨਮੁਖੁ"}],"s":"m4:5.41.34","status":"auto","t":"m4:concept/manmukh"}
 {"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"m4:5.41.35","quote":"ਪ੍ਰਭੁ"}],"s":"m4:5.41.35","status":"auto","t":"m4:concept/prabh"}

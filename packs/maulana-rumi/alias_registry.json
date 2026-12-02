@@ -1,0 +1,278 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/divan-e-shams-ghazals",
+      "kind": "concept",
+      "label": "Divan-e Shams · Ghazals"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/divan-e-shams-rubaiyat",
+      "kind": "concept",
+      "label": "Divan-e Shams · Rubaiyat"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/fanaa",
+      "kind": "concept",
+      "label": "Fanaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "isak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ishak",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/ishq",
+      "kind": "concept",
+      "label": "Ishq"
+    },
+    {
+      "aliases": [
+        {
+          "a": "khudaaee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "khudaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/khudaa",
+      "kind": "concept",
+      "label": "Khudaa"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-1",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 1"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-2",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 2"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-3",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 3"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-4",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 4"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-5",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 5"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/masnavi-daftar-6",
+      "kind": "concept",
+      "label": "Masnavi · Daftar 6"
+    },
+    {
+      "aliases": [
+        {
+          "a": "murshad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "murshid",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/murshid",
+      "kind": "concept",
+      "label": "Murshid (the Guide)"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
+    },
+    {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jikar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "zikar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:concept/zikr",
+      "kind": "concept",
+      "label": "Zikr (Remembrance)"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:person/attar",
+      "kind": "person",
+      "label": "Attar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "eesaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:person/isa",
+      "kind": "person",
+      "label": "Isa (Jesus)"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mansoor",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:person/mansur",
+      "kind": "person",
+      "label": "Mansur al-Hallaj"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:person/maulana-rumi",
+      "kind": "person",
+      "label": "Maulana Rumi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muhanmad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:person/muhammad",
+      "kind": "person",
+      "label": "Prophet Muhammad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:person/sanai",
+      "kind": "person",
+      "label": "Sanai"
+    },
+    {
+      "aliases": [],
+      "id": "rumi:person/shams-tabrizi",
+      "kind": "person",
+      "label": "Shams Tabrizi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "makai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "make",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "rumi:place/makaa",
+      "kind": "place",
+      "label": "Makaa"
+    }
+  ]
+}

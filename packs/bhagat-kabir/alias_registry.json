@@ -51,6 +51,11 @@
           "a": "alah",
           "lang": "pa",
           "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
         }
       ],
       "id": "kabir:concept/allah",
@@ -434,6 +439,23 @@
       "id": "kabir:concept/halemi",
       "kind": "concept",
       "label": "Halemi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "kabir:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
     },
     {
       "aliases": [
@@ -924,6 +946,12 @@
       "id": "kabir:concept/niranjan",
       "kind": "concept",
       "label": "Niranjan"
+    },
+    {
+      "aliases": [],
+      "id": "kabir:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
     },
     {
       "aliases": [
@@ -1640,6 +1668,18 @@
       "label": "Mahes"
     },
     {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "kabir:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
       "aliases": [],
       "id": "kabir:person/naarad",
       "kind": "person",
@@ -1824,6 +1864,11 @@
     },
     {
       "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
         {
           "a": "makai",
           "lang": "pa",

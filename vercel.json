@@ -18,7 +18,7 @@
   },
   "rewrites": [
     {
-      "source": "/((?!api/|data/|assets/|build/).*)",
+      "source": "/((?!api/|data/|assets/|build/|library/).*)",
       "has": [
         {
           "type": "header",
@@ -29,7 +29,7 @@
       "destination": "/api/meta?path=/$1"
     },
     {
-      "source": "/((?!api/|data/|assets/|build/).*)",
+      "source": "/((?!api/|data/|assets/|build/|library/).*)",
       "destination": "/index.html"
     }
   ],

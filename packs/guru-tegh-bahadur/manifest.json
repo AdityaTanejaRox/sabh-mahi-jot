@@ -2,12 +2,12 @@
   "contract": "visvarupa.pack/1",
   "corpora": [
     {
-      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "edition": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
       "id": "m9",
       "levels": [
-        "raag",
+        "section",
         "ang",
-        "pankti"
+        "line"
       ],
       "passages": "corpus/m9",
       "sources": [
@@ -19,16 +19,16 @@
   ],
   "coverage": {
     "layers": [
-      "L1 spine (raag · ang · pankti)",
-      "L2 shabad authorship and raags",
+      "L1 spine (section · ang · line)",
+      "L2 authorship and sections",
       "L2 lexicon-tagged figures, places and ideas"
     ],
-    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+    "pending": "line-by-line study renderings and the extracted teachings"
   },
   "id": "m9",
   "licence": {
     "graph": "CC-BY-4.0",
-    "text": "Gurbani (public); source data MIT"
+    "text": "MIT (Shabad OS database); Gurbani itself is not copyrighted"
   },
   "slug": "guru-tegh-bahadur",
   "sources": [
@@ -36,7 +36,7 @@
       "id": "src:sggs-shabados",
       "lang": "pa",
       "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
-      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "notes": "Original text only; the source's translations and summaries are not used. Vishraam marks removed for display; romanisation by deterministic code.",
       "redistribute": true,
       "retrieved": "2026-12-02",
       "role": "primary-text",

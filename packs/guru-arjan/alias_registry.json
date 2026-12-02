@@ -51,6 +51,11 @@
           "a": "alah",
           "lang": "pa",
           "t": "inflected"
+        },
+        {
+          "a": "allaah",
+          "lang": "pa",
+          "t": "inflected"
         }
       ],
       "id": "m5:concept/allah",
@@ -458,6 +463,23 @@
       "id": "m5:concept/halemi",
       "kind": "concept",
       "label": "Halemi"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hak",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hakk",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m5:concept/haq",
+      "kind": "concept",
+      "label": "Haq"
     },
     {
       "aliases": [
@@ -976,6 +998,12 @@
       "id": "m5:concept/niranjan",
       "kind": "concept",
       "label": "Niranjan"
+    },
+    {
+      "aliases": [],
+      "id": "m5:concept/noor",
+      "kind": "concept",
+      "label": "Noor"
     },
     {
       "aliases": [],
@@ -1729,6 +1757,18 @@
       "label": "Vismaad"
     },
     {
+      "aliases": [
+        {
+          "a": "yaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m5:concept/yaar",
+      "kind": "concept",
+      "label": "Yaar (the Beloved)"
+    },
+    {
       "aliases": [],
       "id": "m5:person/ajaamal",
       "kind": "person",
@@ -1944,6 +1984,18 @@
       "label": "Mahes"
     },
     {
+      "aliases": [
+        {
+          "a": "moosaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m5:person/musa",
+      "kind": "person",
+      "label": "Musa (Moses)"
+    },
+    {
       "aliases": [],
       "id": "m5:person/naarad",
       "kind": "person",
@@ -2123,6 +2175,11 @@
     },
     {
       "aliases": [
+        {
+          "a": "kaabaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
         {
           "a": "makai",
           "lang": "pa",

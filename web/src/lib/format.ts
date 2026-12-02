@@ -80,8 +80,7 @@ export function kindNoun(kind: string, cls?: string | null): string {
 export const kindVar = (k: string) => `var(--k-${["curse", "boon", "vow", "conflict", "prophecy"].includes(k) ? "mech" : k in KIND_GLYPH ? k : "other"})`;
 
 /** The canon as the shelves show it (fallback when a pack's manifest has no ui.order). */
-export const PACK_ORDER = ["guru-nanak", "guru-angad", "guru-amar-das", "guru-ram-das", "guru-arjan", "guru-tegh-bahadur",
-  "bhagat-kabir", "bhagat-namdev", "bhagat-ravidas", "sheikh-farid", "bhagat-bani", "bhatt-bani", "gursikh-bani", "raagmala"];
+export const PACK_ORDER = ["guru-nanak", "guru-angad", "guru-amar-das", "guru-ram-das", "guru-arjan", "guru-tegh-bahadur", "bhagat-kabir", "bhagat-namdev", "bhagat-ravidas", "sheikh-farid", "bhagat-bani", "bhatt-bani", "gursikh-bani", "raagmala", "guru-gobind-singh", "bhai-gurdas", "bhai-nand-lal", "maulana-rumi", "fakhruddin-iraqi", "fariduddin-attar", "sultan-bahu"];
 /** The ring (2D atlas clockwise from the top, 3D Cosmos): neighbours are texts that quote, contain or teach one
  *  another. Same list as pipeline/visvarupa/webdata.py UNIVERSE_ORDER. Unlisted packs join at the end. */
 export const RING_ORDER = PACK_ORDER;

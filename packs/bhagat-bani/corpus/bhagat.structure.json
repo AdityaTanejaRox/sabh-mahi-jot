@@ -14,9 +14,9 @@
   },
   "corpus": "bhagat",
   "levels": [
-    "raag",
+    "section",
     "ang",
-    "pankti"
+    "line"
   ],
   "sections": [],
   "units": [

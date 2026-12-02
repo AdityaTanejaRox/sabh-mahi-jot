@@ -15,6 +15,7 @@ const ICONS: Record<string, ReactNode> = {
   connect: <><circle cx="5.5" cy="16.5" r="2.4" /><circle cx="18.5" cy="7.5" r="2.4" /><circle cx="12" cy="12" r="1.6" /><path d="M7.4 15.1l3.3-2.3M13.3 11.1l3.3-2.3" /></>,
   cosmos: <><circle cx="12" cy="12" r="2.6" /><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(-24 12 12)" /><circle cx="19.6" cy="8.3" r="1" /></>,
   help: <><circle cx="12" cy="12" r="8.5" /><path d="M12 8v8M8 12h8" /></>,
+  library: <><path d="M4.5 4.5h3v15h-3zM9.5 4.5h3v15h-3zM14.5 5.2l2.9-.8 3.6 14.3-2.9.8z" /></>,
 };
 
 interface Door { k: string; title: string; body: string; cta: string; to?: Route; act?: () => void; note?: string }
@@ -31,6 +32,8 @@ export default function StartHere({ idx }: { idx: SiteIndex | null }) {
       body: "Pick any two figures or ideas, say Bhagat Kabir and Guru Tegh Bahadur, and follow the chain of lines that links them, across the banis." },
     { k: "cosmos", title: "Explore everything in 3D", to: { view: "observatory" }, cta: "Enter the 3D Cosmos",
       body: "Fly through every bani, figure, idea and raag as a sky of stars, and zoom into any one of them." },
+    { k: "library", title: "Open the library", act: () => window.location.assign("/library/index.html"), cta: "Open the library",
+      body: "The Kar Naino Deedar roadmap and discourse atlas, the Anurag Sagar, and the saints still to join the map." },
     { k: "help", title: "Help it grow", to: { view: "renaissance" }, cta: "Ways to help",
       body: "Use Sabh Mahi Jot inside your AI assistant, or help write the line-by-line English." },
   ];
@@ -40,8 +43,8 @@ export default function StartHere({ idx }: { idx: SiteIndex | null }) {
         <Reveal className="eyebrow">Start here</Reveal>
         <Reveal as="h2" id="sh-title" className="display-2" delay={1}>What you can do on Sabh Mahi Jot</Reveal>
         <Reveal as="p" className="lede" delay={2}>
-          Sabh Mahi Jot gathers the Sri Guru Granth Sahib as {texts}, from Guru Nanak to Bhagat Kabir and Sheikh Farid, into one map where
-          every link points to the line of Gurbani it comes from. Pick a place to begin.
+          Sabh Mahi Jot gathers the Sri Guru Granth Sahib, the Dasam Granth, Bhai Gurdas and Bhai Nand Lal, and the Sufi masters Rumi,
+          Iraqi, Attar and Sultan Bahu: {texts} in one map where every link points to the line it comes from. Pick a place to begin.
         </Reveal>
       </header>
       <ol className="sh-grid">

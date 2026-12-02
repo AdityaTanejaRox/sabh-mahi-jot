@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library · Sabh Mahi Jot</title>
+<link rel="icon" type="image/svg+xml" href="/emblem.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090807;--panel:#13110d;--line:#2b2619;--text:#ece4d1;--text2:#b9ad94;--text3:#8f8775;--gilt:#c9a45c;--gilt2:#e8c77a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Source Serif 4",Georgia,serif}
+a{color:var(--gilt2);text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line)}
+header a.brand{display:flex;align-items:center;gap:10px;color:var(--text);font:600 22px "Cormorant Garamond",serif}
+header nav{margin-left:auto;display:flex;gap:20px;font:500 14px Inter,sans-serif}header nav a{color:var(--text3)}
+main{max-width:1060px;margin:0 auto;padding:48px 28px 90px}
+.eyebrow{font:500 12px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gilt)}
+h1{font:500 clamp(40px,6vw,72px)/1.02 "Cormorant Garamond",serif;margin:8px 0 14px}
+h2{font:500 32px/1.1 "Cormorant Garamond",serif;margin:56px 0 6px}
+.lede{color:var(--text2);max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font:600 21px/1.2 "Cormorant Garamond",serif;color:var(--text)}
+.card p{margin:0;color:var(--text2);font-size:15.5px}
+.card .meta{font:500 12px Inter,sans-serif;letter-spacing:.06em;color:var(--text3);text-transform:uppercase}
+.card .go{margin-top:auto;padding-top:8px;font:600 13px Inter,sans-serif}
+.soon .card{opacity:.82}.pill{display:inline-block;font:500 11px Inter,sans-serif;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--text3)}
+.note{border-left:2px solid var(--gilt);padding:4px 0 4px 16px;color:var(--text2);font-size:15.5px;margin-top:22px;max-width:75ch}
+footer{border-top:1px solid var(--line);color:var(--text3);font:13px Inter,sans-serif;padding:22px 28px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/emblem.svg" width="28" height="28" alt="">Sabh Mahi Jot</a>
+  <nav><a href="/">Home</a><a href="/explore">Read</a><a href="/cosmos">3D Cosmos</a><a href="/library/index.html">Library</a><a href="/about">About</a></nav>
+</header>
+<main>
+  <div class="eyebrow">The library</div>
+  <h1>Discourses, texts &amp; the saints</h1>
+  <p class="lede">Beside the line-cited map, the library keeps whole works to read on their own: guides to satsang discourses,
+    source texts, and the saints whose words are joining the map.</p>
+
+  <h2>Discourses</h2>
+  <p class="lede">Line-by-line guides to Maharaj Sawan Singh Ji's satsang on Kabir's shabd <i>Kar naino deedar mahal mein pyara hai</i>.</p>
+  <div class="grid">
+    <a class="card" href="/library/kar-naino-deedar-roadmap.html"><span class="meta">Guide · 43 threads · 15 stations</span>
+      <h3>Kar Naino Deedar: the complete roadmap</h3>
+      <p>Every station of the inner journey from the root chakra to Anami, every thread of the discourse, a glossary and sources.</p>
+      <span class="go">Open the roadmap →</span></a>
+    <a class="card" href="/library/kar-naino-deedar-atlas.html"><span class="meta">Atlas · the full discourse</span>
+      <h3>Kar Nainon Deedar: discourse atlas</h3>
+      <p>The same satsang laid out as an atlas you can search and browse section by section.</p>
+      <span class="go">Open the atlas →</span></a>
+  </div>
+
+  <h2>Texts</h2>
+  <div class="grid">
+    <a class="card" href="/library/anurag-sagar-bhai-jamal-2008.pdf"><span class="meta">PDF · 720 pages · 4.5 MB</span>
+      <h3>The Anurag Sagar (Ocean of Love)</h3>
+      <p>Kabir's dialogue with Dharam Das: Sat Purush, Kal, Adya and the rescue of souls. English edition edited by Bhai Jamal,
+        first edition 2008.</p>
+      <p style="font-size:13.5px;color:var(--text3)">Shared unaltered under the editor's licence, CC BY-NC-ND 3.0 (attribution,
+        non-commercial, no derivatives).</p>
+      <span class="go">Open the PDF →</span></a>
+  </div>
+
+  <h2>Voices in the map</h2>
+  <p class="lede">Every line of these is in the map, in its own script, and linked to the ideas it names.</p>
+  <div class="grid" id="voices"></div>
+
+  <h2>Saints still to come</h2>
+  <p class="lede">These saints belong here too. Their words will join the map once an openly licensed digital text of each is in hand.</p>
+  <div class="grid soon">
+    <div class="card"><span class="meta">Sikh Gurus</span><h3>Guru Har Gobind, Guru Har Rai, Guru Har Krishan</h3><p>The sixth,
+      seventh and eighth Gurus left no bani in the Guru Granth Sahib; their lives will join as figures rather than texts.</p></div>
+    <div class="card"><span class="meta">Persian · prose</span><h3>Shams Tabrizi</h3><p>Rumi's master. His own Maqalat are prose;
+      in the map today he appears through Rumi's Divan-e Shams, sung in his name.</p><span class="pill">named in Rumi's lines</span></div>
+    <div class="card"><span class="meta">Persian</span><h3>Sarmad Kashani</h3><p>The rubaiyat of the naked fakir of Delhi.</p></div>
+    <div class="card"><span class="meta">Punjabi</span><h3>Bulleh Shah</h3><p>The kafis of the Sufi of Kasur.</p></div>
+    <div class="card"><span class="meta">Rajasthani · Braj</span><h3>Mira Bai</h3><p>The padas of Mira's love for Giridhar Gopal.</p></div>
+    <div class="card"><span class="meta">Marathi</span><h3>Sant Tukaram</h3><p>The abhangs of the Tukaram Gatha, and Namdev's Marathi abhangs
+      beside his bani in the Granth.</p></div>
+    <div class="card"><span class="meta">Hindi · Rajasthani</span><h3>Dadu Dayal</h3><p>The Dadu Bani, the sakhis and padas of the Dadu Panth.</p></div>
+    <div class="card"><span class="meta">Hindi</span><h3>Paltu Sahib</h3><p>The kundaliyan, rekhtas and sakhis of the saint of Ayodhya.</p></div>
+    <div class="card"><span class="meta">Hindi</span><h3>Tulsi Sahib of Hathras</h3><p>The Ghat Ramayan and its map of the inner journey.</p></div>
+    <div class="card"><span class="meta">Hindi</span><h3>Soami Ji Maharaj</h3><p>Sar Bachan, in poetry and prose.</p></div>
+    <div class="card"><span class="meta">Hindi</span><h3>Kabir beyond the Granth</h3><p>The Bijak and the Kabir Granthavali.</p></div>
+  </div>
+  <p class="note">If you have a digital edition of any of these that may be shared openly (a public-domain printing, or one its
+    publisher licenses for sharing), it can be added to the map the same way the Granth was.</p>
+</main>
+<footer>Sabh Mahi Jot · built on Viśvarūpa (MIT) · <a href="/about">About &amp; sources</a></footer>
+<script>
+fetch('/data/index.json').then(r=>r.json()).then(d=>{
+  const g=document.getElementById('voices');
+  g.innerHTML=d.packs.map(p=>'<a class="card" href="/explore/'+p.slug+'"><span class="meta">'+(p.counts.spine_verses||0).toLocaleString()+' lines</span><h3>'+p.title.en+'</h3><p dir="auto">'+(p.title.sa||'')+'</p><p>'+(p.thesis||'')+'</p><span class="go">Read →</span></a>').join('');
+}).catch(()=>{});
+</script>
+</body>
+</html>

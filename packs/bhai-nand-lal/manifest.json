@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Works of Bhai Nand Lal Goya (Gurmukhi script), Shabad OS database",
+      "id": "nandlal",
+      "levels": [
+        "section",
+        "part",
+        "line"
+      ],
+      "passages": "corpus/nandlal",
+      "sources": [
+        "src:nandlal-shabados"
+      ],
+      "structure": "corpus/nandlal.structure.json",
+      "title": "Bhai Nand Lal Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (section · part · line)",
+      "L2 authorship and sections",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings"
+  },
+  "id": "nandlal",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "MIT (Shabad OS database)"
+  },
+  "slug": "bhai-nand-lal",
+  "sources": [
+    {
+      "id": "src:nandlal-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database)",
+      "notes": "Original text only; the source's translations and summaries are not used. Vishraam marks removed for display; romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "b659438c3649083a996f4a0a21cb4f89f09b85578561ab8e82e9c1d45e6232e4",
+      "title": "Works of Bhai Nand Lal Goya (Gurmukhi script), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The Persian poet of Guru Gobind Singh's court, Goya: ghazals of longing for the Guru, the Ganj Nama and the Zindagi Nama, here in Gurmukhi script.",
+  "title": {
+    "en": "Bhai Nand Lal Ji",
+    "iast": "Nand Lal (Goya)",
+    "sa": "ਭਾਈ ਨੰਦ ਲਾਲ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#86b0c9",
+    "accent_light": "#86b0c9",
+    "order": 17,
+    "short": "Nand Lal (Goya)"
+  },
+  "version": "2026-12-02"
+}

@@ -109,8 +109,9 @@ export default function Hero({ onExplore }: { onExplore: () => void }) {
             <span className="vh-sub-en">The Light Within All</span>
           </Reveal>
           <Reveal as="p" className="vh-what" delay={5}>
-            Read the Sri Guru Granth Sahib{idx ? `, all ${spell(idx.packs.length)} voices of it,` : ""} in Gurmukhi and English, ask
-            questions and get answers that cite the exact line, and see how its voices, raags and ideas connect.
+            Read the Sri Guru Granth Sahib and the saints who sang of the same Light, from Guru Gobind Singh and Bhai Gurdas to Rumi
+            and Attar{idx ? `: ${spell(idx.packs.length)} voices in all` : ""}. Ask questions, get answers that cite the exact line,
+            and see how their ideas connect.
           </Reveal>
         </div>
 

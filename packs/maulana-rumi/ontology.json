@@ -1,0 +1,88 @@
+{
+  "extends": "core",
+  "kinds": {
+    "concept": {
+      "classes": [
+        "dharma",
+        "ethics",
+        "polity",
+        "metaphysics",
+        "ritual",
+        "yoga",
+        "cosmology",
+        "psychology",
+        "soteriology",
+        "aesthetics",
+        "grammar",
+        "other",
+        "name-of-the-divine",
+        "section",
+        "state",
+        "the-one",
+        "truth",
+        "way"
+      ]
+    },
+    "person": {
+      "classes": [
+        "human",
+        "deva",
+        "devi",
+        "asura",
+        "daitya",
+        "danava",
+        "rakshasa",
+        "vanara",
+        "riksha",
+        "naga",
+        "garuda",
+        "rishi",
+        "apsaras",
+        "gandharva",
+        "yaksha",
+        "kinnara",
+        "siddha",
+        "animal",
+        "bird",
+        "teacher",
+        "commentator",
+        "other",
+        "author",
+        "prophet",
+        "sufi"
+      ]
+    },
+    "place": {
+      "classes": [
+        "city",
+        "kingdom",
+        "region",
+        "river",
+        "mountain",
+        "forest",
+        "ashrama",
+        "tirtha",
+        "battlefield",
+        "island",
+        "ocean",
+        "loka",
+        "lake",
+        "cave",
+        "other",
+        "pilgrimage"
+      ]
+    }
+  },
+  "predicates": {
+    "COMPOSED_IN": {
+      "desc": "an author composed bani in this raag or section",
+      "domain": [
+        "person"
+      ],
+      "layer": "structural",
+      "range": [
+        "concept"
+      ]
+    }
+  }
+}

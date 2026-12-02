@@ -133,6 +133,7 @@ function Shell() {
               <span>Every link names the line of Gurbani it comes from. Gurmukhi: Sri Guru Granth Sahib via the Shabad OS database · English: study renderings, marked as such · Built on Viśvarūpa (MIT).</span>
               <span className="spacer" />
               <span className="footer-links">
+                <a href="/library/index.html">Library</a>
                 <a href={href({ view: "about" })}>About</a>
                 <a href={CREATOR.website} target="_blank" rel="noopener noreferrer">{CREATOR.websiteLabel} ↗</a>
                 <span>Code MIT · Graph data CC BY 4.0</span>

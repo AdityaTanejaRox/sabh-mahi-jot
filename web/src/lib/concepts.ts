@@ -4,7 +4,7 @@
 import type { Route } from "./router";
 
 /** canonical sequence of the Banis (pack ids) along the tapestry */
-export const CANON_SEQUENCE = ["m1", "m2", "m3", "m4", "m5", "m9", "kabir", "namdev", "ravidas", "farid", "bhagat", "bhatt", "sikh", "raagmala"];
+export const CANON_SEQUENCE = ["m1", "m2", "m3", "m4", "m5", "m9", "kabir", "namdev", "ravidas", "farid", "bhagat", "bhatt", "sikh", "raagmala", "m10", "gurdas", "nandlal", "rumi", "iraqi", "attar", "bahu"];
 export const canonRank = (packId: string): number => {
   const i = CANON_SEQUENCE.indexOf(packId);
   return i < 0 ? CANON_SEQUENCE.length : i;
