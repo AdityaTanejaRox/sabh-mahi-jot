@@ -15,7 +15,7 @@ if ! command -v uv >/dev/null 2>&1; then
 fi
 export PYTHONUTF8=1
 echo "› compiling packs + bridges → web/public/data"
-uv run --frozen visvarupa compile --out web/public/data
+uv run --frozen --python 3.12 visvarupa compile --out web/public/data
 
 cd web
 # Run the pnpm pinned in web/package.json "packageManager" (the lockfile needs it), not whatever pnpm the host
