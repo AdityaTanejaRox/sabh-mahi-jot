@@ -34,7 +34,7 @@ export type Route =
 export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://sabh-mahi-jot.vercel.app";
 
 /** paths the router never handles: the server owns them (functions, shards, art, hashed bundles, llms.txt) */
-const SERVER_PATH = /^\/(?:api|data|assets|build)(?:\/|$)|^\/(?:llms\.txt|og\.jpg|favicon\.png|apple-touch-icon\.png|robots\.txt)$/;
+const SERVER_PATH = /^\/(?:api|data|assets|build|library)(?:\/|$)|^\/(?:llms\.txt|og\.jpg|favicon\.png|apple-touch-icon\.png|robots\.txt)$/;
 
 /** "#/explore/x?v=…" → "/explore/x?v=…" (null when the hash is an in-page anchor, not a legacy route) */
 export function legacyHashPath(hash: string): string | null {

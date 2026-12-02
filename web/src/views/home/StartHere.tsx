@@ -33,7 +33,7 @@ export default function StartHere({ idx }: { idx: SiteIndex | null }) {
     { k: "cosmos", title: "Explore everything in 3D", to: { view: "observatory" }, cta: "Enter the 3D Cosmos",
       body: "Fly through every bani, figure, idea and raag as a sky of stars, and zoom into any one of them." },
     { k: "library", title: "Open the library", act: () => window.location.assign("/library/index.html"), cta: "Open the library",
-      body: "The Kar Naino Deedar roadmap and discourse atlas, the Anurag Sagar, and the saints still to join the map." },
+      body: "The Kar Naino Deedar roadmap and discourse atlas, the complete Anurag Sagar guide with its PDF, and the saints still to join the map." },
     { k: "help", title: "Help it grow", to: { view: "renaissance" }, cta: "Ways to help",
       body: "Use Sabh Mahi Jot inside your AI assistant, or help write the line-by-line English." },
   ];

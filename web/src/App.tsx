@@ -59,6 +59,8 @@ const NAV: { view: Route["view"]; label: string; pre?: string; route: Route; als
   { view: "about", label: "About", route: { view: "about" }, hint: "Who made this, and the sources it rests on" },
 ];
 
+const LIBRARY_HINT = "Kar Naino Deedar roadmap and atlas, the Anurag Sagar guide and PDF";
+
 function Shell() {
   const { route, pending } = useRouter();
   const { setPaletteOpen, scholarOpen, setScholarOpen, mcpOpen, setMcpOpen, theme, toggleTheme } = useUI();
@@ -85,6 +87,7 @@ function Shell() {
               {n.pre ? <span className="nav-long">{n.pre}</span> : null}{n.label}
             </a>
           ))}
+          <a href="/library/index.html" title={LIBRARY_HINT}>Library</a>
         </div>
         <div className="navactions">
           <button className="btn nav-search" onClick={() => setPaletteOpen(true)} title="Search (Ctrl/⌘ K)" aria-label="Search">
@@ -110,7 +113,8 @@ function Shell() {
       </nav>
       {menuOpen ? (
         <NavSheet onClose={closeMenu} scholarOpen={scholarOpen} onScholar={() => setScholarOpen(!scholarOpen)} onMcp={() => setMcpOpen(true)}
-          items={NAV.map((n) => ({ label: (n.pre ?? "") + n.label, hint: n.hint, href: href(n.route), on: isOn(n) }))} />
+          items={[...NAV.map((n) => ({ label: (n.pre ?? "") + n.label, hint: n.hint, href: href(n.route), on: isOn(n) })),
+            { label: "Library", hint: LIBRARY_HINT, href: "/library/index.html", on: false }]} />
       ) : null}
       <ErrorBoundary resetKey={pathKey}>
         {/* page and footer wait together: a page still loading never shows the footer jumped up under a placeholder */}

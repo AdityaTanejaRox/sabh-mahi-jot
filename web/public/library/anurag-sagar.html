@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Anurag Sagar — The Complete Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --panel:#F3F4F8; --panel2:#E9EBF2; --rule:#D8DCE6; --text:#1D2130; --muted:#5A6075;
+  --accent:#2F43A8; --accent-soft:#E6E9F8; --gold:#9A6F1B; --gold-soft:#F7EFDD; --warn:#8C2F1F; --warn-soft:#F8E7E2;
+  --node-stroke:#1D2130; --shadow:0 8px 28px rgba(20,24,40,.16);
+  --ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Source Serif 4",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#11131B; --panel:#191C27; --panel2:#222634; --rule:#2E3344; --text:#E4E6EE; --muted:#9AA0B4;
+    --accent:#93A3FF; --accent-soft:#232A4A; --gold:#D9B060; --gold-soft:#2A2516; --warn:#F09A84; --warn-soft:#33201B;
+    --node-stroke:#C9CCD8; --shadow:0 8px 28px rgba(0,0,0,.5); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11131B; --panel:#191C27; --panel2:#222634; --rule:#2E3344; --text:#E4E6EE; --muted:#9AA0B4;
+  --accent:#93A3FF; --accent-soft:#232A4A; --gold:#D9B060; --gold-soft:#2A2516; --warn:#F09A84; --warn-soft:#33201B;
+  --node-stroke:#C9CCD8; --shadow:0 8px 28px rgba(0,0,0,.5); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--ui);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:12px;height:56px;padding:0 16px}
+.brand{font-family:var(--read);font-weight:700;font-size:18px;color:var(--text);white-space:nowrap}
+.brand small{font-family:var(--ui);font-weight:400;color:var(--muted);font-size:13px;margin-left:8px}
+.menu-btn,.theme-btn{border:1px solid var(--rule);background:var(--panel);color:var(--text);border-radius:6px;height:34px;min-width:34px;font:inherit;font-size:16px;cursor:pointer;padding:0 8px}
+.menu-btn{display:none}
+.search{flex:1;max-width:420px;margin-left:auto;position:relative}
+.search input{width:100%;height:34px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);color:var(--text);padding:0 10px;font:inherit;font-size:14px}
+.results{position:absolute;top:40px;left:0;right:0;background:var(--bg);border:1px solid var(--rule);border-radius:8px;box-shadow:var(--shadow);max-height:60vh;overflow:auto;display:none}
+.results a{display:block;padding:9px 12px;border-bottom:1px solid var(--rule);color:var(--text)}
+.results a:hover,.results a.sel{background:var(--accent-soft);text-decoration:none}
+.results b{display:block;font-weight:600;font-size:14px}
+.results span{display:block;font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* layout */
+.wrap{display:grid;grid-template-columns:280px minmax(0,1fr) 220px;min-height:calc(100% - 56px)}
+.side{border-right:1px solid var(--rule);background:var(--panel);position:sticky;top:calc(env(safe-area-inset-top,0px) + 56px);height:calc(100vh - 56px - env(safe-area-inset-top,0px));overflow:auto;padding:14px 10px 40px}
+.side details{margin:2px 0}
+.side summary{cursor:pointer;list-style:none;font-weight:600;font-size:13.5px;padding:7px 8px;border-radius:6px;color:var(--text)}
+.side summary::-webkit-details-marker{display:none}
+.side summary::before{content:"▸";display:inline-block;width:14px;color:var(--muted);transition:transform .15s}
+.side details[open]>summary::before{transform:rotate(90deg)}
+.side .grp{font-size:12px;color:var(--muted);padding:8px 8px 3px 22px}
+.side a{display:block;font-size:13.5px;color:var(--text);padding:5px 8px 5px 22px;border-radius:6px;line-height:1.35}
+.side a:hover{background:var(--panel2);text-decoration:none}
+.side a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.main{min-width:0;padding:28px 40px 80px}
+.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 56px);height:calc(100vh - 56px);overflow:auto;padding:28px 16px 40px 8px;font-size:13px}
+.toc h4{margin:0 0 8px;font-size:12.5px;color:var(--muted);font-weight:600}
+.toc a{display:block;color:var(--muted);padding:3px 0 3px 10px;border-left:2px solid var(--rule);line-height:1.35}
+.toc a.h3{padding-left:20px;font-size:12.5px}
+.toc a:hover{color:var(--accent);border-left-color:var(--accent);text-decoration:none}
+
+/* article */
+article{max-width:74ch;margin:0 auto}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumbs a{color:var(--muted)}
+article h1{font-family:var(--read);font-size:34px;line-height:1.15;margin:0 0 10px;font-weight:700}
+article .lead{font-family:var(--read);font-size:19px;line-height:1.55;color:var(--muted);margin:0 0 22px}
+article h2{font-family:var(--read);font-size:24px;margin:36px 0 10px;padding-top:8px;border-top:1px solid var(--rule)}
+article h3{font-family:var(--ui);font-size:17px;font-weight:600;margin:26px 0 6px}
+article p,article li{font-family:var(--read);font-size:17.5px;line-height:1.7}
+article li{margin:5px 0}
+article ul,article ol{padding-left:24px}
+article strong{font-weight:600}
+article table{border-collapse:collapse;width:100%;font-size:14.5px;margin:14px 0;font-family:var(--ui)}
+.tablewrap{overflow-x:auto;margin:14px 0}
+.tablewrap table{margin:0;min-width:520px}
+article th,article td{border:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45}
+article th{background:var(--panel);font-weight:600}
+.verse{border-left:3px solid var(--gold);background:var(--gold-soft);padding:12px 16px;margin:16px 0;border-radius:0 6px 6px 0}
+.verse .o{font-family:var(--read);font-style:italic;font-size:18px;line-height:1.6;margin:0}
+.verse .t{font-family:var(--ui);font-size:14px;color:var(--muted);margin:6px 0 0}
+.box{border:1px solid var(--rule);background:var(--panel);border-radius:8px;padding:12px 16px;margin:16px 0}
+.box.note{border-color:var(--accent);background:var(--accent-soft)}
+.box.warn{border-color:var(--warn);background:var(--warn-soft)}
+.box p:first-child{margin-top:0}.box p:last-child{margin-bottom:0}
+.box .k{font-family:var(--ui);font-weight:600;font-size:14px;display:block;margin-bottom:4px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{font-size:12.5px;border:1px solid var(--rule);background:var(--panel);border-radius:20px;padding:3px 10px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:14px 0}
+.cards a{display:block;border:1px solid var(--rule);border-radius:8px;padding:12px 14px;color:var(--text);background:var(--bg)}
+.cards a:hover{border-color:var(--accent);text-decoration:none}
+.cards b{display:block;font-size:15px;margin-bottom:3px}
+.cards span{font-size:13.5px;color:var(--muted);line-height:1.4;display:block}
+a.gl{color:inherit;border-bottom:1.5px dotted var(--accent);cursor:help}
+a.gl:hover{text-decoration:none;color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+.pager a{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;display:block;color:var(--text)}
+.pager a:hover{border-color:var(--accent);text-decoration:none}
+.pager small{display:block;color:var(--muted);font-size:12.5px}
+.pager .n{text-align:right}
+.ref{border-top:1px solid var(--rule);padding:14px 0}
+.ref h3{margin-top:0}
+.ref .lk{font-family:var(--ui);font-size:14px;margin-top:6px}
+.gloss dt{font-weight:600;font-family:var(--ui);font-size:16px;margin-top:18px}
+.gloss dd{margin:4px 0 0;font-family:var(--read);font-size:17px;line-height:1.65}
+
+/* roadmap svg */
+.mapwrap{overflow-x:auto;margin:10px 0 20px;border:1px solid var(--rule);border-radius:10px;background:var(--panel)}
+.mapwrap svg{display:block;margin:0 auto;max-width:100%;height:auto}
+svg .lbl{font-family:var(--ui);font-size:15px;font-weight:600;fill:var(--text)}
+svg .sub{font-family:var(--ui);font-size:12px;fill:var(--muted)}
+svg .band{font-family:var(--ui);font-size:12px;font-weight:600;fill:var(--muted)}
+svg .mark{font-family:var(--ui);font-size:11.5px;fill:var(--warn)}
+svg a:hover .lbl{fill:var(--accent);text-decoration:underline}
+svg .spine{stroke:var(--rule);stroke-width:3}
+svg .ns{stroke:var(--node-stroke);stroke-width:1.5}
+
+/* popover */
+.pop{position:fixed;z-index:80;max-width:340px;background:var(--bg);border:1px solid var(--rule);border-radius:10px;box-shadow:var(--shadow);padding:14px 16px;display:none}
+.pop b{display:block;font-size:15px;margin-bottom:4px}
+.pop p{margin:0;font-family:var(--read);font-size:15.5px;line-height:1.55}
+.pop .more{display:flex;justify-content:space-between;margin-top:10px;font-size:13px}
+.pop button{background:none;border:none;color:var(--muted);font:inherit;cursor:pointer}
+.scrim{display:none}
+
+@media (max-width:1180px){.wrap{grid-template-columns:260px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  .menu-btn{display:inline-block}
+  .brand small{display:none}
+  .side{position:fixed;left:0;top:calc(env(safe-area-inset-top,0px) + 56px);bottom:0;width:86%;max-width:320px;height:auto;z-index:70;transform:translateX(-102%);transition:transform .2s;box-shadow:none;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+  body.nav .side{transform:none;box-shadow:var(--shadow)}
+  body.nav .scrim{display:block;position:fixed;inset:56px 0 0;background:rgba(0,0,0,.35);z-index:65}
+  .main{padding:20px 18px 70px}
+  article h1{font-size:28px}
+  article p,article li{font-size:17px}
+  .pop{left:10px!important;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));top:auto!important;max-width:none}
+  .search{max-width:none}
+  .brand{font-size:16px}
+}
+@media (max-width:420px){.brand{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+a.pdf{font-family:var(--ui);font-size:.82em;white-space:nowrap;border:1px solid var(--rule);border-radius:12px;padding:0 7px;background:var(--panel)}
+.chip a.pdf{border:0;padding:0;background:none;font-size:1em}
+.backlink{font-family:var(--ui);font-size:13px;color:var(--muted);margin-left:10px;white-space:nowrap}
+@media (max-width:860px){.backlink{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  <a class="brand" href="#home">Anurag Sagar<small>The complete guide</small></a>
+  <a class="backlink" href="./">← Library</a><div class="search"><input id="q" type="search" placeholder="Search chapters, people, terms…" aria-label="Search"><div class="results" id="res"></div></div>
+  <button class="theme-btn" id="themeBtn" aria-label="Switch light or dark">☾</button>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <nav class="side" id="side" aria-label="Contents"></nav>
+  <main class="main"><article id="art"></article></main>
+  <aside class="toc" id="toc"></aside>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<script>
+const SECTIONS=[
+ {id:'start',title:'Start here',open:true},
+ {id:'p1',title:'I · Proem: the lover'},
+ {id:'p2',title:'II · The tale of creation'},
+ {id:'p3',title:'III · Gyan comes: the four ages'},
+ {id:'p4',title:'IV · The tale of the future'},
+ {id:'p5',title:'V · Readiness and information'},
+ {id:'p6',title:'VI · Epilogue (editor)'},
+ {id:'ref',title:'Reference'}
+];
+const PDF='anurag-sagar-bhai-jamal-2008.pdf';
+const PAGES=[];
+function P(o){if(typeof o.html==='string'){const h=o.html;o.html=()=>h;}PAGES.push(o);}
+function V(o,t){return '<div class="verse"><p class="o">'+o+'</p>'+(t?'<p class="t">'+t+'</p>':'')+'</div>';}
+function BOX(k,c,cls){return '<div class="box '+(cls||'')+'"><span class="k">'+k+'</span>'+c+'</div>';}
+function CARDS(list){return '<div class="cards">'+list.map(r=>'<a href="#'+r[0]+'"><b>'+r[1]+'</b><span>'+r[2]+'</span></a>').join('')+'</div>';}
+function PG(a,b){return '<a class="pdf" href="'+PDF+'#page='+(a+2)+'" target="_blank" rel="noopener">p. '+a+(b?'–'+b:'')+' ↗</a>';}
+function KND(id,lab){return '<a href="kar-naino-deedar-roadmap.html#'+id+'" target="_blank" rel="noopener">'+lab+' ↗</a>';}
+function TBL(head,rows){return '<table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
+/* chapter template */
+function C(o){
+ let h='<div class="meta"><span class="chip">'+o.part+'</span><span class="chip">PDF '+PG(o.pg[0],o.pg[1])+'</span>'+(o.who?'<span class="chip">'+o.who+'</span>':'')+'</div>';
+ h+='<p class="lead">'+o.lead+'</p>';
+ if(o.map) h+=o.map;
+ h+='<h2>What happens</h2>'+o.story;
+ if(o.deep) h+='<h2>Going deeper</h2>'+o.deep;
+ if(o.ed) h+='<h2>What the editor adds</h2>'+o.ed;
+ if(o.knd) h+='<h2>Where this meets Kar Naino Deedar</h2>'+o.knd;
+ h+='<h2>Read it in the book</h2><p>The full text of this chapter is on '+PG(o.pg[0],o.pg[1])+' of the PDF. The link opens the original at that page.</p>';
+ if(o.rel) h+='<h2>Related pages</h2>'+CARDS(o.rel);
+ return h;
+}
+
+const GLOSSARY={
+ 'sat-purush':{t:'Sat Purush',d:'“The True Being.” The Lord of Sach Khand, from whom every soul comes as a drop comes from the ocean. Also Adi Purush, Din Dayal, Shabd Parwani. See {{creation}}.'},
+ 'shabda':{t:'The seventeen Shabdas',d:'The “words” Sat Purush spoke to unfold the first creation. Each became a son or power: Kurma, Gyan, Vivek, Kal Niranjan, Sahaj and the rest. See {{creation}}.'},
+ 'kal':{t:'Kal Niranjan',d:'The fifth Shabda: time, death and the ruler of the three lower worlds. Also Dharam Rai, Yama, Alakh Niranjan, Onkar, Jagannath. Born from the most glorious part of Sat Purush, which is why his claim to be God is believable. See {{c-kal}}.'},
+ 'dharam-rai':{t:'Dharam Rai',d:'Kal in his role as judge: the lord of law who keeps the account of every deed. He is scrupulously fair within his worlds, “an eye for an eye.”'},
+ 'adhya':{t:'Adhya (Ashtangi)',d:'The eight-armed female power Sat Purush made to carry the seed of souls to Kal. Swallowed by him, released, and made his consort; mother of Brahma, Vishnu and Shiva. Also Bhavani, Durga, Kali, Shakti, Maya. See {{curse}}.'},
+ 'kurma':{t:'Kurma',d:'The second Shabda, the tortoise-power that held all the materials of the lower creation. Kal tore them out of him. His lower reflection, “son Kurma,” holds up the earth.'},
+ 'gyan':{t:'Gyan / Gyani',d:'The third Shabda: knowledge in the highest sense. He comes in every age to wake souls: as Achint before the ages, then Sat Sukrit, Maninder, Karunamai and Kabir. Kal also calls him Yogjit.'},
+ 'sahaj':{t:'Sahaj',d:'The sixth Shabda: effortlessness. Sat Purush’s messenger to Kal in the creation story. Also a word for the natural, easy path.'},
+ 'yogjit':{t:'Yogjit',d:'“Victorious through yoga.” The power Sat Purush sends to strike Kal and expel him from Mansarovar. Kal later uses the name for Gyani.'},
+ 'mansarovar':{t:'Mansarovar',d:'The lake of nectar where Kal first lived and met Adhya. Sant Mat places it at Daswan Dwar; bathing there makes the soul a swan.'},
+ 'sohang':{t:'Sohang / Jiva-Sohang',d:'“I am That.” The seed of the soul that Sat Purush gave Adhya: the soul as a drop of the ocean, the same essence as its source.'},
+ 'jiva':{t:'Jiva',d:'The soul while covered and forgetful, caught in bodies and karma.'},
+ 'hansa':{t:'Hansa',d:'The swan: a soul that has woken, left the crow’s habits, and feeds only on the pearls of Naam. It separates milk from water.'},
+ 'lakh':{t:'Lakh and crore',d:'Indian numbers: a lakh is 100,000; a crore is 100 lakh, ten million. “84 lakh” species is 8.4 million.'},
+ 'yuga':{t:'Yugas',d:'The four ages: Sat (truth), Treta, Dwapar and Kali (the iron age, now). Gyani comes once in each, under a different name. See {{ages}}.'},
+ 'arti':{t:'Arti and chauka',d:'The initiation ceremony of the text: a white canopy, a square (chauka) on a sandalwood slab, white sweets, fruit, a coconut broken “on Kal’s head,” a straw broken, water drunk. The editor reads it as an acted-out parable of the inner path. See {{c-arti}}.'},
+ 'passport':{t:'Passport (parwana)',d:'The “sign of union” Gyani gives at initiation: the Naam that lets a soul pass Kal’s guards. Kal begged to be told it and was refused.'},
+ 'sar-shabd':{t:'Essential Shabd (Sar Shabd)',d:'The real Name: bodiless, wordless, not a mantra or a spoken repetition, “the unrepeated repetition.” It alone liberates.'},
+ 'naam':{t:'Naam / Sat Naam',d:'The Name of Sat Purush: in this book not a word but the living Sound Current itself, which the master connects the disciple to.'},
+ 'simran':{t:'Simran',d:'Remembrance: repeating the master’s names with attention. It collects the soul and drives off Kal’s messengers.'},
+ 'dhyan':{t:'Dhyan',d:'Contemplation, especially of the master’s form.'},
+ 'doot':{t:'Doot',d:'A messenger of Kal. There are twelve who found the twelve paths, and four greater ones who lead them. See {{paths}} and {{messengers}}.'},
+ 'twelve-paths':{t:'The twelve paths',d:'Kal’s counterfeit paths, all preached in Kabir’s name. See {{paths}}.'},
+ 'nad':{t:'Nad and Bind',d:'Nad is the spiritual line, passed on through the Shabd; Bind is the bodily line, passed on by birth. Kabir says the Shabd never passes by seed alone. See {{nadbind}}.'},
+ 'embodiments':{t:'The forty-two Embodiments',d:'The line of guides Kabir establishes through Dharam Das’s son Chudamani, to keep the path alive in the Kali Yuga. See {{chudamani}}.'},
+ 'chudamani':{t:'Chudamani (Muktamuni)',d:'Dharam Das’s son, conceived “through attention” by a sign written on a betel leaf; the first of the forty-two Embodiments.'},
+ 'dharam-das':{t:'Dharam Das',d:'Kabir’s disciple and successor, and his partner in the whole dialogue. In earlier lives he was Sukrit, Har, Kulpati, Chandan Sahu and Niru. See {{births}}.'},
+ 'sukrit':{t:'Sukrit',d:'Dharam Das’s name as a pure soul before his first birth: sent by Sat Purush to wake souls, then trapped by Kal.'},
+ 'narayan':{t:'Narayan Das',d:'Dharam Das’s son who rejected Kabir: the first of Kal’s twelve messengers, Mritu Andha, born in his house.'},
+ 'tika':{t:'Tika',d:'The reservoir of attention behind the eyes. Khemsari is told to keep his attention in Naam “until the tika fills.”'},
+ 'parmarth':{t:'Parmarth',d:'Selfless service: giving without counting, like the cow that eats grass and gives milk. See {{parmarth}}.'},
+ 'chaurasi':{t:'The wheel of 84',d:'The 8.4 million species a soul can be born into. The book says the wheel was made because humans did not accept the Shabd.'},
+ 'onkar':{t:'Onkar',d:'“The form of Om.” The sound of Trikuti and the root of the Vedas. The book says plainly: Onkar is Niranjan.'},
+ 'vedas':{t:'The Vedas',d:'In this book the Vedas come out of Kal’s breath while he practises yoga. They know the creator of the three worlds but not Sat Purush.'},
+ 'bhirangi':{t:'Bhirangi',d:'An insect that, by its sound, turns another insect into its own kind: the image of the master remaking the disciple. See {{dead}}.'},
+ 'anul':{t:'The anul bird',d:'A mythic bird whose chick hatches in mid-air, realises the earth is not home, and flies back to its parents on its own. See {{anul}}.'},
+ 'jambu':{t:'Jambu Island',d:'Jambudvipa: the old name for the Indian subcontinent.'},
+ 'jagannath':{t:'Jagannath',d:'The temple at Puri. In the text Kal asks Kabir to help establish it; he does, and the idols then all take Kabir’s form. See {{jagannath}}.'},
+ 'gurumukh':{t:'Gurumukh',d:'One whose face is turned to the guru; in the editor’s usage, a perfect master in the line from Kabir and Nanak.'},
+ 'surat':{t:'Surat',d:'Attention: the soul’s own current of awareness, which the Shabd draws upward.'},
+ 'satguru':{t:'Satguru',d:'The true master: the one who leads from darkness to light, connects the soul to the Shabd and takes it home.'}
+};
+
+/* ---------- diagrams ---------- */
+function FAMILY(){
+ const W=760,s=[];
+ s.push('<svg viewBox="0 0 '+W+' 560" width="'+W+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Family tree of creation in the Anurag Sagar">');
+ function box(x,y,w,t,sub,id,fill,dash){s.push('<a href="#'+id+'"><rect x="'+(x-w/2)+'" y="'+y+'" width="'+w+'" height="'+(sub?44:30)+'" rx="8" class="ns" fill="'+(fill||'var(--bg)')+'"'+(dash?' stroke-dasharray="4 3"':'')+'/><text class="lbl" x="'+x+'" y="'+(y+19)+'" text-anchor="middle">'+t+'</text>'+(sub?'<text class="sub" x="'+x+'" y="'+(y+36)+'" text-anchor="middle">'+sub+'</text>':'')+'</a>');}
+ function ln(x1,y1,x2,y2,d){s.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="var(--muted)" stroke-width="1.3"'+(d?' stroke-dasharray="4 4"':'')+'/>');}
+ s.push('<rect x="8" y="8" width="'+(W-16)+'" height="176" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4"/><text class="band" x="'+(W-18)+'" y="26" text-anchor="end">Sach Khand: the true creation</text>');
+ box(380,30,190,'Sat Purush','the True Being','creation','var(--gold-soft)');
+ const sons=[['Kurma','2nd','austerity'],['Gyan','3rd · Kabir','creation'],['Vivek','4th','creation'],['Kal Niranjan','5th','austerity'],['Sahaj','6th · messenger','austerity'],['…11 more','to the 17th','creation']];
+ sons.forEach((r,i)=>{const x=78+i*121;ln(380,74,x,118);box(x,118,112,r[0],r[1],r[2],i===3?'var(--warn-soft)':(i===1?'var(--accent-soft)':null));});
+ box(380,200,170,'Adhya / Ashtangi','made to carry the soul-seed','curse','var(--bg)');
+ ln(380,74,380,200,true);
+ s.push('<text class="mark" x="392" y="192">sent down later with the seed of souls</text>');
+ s.push('<rect x="8" y="250" width="'+(W-16)+'" height="300" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4"/><text class="band" x="'+(W-18)+'" y="268" text-anchor="end">The three worlds: Kal’s realm</text>');
+ ln(441,162,300,282);ln(380,244,380,282);
+ box(300,282,150,'Kal + Adhya','consorts after the curse','curse','var(--warn-soft)');
+ s.push('<text class="sub" x="120" y="300" text-anchor="middle">from Kurma, torn open:</text><text class="sub" x="120" y="316" text-anchor="middle">5 elements · 3 gunas</text><text class="sub" x="120" y="332" text-anchor="middle">sun, moon, stars · Varah</text><text class="sub" x="120" y="348" text-anchor="middle">Shesh Nag · son-Kurma</text>');
+ ln(78,162,120,290,true);
+ const g=[['Brahma','eldest','search'],['Vishnu','second','search'],['Mahesh','youngest','search']];
+ g.forEach((r,i)=>{const x=180+i*190;ln(300,326,x,370);box(x,370,130,r[0],r[1],r[2]);});
+ const w=[['Savitri','2nd churning'],['Lakshmi','2nd churning'],['Parvati','2nd churning']];
+ w.forEach((r,i)=>{const x=180+i*190;ln(x,414,x,440);box(x,440,130,r[0],r[1],'churning');});
+ box(640,300,170,'The Vedas','breathed out by Kal','churning');ln(375,300,555,316,true);
+ s.push('<text class="sub" x="380" y="512" text-anchor="middle">Adhya makes the egg-born, Brahma the womb-born, Vishnu the moisture-born, Shiva the seed-born:</text><text class="sub" x="380" y="530" text-anchor="middle">8.4 million species, and gods and demons from the three couples.</text>');
+ s.push('</svg>');return s.join('');
+}
+function AGES(){
+ const rows=[['Sat Yuga','Sat Sukrit','King Dhondhal, Khemsari and his household','12 souls; the first arti','sat'],['Treta Yuga','Maninder','Vichitra Bhat and wife, Queen Mandodari, Madhukar and 16 of his house','Ravana refuses','treta'],['Dwapar Yuga','Karunamai','Queen Indra Mati, King Chandra Vijay, Supach Sudarshan','Kal comes as a snake, then as a false guru','dwapar'],['Kali Yuga','Kabir (1398–1518)','Four gurus, Dharam Das and his family, Chudamani','Twelve paths, four messengers, forty-two Embodiments','births']];
+ const W=760,s=['<svg viewBox="0 0 '+W+' 300" width="'+W+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gyani in the four ages">'];
+ rows.forEach((r,i)=>{const x=16+i*186;s.push('<a href="#'+r[4]+'"><rect x="'+x+'" y="20" width="176" height="260" rx="10" class="ns" fill="'+(i===3?'var(--accent-soft)':'var(--bg)')+'"/><text class="band" x="'+(x+12)+'" y="44">'+r[0]+'</text><text class="lbl" x="'+(x+12)+'" y="70">'+r[1]+'</text>');
+  const words=r[2].split(' ');let line='',yy=100;words.forEach(wd=>{if((line+wd).length>24){s.push('<text class="sub" x="'+(x+12)+'" y="'+yy+'">'+line+'</text>');yy+=17;line='';}line+=wd+' ';});s.push('<text class="sub" x="'+(x+12)+'" y="'+yy+'">'+line+'</text>');
+  yy+=30;line='';r[3].split(' ').forEach(wd=>{if((line+wd).length>24){s.push('<text class="mark" x="'+(x+12)+'" y="'+yy+'">'+line+'</text>');yy+=16;line='';}line+=wd+' ';});s.push('<text class="mark" x="'+(x+12)+'" y="'+yy+'">'+line+'</text></a>');});
+ s.push('<text class="sub" x="16" y="296">Kal’s bargain: few souls in the first three ages, many in the fourth.</text></svg>');return s.join('');
+}
+function BIRTHS(){
+ const st=[['Har & Lakshmi','Dwapar: parents of Supach Sudarshan'],['Kulpati & Maheshwari','Brahmins; Kabir as a child brings gold'],['Chandan Sahu & Udha','Chandawara; the child is ordered thrown in the water'],['Niru & Nima','Muslim weavers of Kashi; they raise him as a son'],['A couple in Mathura','they finally take Naam: Sach Khand'],['Sukrit sent down','trapped by Kal: born as Dharam Das, wife Amin']];
+ const W=760,s=['<svg viewBox="0 0 '+W+' 150" width="'+W+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dharam Das’s earlier births">'];
+ st.forEach((r,i)=>{const x=10+i*125;s.push('<rect x="'+x+'" y="20" width="115" height="100" rx="8" class="ns" fill="'+(i===5?'var(--gold-soft)':'var(--bg)')+'"/><text class="lbl" x="'+(x+8)+'" y="42" style="font-size:12.5px">'+r[0]+'</text>');let line='',yy=62;r[1].split(' ').forEach(wd=>{if((line+wd).length>18){s.push('<text class="sub" x="'+(x+8)+'" y="'+yy+'">'+line+'</text>');yy+=15;line='';}line+=wd+' ';});s.push('<text class="sub" x="'+(x+8)+'" y="'+yy+'">'+line+'</text>');if(i<5)s.push('<text class="band" x="'+(x+117)+'" y="74">›</text>');});
+ s.push('<text class="sub" x="10" y="142">Read left to right. Each couple is reborn together and meets Kabir again.</text></svg>');return s.join('');
+}
+
+/* ---------- START HERE ---------- */
+P({id:'home',sec:'start',title:'The Anurag Sagar: the complete guide',nav:'Overview',html:
+'<p class="lead">A guide to all 720 pages of the Anurag Sagar, “the Ocean of Love,” in Bhai Jamal’s 2008 English edition. It covers every part and chapter, the creation story drawn as maps, Kabir’s visits in the four ages, Kal’s twelve paths and four messengers, the people, and the words. Each page links straight to the matching page of the original.</p>'+
+V('I am telling you this Anurag Sagar, Ocean of Love – only rare Saints will understand.','Kabir to Dharam Das, at the opening of the book · '+PG(70))+
+'<p>The Anurag Sagar is a long dialogue between Kabir and his disciple Dharam Das. Dharam Das asks, and Kabir answers: how the true creation came out of Sat Purush, how one of his sons, Kal, won the lower worlds and trapped the souls in them, how Kabir has come in every age to call them home, and how Kal will counterfeit his path in the age to come. It is the book behind the cosmology that Maharaj Sawan Singh Ji assumes in '+KND('home','Kar Naino Deedar')+'.</p>'+
+'<h2>Where to start</h2>'+CARDS([
+ ['quickstart','Quick start','The whole book in twelve points.'],
+ ['maps','The maps','The family tree of creation and the four ages, drawn.'],
+ ['creation','Part II begins','How Sat Purush unfolded seventeen Shabdas, and Kal among them.'],
+ ['ages','The four ages','Gyani as Sat Sukrit, Maninder, Karunamai and Kabir.'],
+ ['paths','The twelve paths','Kal’s counterfeits, one by one.'],
+ ['people','Who’s who','Every person and power in the story.']
+])+
+'<h2>How this guide is organised</h2>'+TBL(['Section','Book pages','What it holds'],[
+ ['{{quickstart|Start here}}','–','Overview, quick start, how to read, maps, page finder'],
+ ['{{proem|I · Proem}}','57–112','What a lover of God is like; dying while living; the senses; the anul bird'],
+ ['{{creation|II · Creation}}','113–252','Sat Purush, Kal, Kurma, Adhya, the three gods, the 8.4 million species, Kal’s traps'],
+ ['{{pact|III · Gyan comes}}','253–502','Kabir’s pact with Kal, the four ages, Dharam Das, the twelve paths, Chudamani'],
+ ['{{messengers|IV · The future}}','503–582','The four messengers, Nad and Bind, the guru and the disciple'],
+ ['{{readiness|V · Readiness}}','583–644','Who to initiate, the body’s lotuses, the mind, renunciates and householders, the end'],
+ ['{{epilogue|VI · Epilogue}}','645–709','The editor’s closing material'],
+ ['{{people|Reference}}','–','People, glossary, page finder, perspectives']])+
+BOX('Tap any dotted word','<p>Words with a dotted underline, like [[kal]], [[adhya]] or [[hansa]], open a short definition where you are. The search box searches every page and every glossary term.</p>','note')+
+BOX('A guide, not a retelling','<p>This edition is shared under a Creative Commons licence that forbids altered versions of the text (BY-NC-ND 3.0). So this guide describes, maps and explains the book in its own words, and sends you to the original for the text itself: every page has its page links. Quotations are kept short.</p>')+
+BOX('Two voices in one book','<p>About half of the PDF is the editor’s commentary, printed in boxes headed “Illustrations,” mostly quotations from Kirpal Singh plus the editor’s own views on present-day teachers and movements. This guide keeps the two apart: <strong>What happens</strong> is Kabir’s text; <strong>What the editor adds</strong> is Bhai Jamal’s. See {{howto}}.</p>','warn')});
+
+P({id:'quickstart',sec:'start',title:'Quick start: the book in twelve points',nav:'Quick start',html:
+'<p class="lead">If you read nothing else, read this. Each point links to the chapter where it is told in full.</p><ol>'+
+'<li><strong>Before anything existed, Sat Purush was hidden in himself “like oil in a lotus.”</strong> He spoke seventeen Shabdas; from them came sixteen sons and the true worlds. Kal Niranjan was the fifth, made from the most glorious part of him. {{creation}}</li>'+
+'<li><strong>Kal won the lower worlds by austerity:</strong> seventy ages on one foot, then seventy more, then sixty-four. Sat Purush is “controlled by service” and gave him what he asked. {{austerity}}</li>'+
+'<li><strong>The materials were in Kurma.</strong> Kal was told to bow and ask; instead he clawed them out: elements, gunas, sun, moon and stars. {{austerity}}</li>'+
+'<li><strong>Adhya carried the seed of souls.</strong> Kal swallowed her, was struck down and banished from Sat Purush’s realm, and cursed to devour a lakh of beings a day. He then made her his consort. {{curse}}</li>'+
+'<li><strong>Their sons Brahma, Vishnu and Shiva run creation for a father they never see.</strong> Kal breathes out the Vedas, hides in the void, and tells Adhya never to reveal him. {{churning}}</li>'+
+'<li><strong>Brahma lies about seeing his father, and everyone gets cursed.</strong> Vishnu tells the truth and is shown a light he takes for God; Kabir says that light is Kal. {{search}}</li>'+
+'<li><strong>Only the human body has all five elements</strong> and can know God; the wheel of 8.4 million species was made because humans did not take the Shabd. {{four-kinds}}</li>'+
+'<li><strong>Kal traps souls with good things:</strong> scriptures, pilgrimages, fasts, auspicious days, even yoga. “Whatever you are attached to, there you go.” {{traps}}</li>'+
+'<li><strong>Gyani defeats Kal but will not use force.</strong> He agrees to take only willing souls: few in three ages, many in the Kali Yuga. Kal is allowed twelve counterfeit paths in Kabir’s name. {{pact}}</li>'+
+'<li><strong>In every age a few recognise him:</strong> Khemsari, Mandodari, Madhukar, Queen Indra Mati, Supach Sudarshan. {{ages}}</li>'+
+'<li><strong>In the Kali Yuga he finds Dharam Das,</strong> whose four earlier lives he traces, initiates him, and founds the line of forty-two Embodiments through his son Chudamani. His other son is Kal’s first messenger. {{births}} · {{chudamani}}</li>'+
+'<li><strong>Kal will send four messengers and twelve paths,</strong> all calling themselves “Kabir.” The test is the Shabd itself, love for a living master, and freedom from ego, including the ego of a holy family. {{messengers}} · {{nadbind}}</li></ol>'});
+
+P({id:'howto',sec:'start',title:'How to read this book and this guide',nav:'How to read',html:
+'<p class="lead">The PDF has 720 pages and three layers. Knowing which is which makes it far easier to read.</p>'+
+TBL(['Layer','Where','What it is'],[
+ ['Kabir’s text','The dialogue itself: “Dharam Das said … Kabir said …”, with sung passages marked “Hymn”','The Anurag Sagar proper, in English translation'],
+ ['Illustrations','Boxes between • marks after almost every section','The editor’s notes: definitions, long quotations from Kirpal Singh, Sawan Singh, Guru Nanak, the Bible, Annie Besant and others, and comments on contemporary groups'],
+ ['Front and back matter','pp. 1–56 and 645–709','Foreword (a letter by Sawan Singh), explanations, a cast list, the editor’s preface, epilogue and closing essays']])+
+'<h2>Who made this edition</h2><p>Bhai Jamal is the pen name of a disciple of Kirpal Singh (1894–1974), and the edition is written from that lineage. The dedication, preface and many notes present Kirpal Singh as the Almighty himself, and some notes name living teachers and organisations as false. This guide reports those views as the editor’s and does not repeat the attacks on named people.</p>'+
+'<h2>How each chapter page works</h2>'+TBL(['Block','What it contains'],[
+ ['Chips','Which part of the book, the page range (a link into the PDF), and the main people'],
+ ['What happens','A summary in plain English of Kabir’s text for that chapter'],
+ ['Going deeper','Background the book assumes: names, Hindu stories it retells, how it fits the whole'],
+ ['What the editor adds','The main points of the Illustrations boxes for that chapter'],
+ ['Where this meets Kar Naino Deedar','Links into the roadmap of Sawan Singh’s discourse, where the two overlap']])+
+'<h2>Page numbers</h2><p>All page numbers are the book’s printed numbers. The links open the PDF at the right place (the PDF’s own page count runs two ahead).</p>'+
+'<h2>The licence</h2><p>The edition is licensed CC BY-NC-ND 3.0: you may copy and share it unaltered, with the editor’s name, and not for money. The PDF in this library is the original file, unchanged. This guide is commentary on it, not a version of it.</p>'});
+
+P({id:'maps',sec:'start',title:'The maps: creation and the four ages',nav:'The maps',html:
+'<p class="lead">Two pictures hold most of the book. Tap any box to open its chapter.</p>'+
+'<h2>The family tree of creation</h2><div class="mapwrap">'+FAMILY()+'</div>'+
+'<ul><li>The <strong>top box</strong> is the true creation: Sat Purush and the powers he spoke. Gyan (blue) is the one who comes as Kabir; Kal (red) is the one who falls.</li><li><strong>Dashed lines</strong> show what came down later: Adhya with the seed of souls, and the materials torn from Kurma.</li><li>The <strong>bottom box</strong> is the three worlds, run by Kal’s family.</li></ul>'+
+'<h2>Gyani in the four ages</h2><div class="mapwrap">'+AGES()+'</div>'+
+'<h2>Dharam Das’s earlier births</h2><div class="mapwrap">'+BIRTHS()+'</div>'+
+'<h2>The book at a glance</h2>'+TBL(['Part','Pages','Turning point'],[
+ ['I · Proem','57–112','Love is the qualification: the deer, the moth, the sati, the warrior'],
+ ['II · Creation','113–252','Kal swallows Adhya; Brahma lies; souls are burned and cry out'],
+ ['III · Gyan comes','253–502','The pact; four ages; Dharam Das; twelve paths; Chudamani'],
+ ['IV · Future','503–582','Four messengers; Nad over Bind; faith in the master'],
+ ['V · Readiness','583–644','Practical rules, and the end of the dialogue'],
+ ['VI · Epilogue','645–709','The editor’s closing material']]),
+after:a=>{}});
+
+P({id:'finder',sec:'start',title:'Page finder: every chapter of the book',nav:'Page finder',html:()=>
+'<p class="lead">The book’s own table of contents, with a link to each page of the original and to the guide page that covers it.</p>'+
+TBL(['Chapter','Book page','Guide'],[
+['Foreword (Sawan Singh)','13','{{front|Front matter}}'],['Fundamental explanations; inner sounds','25, 28','{{front|Front matter}}'],['Preface: a salute and advice','37','{{front|Front matter}}'],['The protagonists and persons','45','{{people|Who’s who}}'],
+['I. Introduction, prologue, hymn of grace, Guru Dev','59–75','{{proem|Proem}}'],['The indications of a lover','76','{{lover|The lover}}'],['Death while being alive; the senses','87–100','{{dead|Dying while living}}'],['Paradigm of the anul bird','101','{{anul|The anul bird}}'],
+['II.1 In the beginning','115','{{creation|In the beginning}}'],['II.2 The devotion of Niranjan; Kurma','126–141','{{austerity|Kal’s austerities}}'],['The frowardness of Niranjan','142','{{curse|Adhya and the curse}}'],['II.3 Creation of the lower worlds; churnings','152–165','{{churning|The three sons}}'],['Brahma’s search; the curses; Vishnu turns black','166–202','{{search|The search for the father}}'],['II.4 The four kinds of life','203–233','{{four-kinds|Four kinds of life}}'],['II.5 Kal traps the jivas','234–252','{{traps|Kal’s snares}}'],
+['III.1 Before the embodiments','255–277','{{pact|The pact}}'],['III.2 Sat Yuga: Sat Sukrit','278','{{sat|Sat Yuga}}'],['III.3 Treta Yuga: Maninder','290','{{treta|Treta Yuga}}'],['III.4 Dwapar Yuga: Karunamai; Indra Mati','304–342','{{dwapar|Dwapar Yuga}}'],['Supach Sudarshan','343','{{sudarshan|Supach Sudarshan}}'],['III.5 Kali Yuga: Kabir; Jagannath','351–370','{{jagannath|Jagannath}}'],['Four gurus; Dharam Das’s births','371–397','{{births|Dharam Das}}'],['Performing arti; Narayan Das','398–413','{{c-arti|The initiation}}'],['The twelve paths','414–485','{{paths|Twelve paths}}'],['Chudamani; forty-two Embodiments','486–502','{{chudamani|Chudamani}}'],
+['IV. Kal’s four messengers','505–543','{{messengers|Four messengers}}'],['Lecture about the future; Nad','544–577','{{nadbind|Nad and Bind}}'],['Guru and disciple','578','{{guru|Guru and disciple}}'],
+['V. Readiness; the lotus body','585–598','{{readiness|Readiness}}'],['The sinfulness of the mind; Niranjan’s character','599–609','{{mind|The mind}}'],['Signs of the path; renunciates; householders; arti','610–629','{{ways|Ways of living}}'],['Carelessness; precaution; parmarth','630–640','{{parmarth|Cuckoo, swan, cow}}'],['The end; the summary','641–643','{{end|The end}}'],
+['VI. Epilogue and closure','645–709','{{epilogue|Epilogue}}']].map(r=>[r[0],r[1].split(/[,–]/)[0]?PG(+r[1].split(/[,–]/)[0].trim(),r[1].includes('–')?+r[1].split('–')[1]:0):'',r[2]]))});
+
+const PI='Part I · Proem',PII='Part II · Creation';
+P({id:'front',sec:'p1',title:'Front matter: foreword, explanations, preface',nav:'Front matter',html:C({part:'Front matter',pg:[1,56],who:'Sawan Singh · Kirpal Singh · Bhai Jamal',
+lead:'Before Kabir speaks, the edition sets out its frame: a letter by Sawan Singh on mind and karma, short definitions in Kirpal Singh’s words, a warning about inner sounds, the editor’s devotional preface, and a cast list.',
+story:'<p><strong>The foreword '+PG(13,24)+'</strong> is a letter by Hazur Sawan Singh. Its points carry through the whole book:</p><ul><li>The Creator and the soul are linked by the Sound Current; [[kal|Kal]] comes between them as mind and form.</li><li>There are three minds: the innermost mind of Brahm in Trikuti, the astral mind in Sahasdal Kanwal, and the scattered “pindi” mind below the eyes.</li><li>Seen from the top, everything is His play; seen from below, each of us is the doer and answers for it. Both views are right.</li><li>Karma comes in three kinds. A farmer lives on last year’s crop (fate), sows freely for next year (new karma), and keeps a store he has forgotten (reserve).</li><li>Fate is stored in the eight-petalled lotus above the eyes, the reserve at the top of Trikuti. Only past Trikuti is the soul free of karma.</li><li>Good deeds bind as much as bad ones: “fetters of gold and fetters of iron.” The way out is the Sound Current, which saints connect us to.</li></ul>'+
+'<p><strong>Fundamental explanations '+PG(25,27)+'</strong>: there is one Master, Sat Purush, who works through human “poles”; “guru” means the one who leads from darkness (gu) to light (ru); the mind has four faculties (chit, manas, buddhi, ahankar).</p>'+
+'<p><strong>The inner sounds '+PG(28,33)+'</strong>: sound heard from the right side is said to pull upward; from the left, downward. Rumi is quoted warning that low sounds can imitate high ones.</p>'+
+'<p><strong>Preface '+PG(37,41)+'</strong>: Bhai Jamal’s salutation to every level of creation, ending in praise of Kirpal Singh as the Absolute.</p>'+
+'<p><strong>The protagonists '+PG(45,55)+'</strong>: a cast list of the sixteen Shabdas, Adhya, Dharam Das, Kal, the messengers and the people of the tale, followed by lists of people from the editor’s notes. See {{people}}.</p>',
+ed:'<p>The editor’s note to the reader '+PG(11)+' sets the tone: the book is “a hint about the setting,” not the path; only contact with the Shabd through a living master ends the drama. Anyone who misuses the book for his own ends “falls prey to the four messengers of Kal.”</p>',
+rel:[['people','Who’s who','The full cast.'],['quickstart','Quick start','The story in twelve points.']]})});
+
+P({id:'proem',sec:'p1',title:'Introduction, prologue and the Satguru',nav:'Prologue and Guru Dev',html:C({part:PI,pg:[57,75],
+lead:'The book opens by naming its subject and its condition. The subject is the drama of creation; the condition is love, because only a lover will understand it.',
+story:'<p><strong>The prologue '+PG(61)+'</strong> gives the whole story in a few lines: Sat Purush lived hidden, made the souls and rejoiced in them, spoke seventeen Shabdas, and sent the third, Gyan, into creation. Gyan, the “Eternal Traveller,” is known in our age as Kabir.</p>'+
+'<p><strong>The hymn of grace '+PG(67)+'</strong>: Kabir salutes the Satguru, who lit the lamp, opened the veil and showed him the inconceivable God that scholars labour after.</p>'+
+'<p><strong>Guru Dev '+PG(70)+'</strong>: the master is an ocean of grace, but rare are those who know his secret. Only the one who tests the Shabd, listens wholly and lets the teaching settle in him will understand. Only those with love in their hearts will reach it.</p>',
+deep:'<p><strong>Why “Ocean of Love.”</strong> <em>Anurag</em> means love or attachment of the heart; <em>sagar</em> is ocean. The title states the method: what follows is told for lovers, and Kabir keeps returning to love as the only qualification.</p><p><strong>Guru, Guru Dev, Satguru.</strong> The editor’s note on p. 68 distinguishes three names for one power: the guru who teaches in a body, the Guru Dev or radiant form met inside, and the Satguru, the power of truth working through both.</p>',
+ed:'<p>The introduction '+PG(59,60)+' says this version tells creation “as it really happened,” and that the editor has deliberately added present-day Sant Mat matters. A page of quotations follows '+PG(62,63)+': a UN prayer, Tagore, Gandhi and Max Planck on God and matter.</p>',
+rel:[['lover','The lover','What love looks like.'],['creation','In the beginning','The full story.']]})});
+
+P({id:'lover',sec:'p1',title:'The indications of a lover',nav:'The lover',html:C({part:PI,pg:[76,86],who:'Dharam Das asks',
+lead:'Dharam Das asks the first question of the book: without love the soul is not freed, so what does a lover look like? Kabir answers with four images.',
+story:'<ul><li><strong>The deer</strong> runs toward the hunter’s music and gives its head for it without fear.</li><li><strong>The moth</strong> goes straight into the flame.</li><li><strong>The sati</strong> walks to her husband’s pyre while relatives plead, offer her son and wealth, and she does not turn back.</li><li><strong>The warrior</strong> marches forward in battle without looking behind.</li></ul><p>A real lover meditates on the Naam until family is forgotten and life looks like a dream. Kabir is blunt about the world: nothing goes with us at the end, not even the body we love. Only one being can release us at death, the Satguru, who defeats Kal and takes the soul to the “motionless plane” where Sat Purush is.</p>',
+deep:'<p><strong>The sati image.</strong> Kabir uses the widow on the pyre as a poetic image of total faithfulness: the soul as wife, God as husband. The editor’s note '+PG(81)+' says plainly that Kabir, like the other masters, opposed the practice itself and kept only the image.</p><p><strong>Dying while living.</strong> All four images point to the next chapter: the lover dies to the world before death comes.</p>',
+ed:'<p>The notes add the five koshas or sheaths of the soul '+PG(79,80)+', and a long note on [[kal|Kal]] '+PG(83,85)+': he was meant to carry Sat Purush’s glory into the lower creation but put himself in its place; within his worlds he is strictly just; he is like the Gnostics’ demiurge. Sehjo Bai’s poem on why the guru is praised above God is quoted '+PG(84)+'.</p>',
+rel:[['dead','Dying while living','The next chapter.'],['c-kal','Who Kal is','The concept page.']]})});
+
+P({id:'dead',sec:'p1',title:'Death while being alive, and the senses',nav:'Dying while living',html:C({part:PI,pg:[87,100],
+lead:'How can this life “die” before death? Kabir answers with images of transformation, then gives sense-by-sense instructions.',
+story:'<ul><li><strong>The bhirangi.</strong> An insect seizes another with its sound; the one that catches the sound is turned into a bhirangi. Some catch it the first time, some the second or third; those that never catch it stay as they were. So the disciple should catch the master’s teaching.</li><li><strong>The crow and the swan.</strong> The crow that merges in the Shabd and drops its desires becomes a [[hansa]].</li><li><strong>The earth</strong> is smeared with sandalwood by some and dirt by others and hates no one.</li><li><strong>The sugar cane</strong> is cut, crushed and boiled into jaggery, then sugar, then candy. Suffering borne under the master’s grace refines the disciple the same way.</li></ul><p>A true sadhu, Kabir says, is one who lives as dead while alive, has controlled the five senses, and drinks the nectar of Naam day and night.</p>'+
+'<h3>The control of the senses '+PG(96,97)+'</h3><p>Let the eyes look only for God’s form and see beautiful and ugly as the same. Let the ears bear good words and bad. Let the tongue not care whether food is tasty or plain. The sex organ he calls the hardest; lust has plundered gods and sages alike. When a wave of lust rises, wake up, turn the attention to the Shabd, keep quiet and drink the nectar of Naam.</p>',
+deep:'<p>The bhirangi is the image Kirpal Singh used for [[simran]]: repetition grafts a new life onto the old one '+PG(91,92)+'.</p>',
+ed:'<p>The editor defines a true <em>sadh</em> as one who has reached Daswan Dwar, the soul shining like twelve suns '+PG(92,95)+', and says married life lived rightly counts as chaste in Sant Mat '+PG(98)+'.</p>',
+knd:'<p>The same teaching on lust as the enemy of Naam is in '+KND('t4','Thread 4')+' and '+KND('lust','the page on lust and the gaze')+'.</p>',
+rel:[['anul','The anul bird','The Essential Shabd.'],['lover','The lover','The previous chapter.']]})});
+
+P({id:'anul',sec:'p1',title:'The anul bird and the Essential Shabd',nav:'The anul bird',html:C({part:PI,pg:[101,112],
+lead:'The most famous parable in the book: a bird born in mid-air that finds its own way home. Then Kabir defines the one Name that liberates.',
+story:'<p>The anul bird lives in the sky and never lands. It lays its egg in the air; the egg hatches as it falls; the chick opens its eyes and grows wings on the way down. Nearing the ground it realises this is not its home, and flies back up to its parents. They do not come down to fetch it; it goes home by itself. Many birds live in the world; very few are anul birds. Just so, few souls merge in Naam and return to Sach Khand.</p>'+
+'<p>Pilgrimage does not do it: a person may live in Kashi for ages, bathe at every one of the sixty-eight sacred places, and still go to hell without the [[sar-shabd|Essential Shabd]]. Kabir describes it:</p><ul><li>It is bodiless, elementless and wordless.</li><li>It is not a word, a mantra or a repetition with the tongue.</li><li>It sounds without a tongue; the rosary turns without hands. The book calls it “the unrepeated repetition.”</li><li>Connected to it, the soul sees the infinite-petalled lotus and goes on to Agam.</li><li>A single soul’s radiance equals sixteen suns.</li></ul><p>Dharam Das rejoices “like a blind man given eyes,” and Kabir names the condition: those who give body, mind and wealth to the master are dearest; those who show love on the face and keep fraud in the heart cannot reach Sach Khand.</p>',
+deep:'<p>The editor stresses the anul bird is a parable, not zoology '+PG(106)+', and recalls that Kabir left Kashi to die at Magahar, to mock the belief that dying in Kashi saves you.</p>',
+ed:'<p>Long notes follow on simran, the thousand-petalled lotus, how collective thoughts gather in the astral plane, the smells of different thoughts, and extracts from Annie Besant on the astral body '+PG(107,112)+'.</p>',
+rel:[['creation','Part II: In the beginning','Dharam Das asks how it all began.']]})});
+
+/* ---------- PART II ---------- */
+P({id:'creation',sec:'p2',title:'In the beginning: the seventeen Shabdas',nav:'1 · In the beginning',html:C({part:PII,pg:[115,125],who:'Sat Purush',
+lead:'Dharam Das asks the great questions: where is home, how was Kal born, how did souls fall into his hands. Kabir begins before time.',
+story:'<p>There was no earth or sky, no Brahma, Vishnu or Shiva, no Vedas or Puranas. All of it lay in [[sat-purush|Sat Purush]] “like the shadow in the banyan tree.” The Vedas cannot describe that time; they did not exist yet.</p><p>Sat Purush lived hidden, “as oil is hidden in the lotus.” By his will he made the souls, and looking at them he was happy. Then he spoke:</p>'+
+TBL(['Shabda','What came'],[['1st','The worlds and the ocean; his throne on a lotus; 88,000 islands; his fragrant desire'],['2nd','[[kurma|Kurma]], attached to his feet'],['3rd','[[gyan|Gyan]], told to go into creation: later Kabir'],['4th','Vivek, discrimination'],['5th','<strong>[[kal|Kal Niranjan]]</strong>, “from the most glorious part” of Sat Purush’s body'],['6th–16th','Sahaj, Santosh, Surat, Infinite Happiness, Forgiveness, Nishkam, Jal-Rangi, Achint, Love, Din Dayal, Patience'],['17th','Yoga and the Saints']])+
+'<p>In every world the souls, parts of his essence, lived on nectar in endless happiness. All worlds took their light from Sach Khand; even the sun and moon shine with the light of one of his hairs.</p>',
+deep:'<p><strong>Why Kal is dangerous.</strong> The text says he troubles souls precisely because he came from the most glorious part of Sat Purush. His splendour makes his claim to be God believable.</p><p><strong>Counting.</strong> The text speaks of seventeen Shabdas and “sixteen sons”: the first Shabda made the worlds, and the seventeenth made yoga and the saints rather than a son.</p>',
+ed:'<p>The four highest worlds are Sat Lok, Alakh, Agam and Anami, the last with “neither Light nor Sound” '+PG(123)+'. The editor reads the seventeenth Shabda as Surat Shabd Yoga, the one original yoga '+PG(125)+'.</p>',
+knd:'<p>The roadmap’s {{c-kal|concept page on Kal}} is built on this story: see '+KND('cosmology','The creation story')+'.</p>',
+rel:[['austerity','Kal’s austerities','Next.'],['maps','The maps','The family tree.']]})});
+
+P({id:'austerity',sec:'p2',title:'Kal’s austerities and the tearing of Kurma',nav:'2 · Kal’s austerities',html:C({part:PII,pg:[126,141],who:'Kal · Sahaj · Kurma',
+lead:'Kal earns his kingdom by devotion, then gets its materials by violence. Sat Purush keeps giving, because he is moved by service.',
+story:'<ol><li>Kal stands on one foot for seventy ages. Sat Purush, pleased, sends him to [[mansarovar|Mansarovar]].</li><li>Seventy more ages. [[sahaj|Sahaj]] carries the message: what do you want? Kal asks for a bigger place, the world of the gods or one of his own. He is given the three worlds and the “void plane” to build in.</li><li>He does not know how. Sat Purush: everything you need is in [[kurma|Kurma]]; bow your head and ask him.</li><li>Kal goes proud and does not greet him. Kurma is twelve units tall and calm; Kal is six. Kal claws at his heads and tears his stomach. Out come air, the five elements, sun, moon and stars, the line of Brahma, Vishnu and Shiva, the fish and boar incarnations, the serpent Shesh Nag. From Kurma’s sweat come the waters; the earth floats on them like cream on milk.</li><li>Kurma complains. Sat Purush: he is your younger brother; elders overlook the faults of the young.</li><li>Kal has worlds but no life in them. Sixty-four more ages on one foot, asking for the seed. Sat Purush “does not look at good or bad deeds; he is controlled by service.”</li><li>Sat Purush makes [[adhya|Adhya]], a woman with eight arms, gives her the seed of souls ([[sohang|Sohang]]) for 8.4 million species, and sends her to Kal. She asks three boons: always hungry though she eats the world, always a virgin though she weds it, and a consciousness that never dies.</li></ol>',
+deep:'<p><strong>The seed.</strong> Kal can shape, but he cannot make life. The soul comes only from Sat Purush. This is the root of the book’s claim that Kal holds souls but does not own them.</p><p><strong>Son Kurma.</strong> The tortoise that holds up the world in Hindu myth is only a lower reflection of the true Kurma, who stays in Sach Khand.</p>',
+ed:'<p>“Every time a soul goes home willingly, Kal has one seed less” '+PG(136)+'. The editor also adds reflections on women’s roles '+PG(141)+'.</p>',
+rel:[['curse','Adhya and the curse','Next.'],['creation','In the beginning','Previous.']]})});
+
+P({id:'curse',sec:'p2',title:'Adhya swallowed, and Kal cursed',nav:'3 · Adhya and the curse',html:C({part:PII,pg:[142,151],who:'Kal · Adhya · Yogjit',
+lead:'The turning point of creation. Kal swallows the woman carrying the seed of souls, is struck down and shut out of Sat Purush’s realm for ever.',
+story:'<ol><li>At Mansarovar Kal sees Adhya, is overwhelmed by her beauty, and swallows her. She cries out from inside him.</li><li>Sat Purush remembers the attack on Kurma. He curses Kal: he will devour a lakh of beings a day, and a lakh and a quarter will be born. He cannot destroy Kal, his “worthless son,” without drawing all creation back into himself; so he banishes him.</li><li>[[yogjit|Yogjit]] is sent, strikes Kal on the forehead, and Kal falls far from Sach Khand. Adhya comes out of him.</li><li>Kal: Sat Purush made you for me; be my wife. Adhya: you were my elder brother, and since I was in your belly you are my father. Kal: I made sin and virtue; no one will ask me for an account.</li><li>She laughs; they agree. He cuts her a womb with his nail, and from their union come Brahma, Vishnu and Mahesh.</li></ol>',
+deep:'<p><strong>Why Sat Purush does not destroy Kal.</strong> Kal is one of his own Shabdas, part of him. Taking him back would undo the whole manifested creation.</p><p><strong>The lord of sin and virtue.</strong> Kal’s boast is the key to his role as [[dharam-rai|Dharam Rai]]: the moral law of the lower worlds, its rewards and punishments, is his. The saints’ morality, the editor says, is different: it is about returning to the Father '+PG(149,150)+'.</p>',
+ed:'<p>The editor reads Kal swallowing Adhya as hunger for the seed of life, and our eating as a small copy of it; hence the master’s diet and the need for meditation '+PG(148)+'.</p>',
+knd:'<p>The roadmap’s '+KND('cosmology','creation story')+' tells this episode in four lines.</p>',
+rel:[['churning','The three sons','Next.'],['c-kal','Who Kal is','Concept page.']]})});
+
+P({id:'churning',sec:'p2',title:'The three sons, the Vedas and the churning of the ocean',nav:'4 · The three sons',html:C({part:PII,pg:[152,165],who:'Kal · Adhya · Brahma · Vishnu · Mahesh',
+lead:'Kal builds his worlds, hands them to his family, breathes out the Vedas and disappears. The famous churning of the ocean is retold as the making of the lower planes.',
+story:'<p>Kal mixes the five elements and three gunas and gives three drops to Adhya: from them Brahma, Vishnu and Mahesh are born. Then he gives her his orders: rule with these sons; never tell anyone I exist; none of them will ever see me; spread beliefs so that no soul learns of Sat Purush; and when they are grown, send them to churn the ocean. He becomes invisible in the “cave of void consciousness.” Kabir adds the key line of the chapter: understand your own mind as Niranjan.</p>'+
+'<p>While the boys play, Kal practises yoga and the [[vedas|Vedas]] come out with his breath. A voice tells them to live in the ocean with whoever finds them. Then the churnings:</p>'+
+TBL(['Churning','What came out'],[['First','Brahma gets the Vedas, Vishnu fire, Mahesh poison'],['Second','Three women Adhya made: Savitri for Brahma, Lakshmi for Vishnu, Parvati for Shiva. From them gods and demons are born'],['Third','The fourteen jewels: Vishnu takes the nectar, Mahesh the poison']])+
+'<p>Adhya sets the sons to create: she makes the egg-born, Brahma the womb-born, Vishnu the moisture-born, Shiva the seed-born.</p>',
+deep:'<p><strong>The churning of the ocean</strong> (<em>samudra manthan</em>) is one of Hinduism’s best-known stories, in which gods and demons churn the sea for nectar. The Anurag Sagar makes it a family task in Kal’s household and the birth of the scriptures.</p><p><strong>Mind as Niranjan.</strong> Kal does not appear in person below; he works as the mind in each person, which sows and lets the soul reap.</p>',
+ed:'<p>The editor reads the three churnings as the causal, astral and physical planes '+PG(163)+', identifies the sound of Trikuti as Om, Kal’s sound '+PG(163)+', and says flatly that the Vedas are not spiritual documents '+PG(162)+'. He matches the three gods with the archangels Michael, Israel and Gabriel, a reading of his own.</p>',
+rel:[['search','The search for the father','Next.']]})});
+
+P({id:'search',sec:'p2',title:'The search for the father, and the curses',nav:'5 · The search for the father',html:C({part:PII,pg:[166,202],who:'Brahma · Vishnu · Gayatri · Savitri · Adhya',
+lead:'The Vedas tell Brahma there is a hidden creator. Two sons go looking for their father; one lies, one tells the truth, and the lie spreads curses across the whole family.',
+story:'<ol><li>Brahma reads the Vedas: there is one formless Lord, seen as light in the void, head in the heavens, feet below. He asks his mother who his father is. She says she made everything herself. He insists, and she gives in: his head is in the seventh heaven, his feet in the seventh underworld.</li><li>Brahma goes up, Vishnu goes down. Shiva stays and serves his mother.</li><li><strong>Vishnu</strong> nears Shesh Nag, the serpent’s poison turns him black, and a voice tells him to go back and tell the truth; in the Dwapar age, as Krishna, he will subdue the serpent. He returns and admits he failed. His mother kisses him.</li><li><strong>Brahma</strong> meditates on the void for four ages. Adhya makes a girl, Gayatri, from the dirt of her body and sends her to bring him back. Brahma will only return if she swears he saw his father. She will lie if he sleeps with her. Then she makes Savitri (Puhupavati) as a second witness, on the same terms.</li><li>Both testify. Adhya asks Kal inwardly, and he says they lied. She curses all three: no one will worship Brahma, and his line will be priests who sell rituals and think themselves higher than others; Gayatri will have five husbands; Savitri will be reborn as the kevda flower and live among filth.</li><li>Kal turns the curse back on Adhya: she too will have five husbands, in the third age. Gayatri adds: you will be their mother, conceiving without a man.</li></ol>'+
+'<p>Then Adhya gives Vishnu “the darshan of light”: know the mind as the creator, invert your attention, hold the breath and look into the void. He sees coloured clouds and a light and says he has seen the Lord. Kabir: that light is Kal. Like the moth and the flame, it consumes those who love it; Kal has eaten crores of Vishnu’s incarnations.</p><p>Why did Adhya side with Kal? Kabir: like a daughter married into another family, she took her husband’s colours. Vishnu is made the greatest of the gods; Shiva asks for a body that never dies and is told yoga and breath control will keep it for four ages; Vishnu comforts Brahma by promising no worship will count without a Brahmin.</p>',
+deep:'<p><strong>The kevda flower.</strong> A popular Indian story says the kevda (screw-pine) flower is barred from Shiva’s worship because it lied for Brahma. The Anurag Sagar gives its own version.</p><p><strong>Five husbands.</strong> Gayatri and Adhya’s curses are fulfilled in the Mahabharata: Draupadi marries the five Pandavas, and Kunti bears them by the gods, not by her husband.</p>',
+ed:'<p>The editor applies Brahma’s curse to the clergy of every religion '+PG(188)+', and adds his own rules about married life '+PG(188)+'.</p>',
+knd:'<p>Adhya’s seat in the body is the throat chakra: see '+KND('t15','Thread 15')+'. On why the light of the void is a trap, see '+KND('t22','Thread 22')+'.</p>',
+rel:[['four-kinds','The four kinds of life','Next.'],['churning','The three sons','Previous.']]})});
+
+P({id:'four-kinds',sec:'p2',title:'The four kinds of life',nav:'6 · Four kinds of life',html:C({part:PII,pg:[203,233],
+lead:'How the 8.4 million species divide, why only humans can know God, and how a person’s character shows which kind of body the soul came from.',
+story:TBL(['Group','Number of species','Elements'],[['Water creatures','9 lakh',''],['Birds','14 lakh',''],['Insects','27 lakh',''],['Trees and plants','30 lakh','Seed-born: 1 (water)'],['“Rational beings”','4 lakh','Womb-born: 4; humans: 5']])+
+'<p>Moisture-born creatures have two elements, the egg-born three. Only the human body, with all five, can understand the knowledge of God; it is “made for devotion.”</p>'+
+'<h3>Why people differ</h3><p>A soul keeps the habits of its last body. Souls fresh from the bodies of lions, dogs, crows or pigs behave like them. The master’s knowledge is “the sandpaper of Naam” that rubs off the rust; like a washerman, he needs more soap for dirtier cloth. Kabir then sketches four human types by the kind of creation they came from: the egg-born (lazy, envious, quarrelsome), the moisture-born (cruel and hypocritical), the seed-born (changeable from moment to moment), and the womb-born (devout, generous, humble). The Satguru can remove the effect of any of them.</p>'+
+'<h3>Human to human</h3><p>A soul whose life was cut short returns to a human body, the way a lamp blown out is lit again. Such a person is brave, unattached, loves the Shabd and speaks with humility.</p>'+
+'<h3>Why the wheel of 84 was made</h3><p>Kabir’s answer is pointed: the wheel was made <em>for man</em>, because humans would not accept the Shabd.</p>',
+deep:'<p>The four modes of birth (egg, womb, moisture, sprout) are standard in Indian thought. The Anurag Sagar uses them to read character.</p>',
+ed:'<p>The editor warns these types are general, not individual '+PG(217)+'. He also quotes Kirpal Singh on the three boons Kal received: no one knows their past lives, no one knows the hour of their death, and no master may win disciples by miracles '+PG(224,225)+'.</p>',
+rel:[['traps','Kal’s snares','Next.']]})});
+
+P({id:'traps',sec:'p2',title:'Kal traps the souls',nav:'7 · Kal’s snares',html:C({part:PII,pg:[234,252],who:'Kal · the souls · Sukhdev',
+lead:'Part II ends with the trap complete. Kal’s best snares are not sins but religion, and the souls’ cry finally brings Kabir.',
+story:'<p>Kabir lists the snare. The root of the Vedas is [[onkar|Onkar]], and “Onkar is Niranjan”; Sat Purush and his Name are hidden. Brahma’s 88,000 sages write the Smritis, Shastras and Puranas. Kal plays both the demon and the god who rescues people from it, so the souls trust him as their protector. Brahma makes the sixty-eight pilgrimage places, the zodiac, the planets, the days and lunar days, the four ages, the auspicious months. All of it keeps the soul busy in good and bad deeds.</p>'+
+'<p>Then Kal burns souls on a red-hot rock and throws them into the wheel of 84. They cry out, and Sat Purush sends Kabir. “Whoever sees me will become cool.” He calls out the Sat Shabd and the burning stops. But he will not take them by force; Sat Purush’s word must be kept. In a body, he tells them, love the Shabd: “whatever you are attached to, there you will dwell.” The souls answer honestly: once we have bodies we will forget, and think Kal is God, as the Vedas say.</p>'+
+'<p>Sat Purush gives Kabir the bodiless Naam and the authority to connect souls to it, and promises that for each soul freed, one more of the next generation will be freed. The chapter ends on the greatness of the guru. <strong>Sukhdev</strong>, a proud ascetic, reaches Vishnu’s heaven by austerity and is sent back for having no guru; he becomes the disciple of King Janak. The true guru shows the way beyond the three to “the fourth,” and is bodiless within the body.</p>',
+deep:'<p>“Whatever you are attached to, there you go” is the book’s law of rebirth, and the reason it treats even good religious habits as traps: they set the attention on things inside Kal’s worlds.</p>',
+ed:'<p>The editor applies this chapter to religious wars and temple-building '+PG(246,248)+', and says initiates of Kirpal Singh go not to Sach Khand but to Anami '+PG(249)+', a claim of his lineage.</p>',
+rel:[['pact','Part III: the pact','Kabir meets Kal.']]})});
+
+const PIII='Part III · Gyan comes';
+P({id:'pact',sec:'p3',title:'Before the ages: Gyani meets Kal, and the pact',nav:'1 · The pact',html:C({part:PIII,pg:[255,277],who:'Gyani (Achint) · Kal',
+lead:'The most important bargain in the book. Gyani defeats Kal on the way down, then agrees to terms that shape all of history: few souls for three ages, many in the fourth, and twelve false paths in his name.',
+story:'<ol><li>Sent by Sat Purush, Gyani (then called Achint) meets Kal at his court. Kal: “Yogjit, have you come to kill me?” Gyani: you burn souls on a red-hot rock and eat them; I have come to give them a passport home.</li><li>Kal tries to frighten him. Gyani strikes with the Shabd; Kal’s forehead turns black, he drops like a bird without wings and falls at his feet, calling him the eldest of the sixteen sons, equal to Sat Purush.</li><li>Kal warns that souls will not listen: he has made the Vedas, temples, idols, pilgrimages, fasts and sacrifices, and the gods teach his knowledge.</li><li><strong>The pact.</strong> Kal asks that only a few souls go home in the Sat, Treta and Dwapar ages, and many in the Kali. Gyani agrees, “knowing you have deceived me.” In the Kali Yuga he will send his embodiment: first eight souls of Sukrit’s essence, then a new soul in Dharam Das’s house, then forty-two embodiments of Sat Purush.</li><li><strong>The twelve paths.</strong> Kal adds: I will make twelve paths and preach them in your name; my messenger Mritu Andha will be born in Sukrit’s house before your embodiment.</li><li><strong>Jagannath.</strong> Kal asks Gyani to stop the ocean from destroying the temple he will found at Puri. Gyani agrees.</li><li>Kal asks for the secret sign of the Naam, so he can recognise those who carry it. Gyani refuses.</li></ol>'+
+'<p>Gyani then goes to Brahma, Vishnu and Shesh Nag, and finds all three bound to Kal. On earth he finds no one ready. When the gods ask Niranjan which name to meditate on, he joins “ra” and “ma,” taken from maya, and calls it Rama.</p>',
+deep:'<p><strong>Why Gyani gives in.</strong> Sat Purush’s word cannot be broken: souls may only go home willingly. The editor adds that a master cannot refuse a humble request, and that all Kal really gains is time '+PG(266)+'.</p><p><strong>Four Rams.</strong> A Kabir verse quoted in the notes '+PG(277)+' distinguishes the son of Dasharatha, the mind in every heart, Kal who made the three worlds, and the fourth Ram beyond the three qualities: the only one to dwell on.</p>',
+knd:'<p>The roadmap’s '+KND('falsegurus','page on false gurus')+' starts from this pact.</p>',
+rel:[['ages','The four ages','Overview.'],['paths','The twelve paths','In full.'],['jagannath','Jagannath','The promise kept.']]})});
+
+P({id:'ages',sec:'p3',title:'The four ages at a glance',nav:'The four ages',html:
+'<p class="lead">Gyani keeps his promise: in each age he comes hidden, under a new name, and wakes the few who recognise him.</p><div class="mapwrap">'+AGES()+'</div>'+
+TBL(['Age','Name','Who he wakes','Pages'],[['Sat','Sat Sukrit','King Dhondhal; Khemsari and his household (12 souls)','{{sat|278–289}}'],['Treta','Maninder','Vichitra Bhat and his wife in Lanka; Queen Mandodari; Madhukar the Brahmin and 16 of his house','{{treta|290–303}}'],['Dwapar','Karunamai','Queen Indra Mati and, at her request, King Chandra Vijay; Supach Sudarshan','{{dwapar|304–350}}'],['Kali','Kabir','Four gurus: Rai Banke Ji, Sahte Ji, Chatur Bhuj and Dharam Das','{{births|351–502}}']])+
+'<h2>What repeats</h2><ul><li>Kal is afraid each time and tries a new trick.</li><li>The test is recognition: those who “test the Shabd” know him; most take him for an ordinary holy man, or a child.</li><li>Initiation is the [[arti]] ceremony; afterwards the soul is taken to Sach Khand when its destiny is complete, and shines like sixteen suns.</li><li>The age makes a difference. The editor argues people in easier ages rarely saw the world as a trap, so the first three concessions cost little '+PG(285)+'.</li></ul>'});
+
+P({id:'sat',sec:'p3',title:'Sat Yuga: Sat Sukrit',nav:'2 · Sat Yuga',html:C({part:PIII,pg:[278,289],who:'King Dhondhal · Khemsari',
+lead:'The first age, and the first initiations. Khemsari wants proof before he believes, and gets it.',
+story:'<p><strong>King Dhondhal</strong> hears the Shabd, holds it firmly, and drinks the water from the master’s feet.</p><p><strong>Khemsari</strong> of Mathura runs out with women, old men and children to meet “the ancient one.” He will believe only if he sees Sach Khand, so Sat Sukrit takes his soul there in a moment and brings it back. Khemsari begs to stay. Not yet: keep your attention in Naam until the [[tika]] fills; you have seen my world, now teach others. Saving even one soul from Kal earns more than saving ten million cows from a lion.</p><p>Khemsari brings his household, and Sat Sukrit performs the first [[arti]]: sweets, betel, camphor, banana, dried fruits, a white canopy, a sandalwood square, a coconut. When the coconut is broken on the stone, Kal’s head splits; a fragrance rises; Sat Purush comes for a moment; the five sacred words are given. Twelve souls are initiated. Sat Sukrit goes to Sat Purush’s lap, returns, and lives on earth unrecognised.</p>',
+deep:'<p>The details of the arti recur in every age; see {{c-arti}} for what each part stands for.</p>',
+ed:'<p>Notes on the lengths of life in the four ages, and quotations from Ravidas and Tulsidas: meditation in the first age, sacrifice in the second, worship in the third, Naam in the fourth '+PG(285,286)+'.</p>',
+rel:[['treta','Treta Yuga','Next age.']]})});
+
+P({id:'treta',sec:'p3',title:'Treta Yuga: Maninder',nav:'3 · Treta Yuga',html:C({part:PIII,pg:[290,303],who:'Vichitra Bhat · Mandodari · Ravana · Madhukar',
+lead:'In the age of Rama, Gyani goes to Lanka. The queen of the demon king takes initiation; the king attacks him with a sword.',
+story:'<p>People tell Maninder that Vishnu, Shiva or the goddess will save them from death. He will not use force; he will teach and take them back slowly.</p><ul><li><strong>Vichitra Bhat</strong> of Lanka asks for liberation and is initiated with the arti; his wife tells the queen about the white-clad yogi.</li><li><strong>Mandodari</strong>, Ravana’s queen, comes with gold and diamonds, and asks to be made “a woman whose husband is alive,” married to the one who never dies. She is initiated.</li><li><strong>Ravana</strong> refuses to come: not even Shiva’s sons get his audience. Mandodari tells him the yogi’s whiteness is Sat Purush’s beauty. He comes with a sword and strikes seventy times; Maninder holds up a blade of straw as a shield, to shame his pride. Ravana says he will bow only to Shiva. Maninder: Ram Chandra will come and kill you.</li><li><strong>Madhukar</strong>, a poor Brahmin on the road to Ayodhya, takes the teaching joyfully, is shown Sach Khand, returns to teach the sixteen souls of his house, and all of them are taken home. “Yama’s angels stood like defeated wrestlers.”</li></ul>',
+deep:'<p>The episode recasts the Ramayana: Rama’s victory over Ravana becomes the fulfilment of Maninder’s word, and Ravana’s own queen is the first saved.</p>',
+ed:'<p>A Brahmin is saved despite Brahma’s curse: grace outweighs it '+PG(303)+'. The editor also cites a newspaper report about “Adam’s Bridge.”</p>',
+rel:[['dwapar','Dwapar Yuga','Next age.']]})});
+
+P({id:'dwapar',sec:'p3',title:'Dwapar Yuga: Karunamai and Queen Indra Mati',nav:'4 · Dwapar: Indra Mati',html:C({part:PIII,pg:[304,342],who:'Indra Mati · Chandra Vijay · Kal as Takshak',
+lead:'The longest story of the ages, and the clearest picture of how Kal attacks a disciple and how she wins: by remembering the signs her master gave her.',
+story:'<ol><li>Sat Purush sends Gyani again: “there is no difference between you and me.” Kal begs him not to wake the whole world.</li><li>In Garh Giri Nar, Queen <strong>Indra Mati</strong> watches from her roof for holy men. Karunamai will not enter a king’s house; she runs out to him, washes his feet, drinks the water, and offers food. He has no hunger: his body is not made of Kal’s elements, it is “limitless Shabd.”</li><li>He tells her of Sach Khand, where one cell outshines crores of moons, and his names in earlier ages, and the whole creation story. She offers him her kingdom; he wants none of it. She is initiated. Her husband, <strong>King Chandra Vijay</strong>, will not take initiation but does not stop her.</li><li><strong>The warning.</strong> Kal will come as the snake Takshak and bite you; simran will undo the poison. Then a messenger of Yama will come looking like me, saying “I am Gyani.” Know him by his narrow forehead.</li><li>At midnight the snake bites her forehead. She sends away the healers and repeats the Shabd; the poison fails.</li><li>Vishnu sends a messenger of Yama, whitened all over. He says he is her guru and asks her to bow. She sees the narrow forehead and the three coloured lines: a crow in make-up is still no swan. He slaps her; she calls on her master, and he is there in a moment.</li><li>Her destiny complete, Karunamai takes her up: to Mansarovar, the pool of nectar, the “Kabir Sagar” and the Ocean of Surat, to the door of Sach Khand where souls welcome her with arti. When she meets Sat Purush she sees that he and Karunamai are the same form.</li><li>Now a radiant swan, she still worries for her husband: he never stopped her devotion. Kabir laughs, goes down as the king is dying in Yama’s grip, and brings him up. The king does not recognise his shining wife: “may all the world get a wife like you.”</li></ol>',
+deep:'<p><strong>The double attack</strong> is the book’s model of Kal’s method: first open harm, then counterfeit guidance. The defence is the same both times: simran and the master’s signs.</p><p><strong>A wife’s merit.</strong> The king is saved by the devotion of his wife, though he never accepted the teaching himself.</p>',
+rel:[['sudarshan','Supach Sudarshan','The same age.'],['messengers','Four messengers','Kal’s later disguises.']]})});
+
+P({id:'sudarshan',sec:'p3',title:'Supach Sudarshan and the bell in the sky',nav:'Supach Sudarshan',html:C({part:PIII,pg:[343,350],who:'Supach Sudarshan · Yudhishthira · Krishna',
+lead:'An outcaste saint completes the greatest sacrifice of the age, and Kabir uses the Mahabharata to show how Kal treats even his own devotees.',
+story:'<p>In Kashi lives Sudarshan, a <em>supach</em> (outcaste), who takes the Shabd wholeheartedly. Meanwhile King Yudhishthira, guilty after the war that killed his kinsmen, holds a great sacrifice. Krishna tells him a bell will ring in the sky when it is complete. Millions of ascetics and Brahmins are fed; the bell is silent. Krishna: one sadhu has not eaten. They fetch Supach Sudarshan, feed him with respect, and the bell rings at his first mouthful.</p><p>Still no one recognises the true Word. Kabir’s verdict on the epic is harsh: Kal, as Krishna, first made the brothers killers, then had them hold the sacrifice to clear their name, then sent them to the Himalayas to perish. Only Yudhishthira was saved, by his truthfulness. Karna and Harishchandra, great givers, were ruined too. “Kal makes everybody dance.”</p><p>When Sudarshan’s account is settled, Kabir takes him to Sach Khand.</p>',
+deep:'<p>The bell story is also told in Sikh and bhakti tradition about the low-caste saint Valmiki or Supach. Here it sets up the next chapter: Sudarshan asks Kabir to save his parents, and that request runs through four births to Dharam Das.</p>',
+rel:[['births','Dharam Das’s births','Where the request leads.']]})});
+
+P({id:'jagannath',sec:'p3',title:'Kali Yuga: Kabir, and the temple of Jagannath',nav:'5 · Kali: Jagannath',html:C({part:PIII,pg:[351,370],who:'Kabir · Kal · King Indradaman · the Ocean',
+lead:'In the fourth age Kal is withered and afraid. Kabir keeps the strangest promise of the pact: he saves the temple at Puri.',
+story:'<p>Kal complains: in three ages you have taken my food. He boasts of the Kali age: everyone eats meat and drinks wine; goddesses, spirits and yogis are worshipped; a ghost of illusion sits in every home. Gyani: if Sat Purush allowed it I would come openly and free everyone, but his word holds. In this age my name will be <strong>Kabir</strong>, and whoever says “Kabir” will be safe from Yama. Kal: then I will make a path in that name.</p><p><strong>The temple.</strong> After Krishna’s death King Indradaman of Orissa is told in a dream to build Hari’s temple. Six times the ocean floods it. Kabir, bound by his oath, sits on the shore and builds a platform. When the ocean rears up and sees him, it stops, comes to him as a Brahmin, and asks leave for revenge on Rama, who bridged it on the way to Lanka. Kabir sends it to flood Dwarka instead. The temple stands.</p><p>Hari tells the priest in a dream that Kabir saved it. The priest treats Kabir with contempt. Next time he worships, every idol in the temple has Kabir’s face. Kabir’s parting words: whoever eats the temple food and still practises untouchability will hang upside down.</p>',
+deep:'<p>Jagannath of Puri is a form of Krishna/Vishnu, and the food blessed there is famously shared by all castes. The editor’s cast list gives Jagannath as one of Kal’s own names.</p>',
+rel:[['births','Four gurus and Dharam Das','Next.']]})});
+
+P({id:'births',sec:'p3',title:'The four gurus, and Dharam Das’s earlier births',nav:'Dharam Das',html:C({part:PIII,pg:[371,397],who:'Rai Banke Ji · Sahte Ji · Chatur Bhuj · Dharam Das · Amin',
+lead:'Kabir appoints four liberators in the Kali Yuga. The fourth is Dharam Das, and Kabir tells him who he has been for four lifetimes.',
+map:'<div class="mapwrap">'+BIRTHS()+'</div>',
+story:'<p><strong>The four gurus</strong> '+PG(371,373)+': Rai Banke Ji, king of Gajthaldesh; Sahte Ji on the island of Shilmili; Chatur Bhuj, king of Darbhanga; and Dharam Das. All four are helmsmen; Dharam Das is the guru of [[jambu|Jambu Island]].</p>'+
+'<p><strong>The births.</strong> Supach Sudarshan had asked Kabir to save his parents, Har and Lakshmi. They were reborn together again and again:</p><ol><li>As Brahmins, <strong>Kulpati and Maheshwari</strong>, praying to the sun for a son. Kabir came as a baby; every time they rocked his cradle a gold coin appeared. They grew rich but would not take the teaching of a child, and he vanished.</li><li>As <strong>Chandan Sahu and Udha</strong> in Chandawara. Udha found him on a lotus leaf in a pond; her husband ordered the baby thrown back. He vanished in the servant’s hands, and they searched for him in tears.</li><li>As the Muslim weavers <strong>Niru and Nima</strong> of Kashi. Nima found him on a lotus leaf on the full moon of Jyeshth and brought him home: the traditional story of Kabir’s birth. They loved him as a son but never as a guru.</li><li>In Mathura they finally recognised him, took Naam, and went to Sach Khand.</li></ol><p>Then Sat Purush sent <strong>[[sukrit|Sukrit]]</strong> down to wake souls; Kal trapped him and he forgot. Kabir was sent to wake him: “in Sukrit’s house my forty-two essences will be born.” That soul is Dharam Das; his wife Amin is Nima. Dharam Das weeps at his feet “like a mother finding her lost child.” Kabir: there is no difference between you and me. Give up hope in the shaligram stone; the ten incarnations are shadows of Kal.</p>',
+deep:'<p>This chapter folds the traditional biography of Kabir, found by the weaver couple Niru and Nima in a pond in Kashi, into the cosmic story, and makes his successor the same soul as his foster father.</p>',
+ed:'<p>Kirpal Singh is quoted that knowing past lives is normally hidden from disciples; it is shown here because Dharam Das is the successor '+PG(224,226)+'.</p>',
+rel:[['c-arti','The initiation and Narayan','Next.']]})});
+
+P({id:'c-arti',sec:'p3',title:'Dharam Das’s initiation, and his son Narayan',nav:'The initiation',html:C({part:PIII,pg:[398,413],who:'Dharam Das · Amin · Narayan Das · Roop Das',
+lead:'The fullest description of the arti ceremony in the book, the rules Kabir gives the new disciple, and the son who calls Kabir a thug.',
+story:'<h3>The arti</h3>'+TBL(['Item','Detail'],[['Canopy','White cloth, seven hands long'],['Ground','House and courtyard cleaned; a sandalwood slab sprinkled with water; a square drawn in flour'],['Offerings','A seer and a quarter of rice; white sweets, white betel leaf and nut; clove, cardamom, camphor; eight dried fruits on banana leaves; fragrances'],['Seat','A white throne for the master'],['The coconut','Presented by husband and wife together']])+
+'<p>When the square (chauka) is made, the Shabd rings out like cymbals and drums; Dharam Das’s straw is broken so Kal cannot catch him; Kabir writes the true words for him; he bows seven times. The teaching that follows: serve the sadhus without ego; serving the master is worshipping him; never hide anything from him; if a whole household takes Naam, Kal cannot stay.</p>'+
+'<h3>Narayan Das</h3><p>Dharam Das calls his family. All come except his son <strong>Narayan</strong>, who is reading the Gita. He says his father has gone senile and taken up with “the weaver”; Vishnu is his master; this “living thug” and “low one” has driven his father mad, and he will leave the house while Kabir stays. His mother pleads in vain. Kabir explains: when he made his pact, Kal said his messenger Mritu Andha would be born in Sukrit’s house. Narayan is that messenger, Kal’s first path, like the hunter whose music draws the deer.</p>',
+deep:'<p><strong>What the arti means.</strong> The editor reads every element as a parable of initiation, and says the outer ceremony was dropped by the masters long ago, if it was ever performed literally '+PG(287,628)+'. The five sacred words given at initiation, he adds, work only when “charged” by a true master.</p>',
+rel:[['paths','The twelve paths','What Narayan begins.']]})});
+
+const PATHS=[
+ ['Mritu Andha','Born in your own house: Narayan Das','The family of a master claims the mastership'],
+ ['Timir','Born an Ahir, called “servant”','Steals your scriptures and founds a separate path'],
+ ['Andha Achet','Your barber, Surat Gopal','Holds souls with clever combinations of words'],
+ ['Manbhang','Says his path is the original','Retells the creation story; a name called “Loodi” as the philosopher’s stone; simran of the sound of bamboo (outer music)'],
+ ['Gyan Bhangi','Path of gods and false sadhus','Reads the signs of tongue, eyes, forehead, scars and moles'],
+ ['Manmakarand','The “Kamali” path; lives among the dead; claims to be Kabir’s son','Shows the soul a shimmering inner light'],
+ ['Chitbhang','Many faces and voices; the name “Daun”','Calls whoever speaks it Sat Purush; imposes the Bijak'],
+ ['Akalbhang','Mixes the Koran and the Vedas into a book','Teaches the knowledge of Brahm; draws ritualists'],
+ ['Bishamber','The “Ram Kabir” path','Treats sin and virtue as equal'],
+ ['Naktanen','The “Satnami” path; unites the four castes','Ignores the Shabd; speaks only of the body'],
+ ['Durgdani','The “Path of Souls”','Practices done with the body; attracts the proud'],
+ ['Hansmuni','First a servant in your home','Later opposes the Essence and the Embodiments; accepts some teaching and rejects the rest']];
+P({id:'paths',sec:'p3',title:'The twelve paths of Kal',nav:'The twelve paths',html:C({part:PIII,pg:[414,485],who:'Twelve messengers',
+lead:'Dharam Das asks about the twelve paths “you lost to Kal.” Kabir names each messenger, where he will be born, and the trick he will use.',
+story:TBL(['#','Messenger','Who or where','The deception'],PATHS.map((r,i)=>[i+1,r[0]+' Doot',r[1],r[2]]))+
+'<p>What they share: all call themselves “Kabir,” all give “knowledge of the body” instead of the Shabd, all show miracles, and they come again and again. Kabir’s defence is the same as for Indra Mati: test the Shabd, keep the master’s knowledge in the heart, and you will recognise Yama. Dharam Das throws Narayan out.</p>',
+deep:'<p>Several names are real movements in north Indian history: there are Kabirpanthi branches, Satnami sects and Ram Kabir groups, and the Bijak is the main Kabir scripture of one branch of the Kabir Panth. The text reflects rivalries among Kabir’s followers.</p>',
+ed:'<p><strong>pp. 415–460 are the editor’s, not Kabir’s:</strong> a long essay, “Notes regarding today’s confusion of the twelve paths,” on disputed successions after Kirpal Singh and on the name Radhasoami. In the notes after the list '+PG(467,485)+' he maps each path onto modern things: sound baths and meditation music (path 4), fortune-telling (5), seeing inner light without a master (6), mixing religions (8), “sin equals virtue” teachings (9), social revolutions without the Shabd (10), body-centred yoga and therapies (11). He names specific teachers and organisations; this guide does not. He also lists Kirpal Singh’s seven outer marks of a true master: he gives and never takes, charges no fees, is humble, forgives, radiates purity, wears no special dress, and does not trade in miracles '+PG(476,477)+'.</p>',
+knd:'<p>See '+KND('falsegurus','Kal’s counterfeits')+' in the roadmap, which compares this list with the saying about “22 false for every true one.”</p>',
+rel:[['messengers','The four messengers','Their leaders.'],['chudamani','Chudamani','The true line.']]})});
+
+P({id:'chudamani',sec:'p3',title:'Chudamani and the forty-two Embodiments',nav:'Chudamani',html:C({part:PIII,pg:[486,502],who:'Dharam Das · Amin · Chudamani (Muktamuni)',
+lead:'Having lost one son to Kal, Dharam Das is promised another: the essence of Sat Purush, born to carry the path through the Kali Yuga.',
+story:'<p>Dharam Das asks how the path will go on. Kabir: the essence of Sat Purush will be born in your house as <strong>Chudamani</strong>. Dharam Das asks to see him first, and Muktamuni appears for a moment. Dharam Das has given up sexual life; Kabir writes the “Paras Naam” and the sign of Sat Purush on a betel leaf for Amin, and she conceives “through attention only.” Ten months later, on the seventh day of the bright half of Agahan, Chudamani is born, and Dharam Das gives away all his wealth.</p><p>Kabir performs the chauka again, seats Chudamani, and gives him the <strong>kingdom of forty-two Embodiments</strong>: from him will come forty-two, then sixty branches, then ten thousand. Anyone who forces his way into the relationship will not be sent home. The first is the Word itself; those after come “from Bind,” by birth.</p><p>Kabir’s images for the line: food without salt is tasteless, and other knowledge without the Embodiments’ sign is the same; nine lakh stars vanish when the sun rises; the Shabd is the ship and the Embodiment the boatman.</p>',
+deep:'<p>The Dharamdasi branch of the Kabir Panth traces its line of mahants (heads) from Dharam Das and Chudamani; “forty-two generations” is its traditional count. The next part of the book qualifies this sharply: see {{nadbind}}.</p>',
+rel:[['messengers','Part IV: the future','Dharam Das’s doubt.'],['nadbind','Nad and Bind','The qualification.']]})});
+
+const PIV='Part IV · The future',PV='Part V · Readiness';
+P({id:'messengers',sec:'p4',title:'Kal’s four messengers',nav:'1 · Four messengers',html:C({part:PIV,pg:[505,543],who:'Rambh · Kurambh · Jay · Vijay',
+lead:'Dharam Das fears Kal could trap the Embodiments as he once trapped him. Kabir reveals what Kal hid in the pact: behind the twelve paths stand four greater messengers.',
+story:'<p>Kal told Kabir about twelve paths and hid four more. When Kabir made four gurus, Kal sent four messengers to match them. Kal’s orders: all four must call themselves Kabir, say what pleases people, wait until their followers are firm, then spring the snare; settle in Jambu Island; attack the forty-two.</p>'+
+TBL(['Messenger','Where, and as whom','The trap'],[
+ ['<strong>Rambh</strong>','Kalinjar Garh; called a devotee of the Lord','Condemns arti, initiation, Sach Khand, scripture and Naam. Teaches that the soul already is Sat Purush. Kabir’s reply: then why does the soul suffer? He sees his own reflection and takes it for the wordless'],
+ ['<strong>Kurambh</strong>','Magadh (south Bihar), as “Dhanidas”','Traps with true things: the sun and moon, phases of the moon, the five elements, astrology, palm-lines and moles from head to foot, the 85 “winds” written on betel leaves. Takes gold and women as offerings'],
+ ['<strong>Jay</strong>','The village of Kurkut near Bandhogarh; a cobbler’s family; a son named Garpat','Attacks Dharam Das’s family and claims the true origin and “root mantra” are his. Hides his mantra until the disciple is firm, then teaches sexual rites; calls the limitless Sound the seat of the negative power'],
+ ['<strong>Vijay</strong>','Bundelkhand, as “Gyani”','Plays the flute, dances the ras, keeps female companions, calls himself a second Krishna. Shows the shadow of the mind before the eyes and calls it liberation']])+
+'<p>The defence: “I will light the lamp of knowledge,” as Kabir warned Indra Mati, who stayed alert and was not caught.</p>',
+deep:'<p>The four names Rambh, Kurambh, Jay and Vijay echo Jaya and Vijaya, the gatekeepers of Vishnu’s heaven in the Puranas, who were cursed to be born as demons.</p>',
+ed:'<p>The editor maps them onto modern currents: Rambh onto intellectual non-dualism, Kurambh onto astrology and healing, Jay onto Tantra, Vijay onto music and “pleasant misdirection” '+PG(47)+'.</p>',
+rel:[['nadbind','Nad and Bind','The lecture about the future.'],['dwapar','Indra Mati','The same defence.']]})});
+
+P({id:'nadbind',sec:'p4',title:'The lecture about the future: Nad and Bind',nav:'2 · Nad and Bind',html:C({part:PIV,pg:[544,577],who:'Dharam Das · his family · the Son of Nad',
+lead:'Kabir’s warning to his own successor’s family: a spiritual line cannot be inherited. The Shabd passes by Nad, not by Bind.',
+story:'<p>After Dharam Das leaves his body, Kabir says, Kal will break up his family. There will be many “helmsmen”; a messenger called Hang will live with them and set them fighting; they will boast “we are the sons of Dharam Das’s family” and criticise the true successor. In the sixth generation his line will forget the Embodiments and follow the path of Taksari. Even Kabir’s own son Kamal, who can raise the dead, has the messenger inside him.</p>'+
+TBL(['','Nad','Bind'],[['Means','The line of the Shabd: those awakened by the Word','The line of the seed: descent by birth'],['Kabir says','“The Son of Nad is my essence”; Dharam Das himself is one','Made only because Gargin would not accept Nad and the Word'],['Rule','Without Bind, Nad still liberates','Without Nad, Bind does not develop'],['Danger','—','Ego: “where there is ego, I am not there”']])+
+'<p>Dharam Das, alarmed, asks again for his son Narayan. Kabir rebukes him: if the fourteen yamas went to Sach Khand, who would trap souls? You saw clearly that Narayan belongs to Kal, and attachment has blinded you again. Family pride, “no name without a son, no home without a wife,” is Kal’s trick. Dharam Das repents. Narayan’s path will exist, Kabir says, and he will be saved only when he drops his ego and meets the Son of Nad.</p>'+
+'<h3>The indispensability of the guru '+PG(557,568)+'</h3><p>Do not take sides in family quarrels. See no one as greater than the master and no difference between him and Sat Purush. Look at how firmly an idol-worshipper believes in a god he moulded from mud himself: have that much faith in a living master.</p>',
+deep:'<p>The tension between succession by spiritual merit and succession by family is old in Indian religious lineages, and real in the Kabir Panth’s own history. The text holds both: it founds a family line in Chudamani, then warns that the line is worthless without the Word.</p>',
+ed:'<p>The editor applies this to disputed family successions in modern lineages, and to his own '+PG(548,553)+'.</p>',
+rel:[['guru','Guru and disciple','Next.'],['chudamani','Chudamani','The line in question.']]})});
+
+P({id:'guru',sec:'p4',title:'The ways of guru and disciple',nav:'3 · Guru and disciple',html:C({part:PIV,pg:[578,582],
+lead:'A short chapter of images for the bond between master and disciple.',
+story:TBL(['The disciple is','The master is'],[['the oyster shell','the seed of the pearl'],['iron','the philosopher’s stone'],['the snake','the sandalwood mountain that cools it'],['the wave','the ocean'],['the moth','the lamp'],['the chakor bird','the moon'],['the lotus','the sun']])+
+'<p>Many are called guru. The real one makes the Shabd manifest in the soul. The disciple who loves like this, keeping the master’s feet in his heart, becomes equal to the master. There is no difference between the sadhus and the guru, and whoever sees none is a true guru.</p>',
+rel:[['readiness','Part V: readiness','Next.']]})});
+
+P({id:'readiness',sec:'p5',title:'Readiness: who to initiate, and the lotus body',nav:'1 · Readiness and the body',html:C({part:PV,pg:[585,598],
+lead:'Practical instructions for Dharam Das as a teacher: who is ready, and how the body is laid out.',
+story:'<p><strong>Who to initiate.</strong> Give the message to the humble and devoted, and Naam to those with mercy, self-control and forgiveness. Kabir also lists outward signs of someone not to initiate: a wavering gaze, a jutting chin, a mole in the eye, a small head on a large body.</p>'+
+'<h3>The lotus body</h3>'+TBL(['Centre','Petals','Who lives there','Repetitions'],[['Root','4','Ganesha','600'],['Above it','6','Brahma and Savitri','6,000'],['Navel','8','Vishnu and Lakshmi','6,000'],['Heart','12','Shiva and Parvati','6,000'],['Throat','16','Shakti (Durga, Kali)','1,000'],['Between the eyebrows','2','The soul, and “King Mind”','1,000'],['Above','—','A void with a shimmering light: Niranjan','—']])+
+'<p>The body has seventy-two main channels, one of them unique; enter it and you reach the form of Truth. Kabir then turns to the mind: it shows the light in the void, invents the formless, and makes the soul dance like an organ-grinder’s monkey. Only mind and soul live in this house. The soul is like a parrot in a cage, a lion leaping at its reflection, dogs barking at themselves in a hall of mirrors. The false Naam is a branch of Niranjan; the original Naam belongs to the Satguru.</p>',
+deep:'<p>The chakra list matches the one in Kabir’s shabd <em>Kar naino deedar</em>, with the same gods; the counts of breaths (ajapa) per centre are traditional yogic numbers.</p>',
+ed:'<p>The editor says outward signs can be faked and are not reliable on their own '+PG(587)+'.</p>',
+knd:'<p>The same centres are mapped station by station in the roadmap: '+KND('roadmap','the 15 stations')+'.</p>',
+rel:[['mind','The mind','Next.']]})});
+
+P({id:'mind',sec:'p5',title:'The sinfulness of the mind, and the character of Niranjan',nav:'2 · The mind',html:C({part:PV,pg:[599,609],who:'Krishna · Arjuna',
+lead:'The mind is Kal working inside each person. Kabir’s strongest example is the Bhagavad Gita.',
+story:'<p>The mind sees a beautiful woman and lust troubles the body; sees another’s wealth and wants it; criticises saints; leads a married man to another woman; makes him kill; sends him on pilgrimages and fasts. It does the deed and the soul takes the blame. A king for one birth may be a bull the next. Even “karma yoga” is a trap: only becoming free of karma ends the pain. The gods themselves are defeated by the mind.</p><p><strong>Niranjan’s character.</strong> Taking a body, Kal spoke the Gita. He taught Arjuna both action and freedom from action, then fixed him in action, sent him to war, and so to suffering: “showing him nectar, later he gave him poison.”</p>',
+deep:'<p>This is the book’s most direct challenge to mainstream Hinduism: the Gita, for most Hindus the summit of scripture, is here Kal’s own teaching.</p>',
+ed:'<p>Long notes quote Kirpal Singh on avatars of the negative power, the eight siddhis or powers, and the Katha Upanishad '+PG(604,609)+'.</p>',
+rel:[['ways','Ways of living','Next.']]})});
+
+P({id:'ways',sec:'p5',title:'The signs of the path: renunciates, householders and arti',nav:'3 · Ways of living',html:C({part:PV,pg:[610,629],
+lead:'The sixteen powers that carry the soul home, and rules of life for monks and for families.',
+story:'<p><strong>The sixteen powers of Sat Purush</strong>, “the string” by which a soul is pulled home: knowledge, discrimination, truth, contentment, love, patience, peace, mercy, forgiveness, continence, freedom from karma, renunciation, yearning, true religion, pity, and counting everyone as a friend. Sat Naam is the tree of nectar, and “the Naam of Sat Purush is the eyes.”</p>'+
+TBL(['','Renunciate','Householder'],[['Food','No tobacco, meat or wine; plain food','Vegetarian; no fish, meat or wine'],['Outward marks','Earrings, necklace, tilak','Necklace, tilak, a sadhu’s clothes'],['Conduct','No violence in thought, word or deed; no woman; no anger or deceit; no difference between king and subject','Mercy for all; serves saints and devotees; gives all to the master’s service'],['Practice','The “unrepeated” meditation; absorbed in the Essential Shabd','The simran the master gives, in thought, word and deed']])+
+'<p><strong>Arti</strong> '+PG(626,629)+': householders should hold it every new moon, or else every full moon. The poor may hold it every six months, or at least once a year; whoever misses even that is called worldly.</p>',
+ed:'<p>The editor adds that true masters do not ask disciples to become monks, and gives Kirpal Singh’s rules for married life '+PG(614,625)+'. On arti, he quotes Kirpal Singh that initiation is not a ritual '+PG(628,629)+'.</p>',
+rel:[['parmarth','Cuckoo, swan, cow','Next.']]})});
+
+P({id:'parmarth',sec:'p5',title:'Carelessness, precaution and parmarth',nav:'4 · Cuckoo, swan and cow',html:C({part:PV,pg:[630,640],
+lead:'The last teaching chapters, mostly images: the warning, the cuckoo, the swan, the cow and the turtle.',
+story:'<ul><li><strong>Carelessness</strong> '+PG(630,632)+': the Shabd is a battlefield; whoever runs from the master falls into the fire, and Kabir lists births as snakes and worms. Millions of yogas without the Satguru are lost.</li><li><strong>The cuckoo</strong> '+PG(633,634)+' lays her egg in a crow’s nest. The crow hatches and feeds it. When the chick is strong, its mother sings; it knows her voice, and one day flies off with her while the crow chases in vain. So the master’s voice calls the soul out of Kal’s nest.</li><li><strong>The swan and the knower</strong> '+PG(634,636)+': the swan speaks love and truth and becomes water to put out another’s anger. A “gyani” who speaks harshly is ignorant. A blind man in the mud is excused; a sighted one is blamed. Prahlad stayed firm under torture.</li><li><strong>The cow</strong> '+PG(637,638)+' eats grass and gives milk, ghee, dung and even her skin: the model of <em>parmarth</em>, selfless good. Do not claim your good deeds and blame God for the bad ones. Hold to the Shabd as a fish holds to water.</li><li><strong>The turtles</strong> '+PG(639)+': as baby turtles run home to their mother, souls carrying Sat Naam run home while Yama’s messengers stand by, powerless.</li></ul>',
+rel:[['end','The end of the book','Next.']]})});
+
+P({id:'end',sec:'p5',title:'The end of the Anurag Sagar, and its summary',nav:'5 · The end',html:C({part:PV,pg:[641,643],
+lead:'Kabir closes the dialogue in a few lines.',
+story:'<p>Kabir says he has told the secret of the Inaccessible, the drama of Sat Purush and the deceit of Kal; only connoisseurs will understand, and whoever accepts the Word after testing it will know the path. The summary gathers the book into its images: be like the sati who burns for her husband, because the Satguru is the husband who never dies; keep the mind like a bee at the lotus of his feet; the union of [[surat]] and Shabd is the drop meeting the ocean. “What else can one say?”</p>',
+rel:[['epilogue','Epilogue','The editor’s closing pages.'],['quickstart','Quick start','Back to the overview.']]})});
+
+P({id:'epilogue',sec:'p6',title:'Epilogue and closure (the editor’s material)',nav:'Epilogue',html:C({part:'Part VI · Epilogue',pg:[645,709],who:'Bhai Jamal · Kirpal Singh',
+lead:'Kabir’s text ends at p. 643. The last sixty-five pages are the editor’s.',
+story:TBL(['Piece','Pages','What it is'],[
+ ['Your Seat','647–649','A devotional poem by Bhai Jamal addressed to Kirpal Singh'],
+ ['Positive power, negative power','650–654','A 1972 television interview with Kirpal Singh in Mexico City. God made two powers, one going out into creation and one bringing souls back, as a king appoints both a commander and a viceroy. A golden age will rise from the iron age through a revolution of the mind, not the body'],
+ ['Hymn about God’s abode','655–657','Guru Nanak’s Jap Ji, stanza 27 (“So Dar”), in Kirpal Singh’s translation'],
+ ['Closing words: what after death?','658–700','Kirpal Singh’s account of the four grand divisions, the law of karma, and the astral and mental worlds after death, drawing in places on Annie Besant'],
+ ['Closure','701–709','A sailor poem by Bhai Jamal; an essay blaming unfaithful initiates of named organisations; and “The report after the great change,” which says Kirpal Singh came at the end of the Kali Yuga to collect the souls of all earlier masters']]),
+ed:'<p>These pages state the editor’s lineage beliefs most plainly. They are part of this edition, not of the Anurag Sagar.</p>',
+rel:[['perspectives','Perspectives','How others read the book.']]})});
+
+/* ---------- REFERENCE ---------- */
+P({id:'c-kal',sec:'ref',title:'Who Kal is, in the Anurag Sagar',nav:'Who Kal is',html:
+'<p class="lead">Kal is the book’s central figure after Sat Purush. His character is drawn piece by piece across all six parts; here it is in one place.</p>'+
+TBL(['','What the book says'],[
+ ['Origin','The fifth Shabda, from the most glorious part of Sat Purush {{creation}}'],
+ ['How he got his realm','Seventy, seventy and sixty-four ages of austerity {{austerity}}'],
+ ['His first violence','Tearing the materials of creation out of Kurma {{austerity}}'],
+ ['His crime','Swallowing Adhya and the seed of souls {{curse}}'],
+ ['His sentence','Shut out of Sat Purush’s realm; devours a lakh a day {{curse}}'],
+ ['What he cannot do','Make a soul. He shapes only what came from Sat Purush'],
+ ['How he rules','Hidden; as the mind in each person; through his sons, the Vedas and religion {{churning}} {{traps}}'],
+ ['His law','He made sin and virtue; strictly fair, eye for eye'],
+ ['His names','Niranjan, Dharam Rai, Yama, Alakh Niranjan, Onkar, Jagannath, Nirankar'],
+ ['His deal with Gyani','Few souls for three ages, many in the fourth; twelve paths and four messengers in Kabir’s name {{pact}}'],
+ ['His weakness','The Shabd: he falls at Gyani’s feet, and bows to any soul carrying the sign of Naam']])+
+'<p>The editor adds his own comparisons: the Gnostic demiurge, the priestly Yahweh, Satan '+PG(83,85)+'. Those readings are his.</p>'+
+'<p>Compare the roadmap’s '+KND('c-kal','Kal, Maya and the three gods')+'.</p>'});
+
+const PEOPLE=[
+ ['Sat Purush','The True Being, source of all souls','creation'],['Kurma','2nd Shabda; held the materials of creation','austerity'],['Gyan / Gyani','3rd Shabda; Achint, Sat Sukrit, Maninder, Karunamai, Kabir','pact'],['Kal Niranjan','5th Shabda; ruler of the three worlds','c-kal'],['Sahaj','6th Shabda; Sat Purush’s messenger','austerity'],['Yogjit','Expels Kal from Mansarovar','curse'],['Adhya / Ashtangi','Carries the soul-seed; Kal’s consort; mother of the three gods','curse'],
+ ['Brahma','Eldest son; lies about seeing his father; cursed','search'],['Vishnu','Second son; turns black; made greatest of the gods','search'],['Shiva / Mahesh','Youngest son; serves his mother; asks for an undying body','search'],['Gayatri','Made by Adhya to fetch Brahma; false witness','search'],['Savitri / Puhupavati','Made by Gayatri; false witness; the kevda flower','search'],['Shesh Nag','The serpent whose poison blackens Vishnu','search'],['Sukhdev','Ascetic sent back from Vishnu’s heaven for having no guru','traps'],
+ ['King Dhondhal','Sat Yuga; first to receive the Shabd','sat'],['Khemsari','Sat Yuga, Mathura; shown Sach Khand','sat'],['Vichitra Bhat and wife','Treta, Lanka','treta'],['Mandodari','Ravana’s queen; initiated','treta'],['Ravana','Strikes Maninder seventy times','treta'],['Madhukar (Dwij)','Treta Brahmin; 16 of his house saved','treta'],
+ ['Indra Mati','Dwapar queen; defeats Kal twice','dwapar'],['Chandra Vijay','Her husband; saved by her request','dwapar'],['Supach Sudarshan','Outcaste saint; rings the bell in the sky','sudarshan'],['Yudhishthira, Krishna, Arjuna','Mahabharata figures, read as Kal’s play','sudarshan'],
+ ['Indradaman','King of Orissa; builds Jagannath','jagannath'],['The Ocean','Seeks revenge on Rama; floods Dwarka','jagannath'],['Rai Banke Ji, Sahte Ji, Chatur Bhuj','Three of the four Kali Yuga gurus','births'],['Dharam Das','Kabir’s successor; once Sukrit, Har, Kulpati, Chandan Sahu, Niru','births'],['Amin','Dharam Das’s wife; once Lakshmi, Maheshwari, Udha, Nima','births'],['Narayan Das','Dharam Das’s son; Kal’s messenger Mritu Andha','c-arti'],['Roop Das','Of Dharam Das’s household','c-arti'],['Chudamani / Muktamuni','Dharam Das’s son; first of the 42 Embodiments','chudamani'],
+ ['Rambh, Kurambh, Jay, Vijay','Kal’s four messengers','messengers'],['Garpat','Jay’s son','messengers'],['Hang Doot','Messenger who will split Dharam Das’s family','nadbind'],['Kamal','Kabir’s son; has the messenger within','nadbind'],['Gargin','Rejected Nad and the Word','nadbind'],['Prahlad','Steadfast under torture','parmarth']];
+P({id:'people',sec:'ref',title:'Who’s who',nav:'Who’s who',html:()=>
+'<p class="lead">Everyone in Kabir’s text, with the page of this guide where they appear. The edition’s own cast list is on '+PG(45,55)+'.</p>'+
+TBL(['Name','Who they are','Read'],PEOPLE.map(r=>[r[0],r[1],'{{'+r[2]+'}}']))+
+'<h2>The editor’s lists</h2><p>Pages 50–55 also list people named in the editor’s notes: saints and teachers he regards as genuine (from Kabir, Nanak and Rumi to Sawan Singh and Kirpal Singh), and a list of people and groups he regards as false. Those judgements are his.</p>'});
+
+P({id:'glossary',sec:'ref',title:'Glossary',nav:'Glossary',html:()=>
+'<p class="lead">Every term used across the guide, alphabetically. Tap a dotted word anywhere to see its entry in place.</p><dl class="gloss">'+
+Object.keys(GLOSSARY).sort((a,b)=>GLOSSARY[a].t.localeCompare(GLOSSARY[b].t)).map(k=>'<dt>'+GLOSSARY[k].t+'</dt><dd>'+GLOSSARY[k].d+'</dd>').join('')+'</dl>'});
+
+P({id:'perspectives',sec:'ref',title:'Perspectives and caveats',nav:'Perspectives',html:
+'<p class="lead">This guide explains the book on its own terms. Here is how it looks from outside, so it can be read with clear eyes.</p>'+
+'<h2>Date and authorship</h2><p>The Anurag Sagar is attributed to Kabir (traditionally 1398–1518) but is preserved by the Dharamdasi branch of the Kabir Panth as part of the larger Kabir Sagar. Scholars generally date it well after Kabir and read it as a sectarian text; the Kabir of the Bijak and the Guru Granth Sahib does not tell this cosmology.</p>'+
+'<h2>Hindu traditions</h2><ul><li>Vaishnavas hold Vishnu or Krishna to be the Supreme Lord, and the Gita his highest teaching.</li><li>Shaivas hold Shiva supreme; Shaktas hold the Goddess supreme.</li><li>For most Hindus the Vedas are revealed scripture, not Kal’s breath.</li></ul><p>The book’s treatment of these is polemical on purpose: it was written to turn devotees from the gods to the Satguru.</p>'+
+'<h2>Within Sant Mat</h2><p>RSSB, Ruhani Satsang, the Kabir Panth and others all read the Anurag Sagar, and differ on who the true successors and Embodiments are. This edition argues for one lineage. The Kar Naino Deedar roadmap follows the RSSB line.</p>'+
+'<h2>What can be checked</h2><p>None of the cosmic claims can be settled by outside evidence. The book itself asks the reader to “test the Shabd” rather than believe it.</p>'});
+
+P({id:'about',sec:'ref',title:'About this guide and edition',nav:'About',html:
+'<p class="lead">What this guide is, what it is based on, and what it is not.</p>'+
+TBL(['',''],[['Edition','The Anurag Sagar, Kabir (The Eternal Traveller), edited by Bhai Jamal, first edition 2008; 720-page PDF'],['Licence','Creative Commons Attribution-NonCommercial-NoDerivs 3.0: share unaltered, credit the editor, not for money'],['The PDF here','The original file, unchanged: <a href="'+PDF+'" target="_blank" rel="noopener">open it</a>'],['This guide','A reading guide written for Sabh Mahi Jot: summaries, maps and notes in its own words, with page links into the original. It is not a translation or an edition of the text'],['Not covered','The editor’s commentary is summarised but not reproduced; his judgements on named people are not repeated']])+
+'<p>Back to the {{home|overview}}, or the <a href="./">library</a>.</p>'});
+
+</script>
+<script>
+(function(){
+  const byId={}; PAGES.forEach((p,i)=>{p.i=i;byId[p.id]=p;});
+  const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function expand(h){
+    h=h.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g,(m,id,lab)=>{const g=GLOSSARY[id];if(!g)return lab||id;return '<a class="gl" data-g="'+id+'" href="#glossary">'+(lab||g.t)+'</a>';});
+    h=h.replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g,(m,id,lab)=>{const p=byId[id];return '<a href="#'+id+'">'+(lab||(p?p.title:id))+'</a>';});
+    return h;
+  }
+  // nav
+  const side=document.getElementById('side');
+  let navHtml='';
+  SECTIONS.forEach(sec=>{
+    const ps=PAGES.filter(p=>p.sec===sec.id); if(!ps.length)return;
+    navHtml+='<details data-sec="'+sec.id+'"'+(sec.open?' open':'')+'><summary>'+sec.title+'</summary>';
+    let g=null;
+    ps.forEach(p=>{ if(p.group&&p.group!==g){g=p.group;navHtml+='<div class="grp">'+g+'</div>';} navHtml+='<a href="#'+p.id+'" data-id="'+p.id+'">'+(p.nav||p.title)+'</a>'; });
+    navHtml+='</details>';
+  });
+  side.innerHTML=navHtml;
+  // plain text index
+  const tmp=document.createElement('div');
+  PAGES.forEach(p=>{tmp.innerHTML=expand(p.html());p.text=(tmp.textContent||'').replace(/\s+/g,' ');});
+  // render
+  const art=document.getElementById('art'),toc=document.getElementById('toc');
+  function render(){
+    let id=(location.hash||'#home').slice(1); if(!byId[id]) id='home';
+    const p=byId[id], sec=SECTIONS.find(s=>s.id===p.sec);
+    let crumbs='<div class="crumbs"><a href="#home">Home</a> › '+sec.title+(p.group?' › '+p.group:'')+'</div>';
+    let body=crumbs+'<h1>'+p.title+'</h1>'+expand(p.html());
+    const prev=PAGES[p.i-1],next=PAGES[p.i+1];
+    body+='<div class="pager">'+(prev?'<a href="#'+prev.id+'"><small>Previous</small>'+prev.title+'</a>':'<span></span>')+(next?'<a class="n" href="#'+next.id+'"><small>Next</small>'+next.title+'</a>':'')+'</div>';
+    art.innerHTML=body;
+    art.querySelectorAll('table').forEach(t=>{if(!t.parentElement.classList.contains('tablewrap')){const w=document.createElement('div');w.className='tablewrap';t.parentNode.insertBefore(w,t);w.appendChild(t);}});
+    if(p.after) p.after(art);
+    // toc
+    const hs=[...art.querySelectorAll('h2,h3')];
+    toc.innerHTML=hs.length?'<h4>On this page</h4>'+hs.map((h,k)=>{h.id='h'+k;return '<a href="#'+id+'" data-k="'+k+'" class="'+h.tagName.toLowerCase()+'">'+h.textContent+'</a>';}).join(''):'';
+    // nav state
+    side.querySelectorAll('a.on').forEach(a=>a.classList.remove('on'));
+    const na=side.querySelector('a[data-id="'+id+'"]');
+    if(na){na.classList.add('on');const d=na.closest('details');if(d)d.open=true;}
+    document.title=p.title+' — Anurag Sagar guide';
+    window.scrollTo(0,0); document.body.classList.remove('nav'); hidePop();
+  }
+  toc.addEventListener('click',e=>{const a=e.target.closest('a[data-k]');if(!a)return;e.preventDefault();const h=document.getElementById('h'+a.dataset.k);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});});
+  window.addEventListener('hashchange',render);
+  // glossary popover
+  const pop=document.getElementById('pop');
+  function hidePop(){pop.style.display='none';}
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a.gl');
+    if(a){e.preventDefault();const g=GLOSSARY[a.dataset.g];
+      pop.innerHTML='<b>'+g.t+'</b><p>'+expand(g.d)+'</p><div class="more"><a href="#glossary">Open the full glossary</a><button type="button" id="popx">Close</button></div>';
+      pop.style.display='block';const r=a.getBoundingClientRect();
+      let top=r.bottom+8,left=Math.min(r.left,window.innerWidth-360);
+      if(top+pop.offsetHeight>window.innerHeight-10) top=r.top-pop.offsetHeight-8;
+      pop.style.top=Math.max(10,top)+'px';pop.style.left=Math.max(10,left)+'px';return;}
+    if(!e.target.closest('#pop')||e.target.id==='popx')hidePop();
+  });
+  // mobile nav
+  document.getElementById('menuBtn').onclick=()=>document.body.classList.toggle('nav');
+  document.getElementById('scrim').onclick=()=>document.body.classList.remove('nav');
+  // theme
+  document.getElementById('themeBtn').onclick=()=>{
+    const r=document.documentElement,cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    const nx=cur==='dark'?'light':'dark';r.setAttribute('data-theme',nx);try{localStorage.setItem('as-theme',nx);}catch(e){}
+  };
+  try{const t=localStorage.getItem('as-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
+  // search
+  const q=document.getElementById('q'),res=document.getElementById('res');
+  q.addEventListener('input',()=>{
+    const v=q.value.trim().toLowerCase(); if(v.length<2){res.style.display='none';return;}
+    const hits=[];
+    PAGES.forEach(p=>{const t=p.title.toLowerCase(),x=p.text.toLowerCase();const it=t.indexOf(v),ix=x.indexOf(v);
+      if(it>=0||ix>=0){const s=ix>=0?p.text.slice(Math.max(0,ix-40),ix+80):'';hits.push({p,score:it>=0?0:1,s});}});
+    Object.keys(GLOSSARY).forEach(k=>{const g=GLOSSARY[k];if(g.t.toLowerCase().includes(v))hits.push({p:{id:'glossary',title:'Glossary: '+g.t},score:0.5,s:g.d.replace(/\[\[[^|\]]+\|?([^\]]*)\]\]/g,'$1').replace(/\{\{[^|}]+\|?([^}]*)\}\}/g,'$1')});});
+    hits.sort((a,b)=>a.score-b.score);
+    res.innerHTML=hits.slice(0,25).map(h=>'<a href="#'+h.p.id+'"><b>'+esc(h.p.title)+'</b><span>'+esc(h.s)+'</span></a>').join('')||'<a><b>No matches</b><span>Try a station name like Trikuti, or a term like simran.</span></a>';
+    res.style.display='block';
+  });
+  res.addEventListener('click',()=>{res.style.display='none';q.value='';});
+  document.addEventListener('click',e=>{if(!e.target.closest('.search'))res.style.display='none';});
+  render();
+})();
+</script>
+</body>
+</html>
