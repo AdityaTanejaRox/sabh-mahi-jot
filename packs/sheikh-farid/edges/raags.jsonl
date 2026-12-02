@@ -1,0 +1,3 @@
+{"basis":"text","p":"COMPOSED_IN","props":{"layer":"structural","lines":30},"prov":[{"by":"gurbani-ingest","locus":"farid:8.488.11"}],"s":"farid:person/farid","status":"auto","t":"farid:concept/raag-aasaa","why":"Sheikh Farid: 30 lines in Raag Aasaa"}
+{"basis":"text","p":"COMPOSED_IN","props":{"layer":"structural","lines":28},"prov":[{"by":"gurbani-ingest","locus":"farid:19.794.22"}],"s":"farid:person/farid","status":"auto","t":"farid:concept/raag-soohee","why":"Sheikh Farid: 28 lines in Raag Soohee"}
+{"basis":"text","p":"COMPOSED_IN","props":{"layer":"structural","lines":260},"prov":[{"by":"gurbani-ingest","locus":"farid:41.1377.26"}],"s":"farid:person/farid","status":"auto","t":"farid:concept/salok-fareed-jee","why":"Sheikh Farid: 260 lines in Salok Fareed Jee"}

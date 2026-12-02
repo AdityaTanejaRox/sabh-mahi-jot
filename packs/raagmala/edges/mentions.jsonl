@@ -1,0 +1,4 @@
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"raagmala:51.1429.33","quote":"ੴ"}],"s":"raagmala:51.1429.33","status":"auto","t":"raagmala:concept/ik-oankaar"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"raagmala:51.1429.33","quote":"ਸਤਿਗੁਰ"}],"s":"raagmala:51.1429.33","status":"auto","t":"raagmala:concept/satguru"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"raagmala:51.1429.33","quote":"ਪ੍ਰਸਾਦਿ"}],"s":"raagmala:51.1429.33","status":"auto","t":"raagmala:concept/prasaad"}
+{"basis":"derived","p":"MENTIONS","props":{"layer":"structural","method":"gurbani-lexicon"},"prov":[{"by":"gurbani-ingest","locus":"raagmala:51.1430.34","quote":"ਰਾਮਾ"}],"s":"raagmala:51.1430.34","status":"auto","t":"raagmala:concept/raam"}

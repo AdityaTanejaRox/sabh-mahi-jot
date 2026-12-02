@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "farid",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/farid",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/farid.structure.json",
+      "title": "Sheikh Farid Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "farid",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "sheikh-farid",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The Sufi of Pakpattan: the pain of separation, humility, and the grave that waits for every body.",
+  "title": {
+    "en": "Sheikh Farid Ji",
+    "iast": "Farid",
+    "sa": "ਸ਼ੇਖ ਫਰੀਦ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#a9864f",
+    "accent_light": "#a9864f",
+    "order": 10,
+    "short": "Farid"
+  },
+  "version": "2026-12-02"
+}

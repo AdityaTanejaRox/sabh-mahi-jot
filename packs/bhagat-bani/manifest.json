@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "bhagat",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/bhagat",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/bhagat.structure.json",
+      "title": "Bani of the Bhagats"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "bhagat",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "bhagat-bani",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "Eleven more saints of many castes and regions, from Jaidev to Surdas, gathered by the Guru as one voice of devotion.",
+  "title": {
+    "en": "Bani of the Bhagats",
+    "iast": "Bhagats",
+    "sa": "ਭਗਤ ਬਾਣੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#7a9fd8",
+    "accent_light": "#7a9fd8",
+    "order": 11,
+    "short": "Bhagats"
+  },
+  "version": "2026-12-02"
+}

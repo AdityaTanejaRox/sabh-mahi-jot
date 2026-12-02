@@ -1,0 +1,130 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "ekankaar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "oankaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "raagmala:concept/ik-oankaar",
+      "kind": "concept",
+      "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parsaad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "parsaadee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasaad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "raagmala:concept/prasaad",
+      "kind": "concept",
+      "label": "Gur Prasaad"
+    },
+    {
+      "aliases": [],
+      "id": "raagmala:concept/raagmala",
+      "kind": "concept",
+      "label": "Raagmala"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameeaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "raagmala:concept/raam",
+      "kind": "concept",
+      "label": "Raam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satgur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "raagmala:concept/satguru",
+      "kind": "concept",
+      "label": "Satguru"
+    },
+    {
+      "aliases": [],
+      "id": "raagmala:person/alam",
+      "kind": "person",
+      "label": "Poet Alam"
+    }
+  ]
+}

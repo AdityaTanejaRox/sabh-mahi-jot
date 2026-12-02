@@ -1,0 +1,864 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "anmrit",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmritah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmritai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmrito",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/amrit",
+      "kind": "concept",
+      "label": "Amrit"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aanand",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanandah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanandai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanando",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anandah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anandai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anando",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/anand",
+      "kind": "concept",
+      "label": "Anand"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhagat",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhagatn",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhagtee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/bhagat",
+      "kind": "concept",
+      "label": "Bhagati"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dargaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargaho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/dargah",
+      "kind": "concept",
+      "label": "Dargah"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharmah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/dharam",
+      "kind": "concept",
+      "label": "Dharam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gopaalah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gopaalai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gopaalo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/gopaal",
+      "kind": "concept",
+      "label": "Gopaal"
+    },
+    {
+      "aliases": [
+        {
+          "a": "har",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hare",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "haree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "harihaan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/hari",
+      "kind": "concept",
+      "label": "Hari"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ekankaar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "oankaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/ik-oankaar",
+      "kind": "concept",
+      "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jamdoot",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "jamdootaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "jamkaal",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/jam",
+      "kind": "concept",
+      "label": "Jam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jotee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/jot",
+      "kind": "concept",
+      "label": "Jot"
+    },
+    {
+      "aliases": [],
+      "id": "sikh:concept/kaal",
+      "kind": "concept",
+      "label": "Kaal"
+    },
+    {
+      "aliases": [],
+      "id": "sikh:concept/kaam",
+      "kind": "concept",
+      "label": "Kaam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kartaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaaro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "karte",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/kartaar",
+      "kind": "concept",
+      "label": "Kartaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kripaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/kirpaa",
+      "kind": "concept",
+      "label": "Kirpaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karodh",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/krodh",
+      "kind": "concept",
+      "label": "Krodh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "lobhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/lobh",
+      "kind": "concept",
+      "label": "Lobh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manooaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/man",
+      "kind": "concept",
+      "label": "Man"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manmukhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manmukhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manmukho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/manmukh",
+      "kind": "concept",
+      "label": "Manmukh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mohah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "moho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/moh",
+      "kind": "concept",
+      "label": "Moh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naanu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naau",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naavai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/naam",
+      "kind": "concept",
+      "label": "Naam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nadrah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadrai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/nadar",
+      "kind": "concept",
+      "label": "Nadar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "niranjnah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjnai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjno",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/niranjan",
+      "kind": "concept",
+      "label": "Niranjan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prabhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhoo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/prabh",
+      "kind": "concept",
+      "label": "Prabh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parsaad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "parsaadee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasaad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/prasaad",
+      "kind": "concept",
+      "label": "Gur Prasaad"
+    },
+    {
+      "aliases": [],
+      "id": "sikh:concept/raag-raamkalee",
+      "kind": "concept",
+      "label": "Raag Raamkalee"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameeaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/raam",
+      "kind": "concept",
+      "label": "Raam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sabdah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabdai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabde",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabdo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/sabad",
+      "kind": "concept",
+      "label": "Sabad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saach",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saacho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sacho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/sach",
+      "kind": "concept",
+      "label": "Sach"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sahij",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahje",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/sahaj",
+      "kind": "concept",
+      "label": "Sahaj"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satgur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/satguru",
+      "kind": "concept",
+      "label": "Satguru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sev",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sevah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "seviaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/seva",
+      "kind": "concept",
+      "label": "Sevaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "thaakurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "thaakurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "thaakuro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:concept/thaakur",
+      "kind": "concept",
+      "label": "Thaakur"
+    },
+    {
+      "aliases": [
+        {
+          "a": "angad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:person/angad",
+      "kind": "person",
+      "label": "Guru Angad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamdaas",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:person/ramdas",
+      "kind": "person",
+      "label": "Guru Ramdas"
+    },
+    {
+      "aliases": [],
+      "id": "sikh:person/satta-and-balwand",
+      "kind": "person",
+      "label": "Satta and Balwand"
+    },
+    {
+      "aliases": [],
+      "id": "sikh:person/sundar",
+      "kind": "person",
+      "label": "Baba Sundar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gang",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "sikh:place/gangaa",
+      "kind": "place",
+      "label": "Gangaa"
+    }
+  ]
+}

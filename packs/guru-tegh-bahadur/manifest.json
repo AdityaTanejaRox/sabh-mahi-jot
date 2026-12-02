@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "m9",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/m9",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/m9.structure.json",
+      "title": "Guru Tegh Bahadur Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "m9",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "guru-tegh-bahadur",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The ninth Guru: detachment, fearlessness, and the body's brief span against the eternal Name.",
+  "title": {
+    "en": "Guru Tegh Bahadur Ji",
+    "iast": "Mahalla 9",
+    "sa": "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#8a7bd0",
+    "accent_light": "#8a7bd0",
+    "order": 6,
+    "short": "Mahalla 9"
+  },
+  "version": "2026-12-02"
+}

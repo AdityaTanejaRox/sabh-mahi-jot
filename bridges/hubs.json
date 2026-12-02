@@ -1,0 +1,2507 @@
+{
+  "contract": "visvarupa.hubs/1",
+  "hubs": [
+    {
+      "id": "canon:concept/ahankaar",
+      "keys": [
+        "Ahankaar"
+      ],
+      "kind": "concept",
+      "label": "Ahankaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/akaal-purakh",
+      "keys": [
+        "Akaal Purakh"
+      ],
+      "kind": "concept",
+      "label": "Akaal Purakh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m4",
+        "m5",
+        "m9"
+      ]
+    },
+    {
+      "id": "canon:concept/allah",
+      "keys": [
+        "Allah"
+      ],
+      "kind": "concept",
+      "label": "Allah",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "kabir",
+        "m1",
+        "m3",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/amrit",
+      "keys": [
+        "Amrit"
+      ],
+      "kind": "concept",
+      "label": "Amrit",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/anand",
+      "keys": [
+        "Anand"
+      ],
+      "kind": "concept",
+      "label": "Anand",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/bairaag",
+      "keys": [
+        "Bairaag"
+      ],
+      "kind": "concept",
+      "label": "Bairaag",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/bhagati",
+      "keys": [
+        "Bhagati"
+      ],
+      "kind": "concept",
+      "label": "Bhagati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/bhau",
+      "keys": [
+        "Bhau"
+      ],
+      "kind": "concept",
+      "label": "Bhau",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/daiaa",
+      "keys": [
+        "Daiaa"
+      ],
+      "kind": "concept",
+      "label": "Daiaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/dargah",
+      "keys": [
+        "Dargah"
+      ],
+      "kind": "concept",
+      "label": "Dargah",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/dharam",
+      "keys": [
+        "Dharam"
+      ],
+      "kind": "concept",
+      "label": "Dharam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/dhiaan",
+      "keys": [
+        "Dhiaan"
+      ],
+      "kind": "concept",
+      "label": "Dhiaan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/doojaa-bhaau",
+      "keys": [
+        "Doojaa Bhaau"
+      ],
+      "kind": "concept",
+      "label": "Doojaa Bhaau",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/giaan",
+      "keys": [
+        "Giaan"
+      ],
+      "kind": "concept",
+      "label": "Giaan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/gobind",
+      "keys": [
+        "Gobind"
+      ],
+      "kind": "concept",
+      "label": "Gobind",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/gopaal",
+      "keys": [
+        "Gopaal"
+      ],
+      "kind": "concept",
+      "label": "Gopaal",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/gur-prasaad",
+      "keys": [
+        "Gur Prasaad"
+      ],
+      "kind": "concept",
+      "label": "Gur Prasaad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "raagmala",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/gurmukh",
+      "keys": [
+        "Gurmukh"
+      ],
+      "kind": "concept",
+      "label": "Gurmukh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9"
+      ]
+    },
+    {
+      "id": "canon:concept/halemi",
+      "keys": [
+        "Halemi"
+      ],
+      "kind": "concept",
+      "label": "Halemi",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/hari",
+      "keys": [
+        "Hari"
+      ],
+      "kind": "concept",
+      "label": "Hari",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/haumai",
+      "keys": [
+        "Haumai"
+      ],
+      "kind": "concept",
+      "label": "Haumai",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/hukam",
+      "keys": [
+        "Hukam"
+      ],
+      "kind": "concept",
+      "label": "Hukam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/ik-oankaar",
+      "keys": [
+        "Ik Oankaar"
+      ],
+      "kind": "concept",
+      "label": "Ik Oankaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "raagmala",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/jam",
+      "keys": [
+        "Jam"
+      ],
+      "kind": "concept",
+      "label": "Jam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/jot",
+      "keys": [
+        "Jot"
+      ],
+      "kind": "concept",
+      "label": "Jot",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/kaal",
+      "keys": [
+        "Kaal"
+      ],
+      "kind": "concept",
+      "label": "Kaal",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/kaam",
+      "keys": [
+        "Kaam"
+      ],
+      "kind": "concept",
+      "label": "Kaam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/karam",
+      "keys": [
+        "Karam"
+      ],
+      "kind": "concept",
+      "label": "Karam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/kartaar",
+      "keys": [
+        "Kartaar"
+      ],
+      "kind": "concept",
+      "label": "Kartaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/khudaa",
+      "keys": [
+        "Khudaa"
+      ],
+      "kind": "concept",
+      "label": "Khudaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "kabir",
+        "m1",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/kirpaa",
+      "keys": [
+        "Kirpaa"
+      ],
+      "kind": "concept",
+      "label": "Kirpaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/krodh",
+      "keys": [
+        "Krodh"
+      ],
+      "kind": "concept",
+      "label": "Krodh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/lobh",
+      "keys": [
+        "Lobh"
+      ],
+      "kind": "concept",
+      "label": "Lobh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/maadho",
+      "keys": [
+        "Maadho"
+      ],
+      "kind": "concept",
+      "label": "Maadho",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/maaiaa",
+      "keys": [
+        "Maaiaa"
+      ],
+      "kind": "concept",
+      "label": "Maaiaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/man",
+      "keys": [
+        "Man"
+      ],
+      "kind": "concept",
+      "label": "Man",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/manmukh",
+      "keys": [
+        "Manmukh"
+      ],
+      "kind": "concept",
+      "label": "Manmukh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/moh",
+      "keys": [
+        "Moh"
+      ],
+      "kind": "concept",
+      "label": "Moh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/mukti",
+      "keys": [
+        "Mukti"
+      ],
+      "kind": "concept",
+      "label": "Mukti",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/muraar",
+      "keys": [
+        "Muraar"
+      ],
+      "kind": "concept",
+      "label": "Muraar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/naam",
+      "keys": [
+        "Naam"
+      ],
+      "kind": "concept",
+      "label": "Naam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/naaraaein",
+      "keys": [
+        "Naaraaein"
+      ],
+      "kind": "concept",
+      "label": "Naaraaein",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/nadar",
+      "keys": [
+        "Nadar"
+      ],
+      "kind": "concept",
+      "label": "Nadar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/niranjan",
+      "keys": [
+        "Niranjan"
+      ],
+      "kind": "concept",
+      "label": "Niranjan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/prabh",
+      "keys": [
+        "Prabh"
+      ],
+      "kind": "concept",
+      "label": "Prabh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/prem",
+      "keys": [
+        "Prem"
+      ],
+      "kind": "concept",
+      "label": "Prem",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-aasaa",
+      "keys": [
+        "Raag Aasaa"
+      ],
+      "kind": "concept",
+      "label": "Raag Aasaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-bairaaree",
+      "keys": [
+        "Raag Bairaaree"
+      ],
+      "kind": "concept",
+      "label": "Raag Bairaaree",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-basant",
+      "keys": [
+        "Raag Basant"
+      ],
+      "kind": "concept",
+      "label": "Raag Basant",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-bhairao",
+      "keys": [
+        "Raag Bhairao"
+      ],
+      "kind": "concept",
+      "label": "Raag Bhairao",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-bihaagraa",
+      "keys": [
+        "Raag Bihaagraa"
+      ],
+      "kind": "concept",
+      "label": "Raag Bihaagraa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-bilaaval",
+      "keys": [
+        "Raag Bilaaval"
+      ],
+      "kind": "concept",
+      "label": "Raag Bilaaval",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-dayv-gandhaaree",
+      "keys": [
+        "Raag Dayv Gandhaaree"
+      ],
+      "kind": "concept",
+      "label": "Raag Dayv Gandhaaree",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "m9"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-dhanaasree",
+      "keys": [
+        "Raag Dhanaasree"
+      ],
+      "kind": "concept",
+      "label": "Raag Dhanaasree",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-gauree",
+      "keys": [
+        "Raag Gauree"
+      ],
+      "kind": "concept",
+      "label": "Raag Gauree",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-gond",
+      "keys": [
+        "Raag Gond"
+      ],
+      "kind": "concept",
+      "label": "Raag Gond",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-gujri",
+      "keys": [
+        "Raag Gujri"
+      ],
+      "kind": "concept",
+      "label": "Raag Gujri",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-jaithsree",
+      "keys": [
+        "Raag Jaithsree"
+      ],
+      "kind": "concept",
+      "label": "Raag Jaithsree",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "m9",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-kaanraa",
+      "keys": [
+        "Raag Kaanraa"
+      ],
+      "kind": "concept",
+      "label": "Raag Kaanraa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-kalyaan",
+      "keys": [
+        "Raag Kalyaan"
+      ],
+      "kind": "concept",
+      "label": "Raag Kalyaan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-kaydaaraa",
+      "keys": [
+        "Raag Kaydaaraa"
+      ],
+      "kind": "concept",
+      "label": "Raag Kaydaaraa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-maajh",
+      "keys": [
+        "Raag Maajh"
+      ],
+      "kind": "concept",
+      "label": "Raag Maajh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-maalee-gauraa",
+      "keys": [
+        "Raag Maalee Gauraa"
+      ],
+      "kind": "concept",
+      "label": "Raag Maalee Gauraa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-maaroo",
+      "keys": [
+        "Raag Maaroo"
+      ],
+      "kind": "concept",
+      "label": "Raag Maaroo",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-malaar",
+      "keys": [
+        "Raag Malaar"
+      ],
+      "kind": "concept",
+      "label": "Raag Malaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-nat-naaraayan",
+      "keys": [
+        "Raag Nat Naaraayan"
+      ],
+      "kind": "concept",
+      "label": "Raag Nat Naaraayan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-prabhaatee",
+      "keys": [
+        "Raag Prabhaatee"
+      ],
+      "kind": "concept",
+      "label": "Raag Prabhaatee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-raamkalee",
+      "keys": [
+        "Raag Raamkalee"
+      ],
+      "kind": "concept",
+      "label": "Raag Raamkalee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-saarang",
+      "keys": [
+        "Raag Saarang"
+      ],
+      "kind": "concept",
+      "label": "Raag Saarang",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-soohee",
+      "keys": [
+        "Raag Soohee"
+      ],
+      "kind": "concept",
+      "label": "Raag Soohee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-sorath",
+      "keys": [
+        "Raag Sorath"
+      ],
+      "kind": "concept",
+      "label": "Raag Sorath",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-tilang",
+      "keys": [
+        "Raag Tilang"
+      ],
+      "kind": "concept",
+      "label": "Raag Tilang",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-todee",
+      "keys": [
+        "Raag Todee"
+      ],
+      "kind": "concept",
+      "label": "Raag Todee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-tukhaari",
+      "keys": [
+        "Raag Tukhaari"
+      ],
+      "kind": "concept",
+      "label": "Raag Tukhaari",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raag-vadhans",
+      "keys": [
+        "Raag Vadhans"
+      ],
+      "kind": "concept",
+      "label": "Raag Vadhans",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/raam",
+      "keys": [
+        "Raam"
+      ],
+      "kind": "concept",
+      "label": "Raam",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "raagmala",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/saadh-sangat",
+      "keys": [
+        "Saadh Sangat"
+      ],
+      "kind": "concept",
+      "label": "Saadh Sangat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/sabad",
+      "keys": [
+        "Sabad"
+      ],
+      "kind": "concept",
+      "label": "Sabad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/sach",
+      "keys": [
+        "Sach"
+      ],
+      "kind": "concept",
+      "label": "Sach",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/sahaj",
+      "keys": [
+        "Sahaj"
+      ],
+      "kind": "concept",
+      "label": "Sahaj",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/salok-fareed-jee",
+      "keys": [
+        "Salok Fareed Jee"
+      ],
+      "kind": "concept",
+      "label": "Salok Fareed Jee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "m3",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/salok-kabeer-jee",
+      "keys": [
+        "Salok Kabeer Jee"
+      ],
+      "kind": "concept",
+      "label": "Salok Kabeer Jee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m3",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/salok-sehshkritee",
+      "keys": [
+        "Salok Sehshkritee"
+      ],
+      "kind": "concept",
+      "label": "Salok Sehshkritee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/salok-vaaran-thay-vadheek",
+      "keys": [
+        "Salok Vaaran Thay Vadheek"
+      ],
+      "kind": "concept",
+      "label": "Salok Vaaran Thay Vadheek",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/sangat",
+      "keys": [
+        "Sangat"
+      ],
+      "kind": "concept",
+      "label": "Sangat",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/santokh",
+      "keys": [
+        "Santokh"
+      ],
+      "kind": "concept",
+      "label": "Santokh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/satguru",
+      "keys": [
+        "Satguru"
+      ],
+      "kind": "concept",
+      "label": "Satguru",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "farid",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "raagmala",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/sevaa",
+      "keys": [
+        "Sevaa"
+      ],
+      "kind": "concept",
+      "label": "Sevaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/simran",
+      "keys": [
+        "Simran"
+      ],
+      "kind": "concept",
+      "label": "Simran",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/siree-raag",
+      "keys": [
+        "Siree Raag"
+      ],
+      "kind": "concept",
+      "label": "Siree Raag",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:concept/so-dar",
+      "keys": [
+        "So Dar"
+      ],
+      "kind": "concept",
+      "label": "So Dar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/so-purakh",
+      "keys": [
+        "So Purakh"
+      ],
+      "kind": "concept",
+      "label": "So Purakh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/sohila",
+      "keys": [
+        "Sohila"
+      ],
+      "kind": "concept",
+      "label": "Sohila",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/thaakur",
+      "keys": [
+        "Thaakur"
+      ],
+      "kind": "concept",
+      "label": "Thaakur",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:concept/trai-gun",
+      "keys": [
+        "Trai Gun"
+      ],
+      "kind": "concept",
+      "label": "Trai Gun",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:concept/vismaad",
+      "keys": [
+        "Vismaad"
+      ],
+      "kind": "concept",
+      "label": "Vismaad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m1",
+        "m3",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/ajaamal",
+      "keys": [
+        "Ajaamal"
+      ],
+      "kind": "person",
+      "label": "Ajaamal",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5",
+        "m9",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/baalmeek",
+      "keys": [
+        "Baalmeek"
+      ],
+      "kind": "person",
+      "label": "Baalmeek",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-dhanna",
+      "keys": [
+        "Bhagat Dhanna"
+      ],
+      "kind": "person",
+      "label": "Bhagat Dhanna",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-jaidev",
+      "keys": [
+        "Bhagat Jaidev"
+      ],
+      "kind": "person",
+      "label": "Bhagat Jaidev",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-kabir",
+      "keys": [
+        "Bhagat Kabir"
+      ],
+      "kind": "person",
+      "label": "Bhagat Kabir",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-namdev",
+      "keys": [
+        "Bhagat Namdev"
+      ],
+      "kind": "person",
+      "label": "Bhagat Namdev",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-ravidas",
+      "keys": [
+        "Bhagat Ravidas"
+      ],
+      "kind": "person",
+      "label": "Bhagat Ravidas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-sain",
+      "keys": [
+        "Bhagat Sain"
+      ],
+      "kind": "person",
+      "label": "Bhagat Sain",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "m1",
+        "m4",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/bhagat-trilochan",
+      "keys": [
+        "Bhagat Trilochan"
+      ],
+      "kind": "person",
+      "label": "Bhagat Trilochan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/biaas",
+      "keys": [
+        "Biaas"
+      ],
+      "kind": "person",
+      "label": "Biaas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m5",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/bidar",
+      "keys": [
+        "Bidar"
+      ],
+      "kind": "person",
+      "label": "Bidar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/bisan",
+      "keys": [
+        "Bisan"
+      ],
+      "kind": "person",
+      "label": "Bisan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/brahmaa",
+      "keys": [
+        "Brahmaa"
+      ],
+      "kind": "person",
+      "label": "Brahmaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/dhroo",
+      "keys": [
+        "Dhroo"
+      ],
+      "kind": "person",
+      "label": "Dhroo",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/dropati",
+      "keys": [
+        "Dropati"
+      ],
+      "kind": "person",
+      "label": "Dropati",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/ganikaa",
+      "keys": [
+        "Ganikaa"
+      ],
+      "kind": "person",
+      "label": "Ganikaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/gorakh",
+      "keys": [
+        "Gorakh"
+      ],
+      "kind": "person",
+      "label": "Gorakh",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m4",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/guru-amardas",
+      "keys": [
+        "Guru Amardas"
+      ],
+      "kind": "person",
+      "label": "Guru Amardas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m3"
+      ]
+    },
+    {
+      "id": "canon:person/guru-angad",
+      "keys": [
+        "Guru Angad"
+      ],
+      "kind": "person",
+      "label": "Guru Angad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m2",
+        "m4",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:person/guru-ramdas",
+      "keys": [
+        "Guru Ramdas"
+      ],
+      "kind": "person",
+      "label": "Guru Ramdas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m4",
+        "m5",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:person/harnaakhas",
+      "keys": [
+        "Harnaakhas"
+      ],
+      "kind": "person",
+      "label": "Harnaakhas",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/ind",
+      "keys": [
+        "Ind"
+      ],
+      "kind": "person",
+      "label": "Ind",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:person/janak",
+      "keys": [
+        "Janak"
+      ],
+      "kind": "person",
+      "label": "Janak",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m1",
+        "m4"
+      ]
+    },
+    {
+      "id": "canon:person/kans",
+      "keys": [
+        "Kans"
+      ],
+      "kind": "person",
+      "label": "Kans",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m1",
+        "m4",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/krisan",
+      "keys": [
+        "Krisan"
+      ],
+      "kind": "person",
+      "label": "Krisan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/mahes",
+      "keys": [
+        "Mahes"
+      ],
+      "kind": "person",
+      "label": "Mahes",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/naarad",
+      "keys": [
+        "Naarad"
+      ],
+      "kind": "person",
+      "label": "Naarad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/prahlaad",
+      "keys": [
+        "Prahlaad"
+      ],
+      "kind": "person",
+      "label": "Prahlaad",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/raavan",
+      "keys": [
+        "Raavan"
+      ],
+      "kind": "person",
+      "label": "Raavan",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:person/sheikh-farid",
+      "keys": [
+        "Sheikh Farid"
+      ],
+      "kind": "person",
+      "label": "Sheikh Farid",
+      "origin": "auto-cross-text",
+      "packs": [
+        "farid",
+        "m3",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:person/sudaamaa",
+      "keys": [
+        "Sudaamaa"
+      ],
+      "kind": "person",
+      "label": "Sudaamaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/baikunth",
+      "keys": [
+        "Baikunth"
+      ],
+      "kind": "place",
+      "label": "Baikunth",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m4",
+        "m5",
+        "m9",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/gaiaa",
+      "keys": [
+        "Gaiaa"
+      ],
+      "kind": "place",
+      "label": "Gaiaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "farid",
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev",
+        "ravidas"
+      ]
+    },
+    {
+      "id": "canon:place/gangaa",
+      "keys": [
+        "Gangaa"
+      ],
+      "kind": "place",
+      "label": "Gangaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m4",
+        "m5",
+        "namdev",
+        "sikh"
+      ]
+    },
+    {
+      "id": "canon:place/jamunaa",
+      "keys": [
+        "Jamunaa"
+      ],
+      "kind": "place",
+      "label": "Jamunaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "kabir",
+        "m1",
+        "m4",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/kaasee",
+      "keys": [
+        "Kaasee"
+      ],
+      "kind": "place",
+      "label": "Kaasee",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/kedaar",
+      "keys": [
+        "Kedaar"
+      ],
+      "kind": "place",
+      "label": "Kedaar",
+      "origin": "auto-cross-text",
+      "packs": [
+        "m4",
+        "m5",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/lankaa",
+      "keys": [
+        "Lankaa"
+      ],
+      "kind": "place",
+      "label": "Lankaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhagat",
+        "kabir",
+        "m1",
+        "namdev"
+      ]
+    },
+    {
+      "id": "canon:place/makaa",
+      "keys": [
+        "Makaa"
+      ],
+      "kind": "place",
+      "label": "Makaa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:place/mathuraa",
+      "keys": [
+        "Mathuraa"
+      ],
+      "kind": "place",
+      "label": "Mathuraa",
+      "origin": "auto-cross-text",
+      "packs": [
+        "bhatt",
+        "m5"
+      ]
+    },
+    {
+      "id": "canon:place/sumer",
+      "keys": [
+        "Sumer"
+      ],
+      "kind": "place",
+      "label": "Sumer",
+      "origin": "auto-cross-text",
+      "packs": [
+        "kabir",
+        "m4",
+        "m5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1974 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "ahankaarah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahankaarai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahankaaree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ahankaaro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/ahankaar",
+      "kind": "concept",
+      "label": "Ahankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "akaal moorat",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/akaal-purakh",
+      "kind": "concept",
+      "label": "Akaal Purakh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "anmrit",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmritah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmritai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anmrito",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/amrit",
+      "kind": "concept",
+      "label": "Amrit"
+    },
+    {
+      "aliases": [
+        {
+          "a": "aanand",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanandah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanandai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "aanando",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anandah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anandai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "anando",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/anand",
+      "kind": "concept",
+      "label": "Anand"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bairaagah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bairaagai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bairaagan",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bairaagee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bairaago",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/bairaag",
+      "kind": "concept",
+      "label": "Bairaag"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhagat",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhagatn",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhagtee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/bhagat",
+      "kind": "concept",
+      "label": "Bhagati"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bhai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/bhau",
+      "kind": "concept",
+      "label": "Bhau"
+    },
+    {
+      "aliases": [
+        {
+          "a": "daiaal",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/daiaa",
+      "kind": "concept",
+      "label": "Daiaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dargaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargaho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/dargah",
+      "kind": "concept",
+      "label": "Dargah"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharmah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/dharam",
+      "kind": "concept",
+      "label": "Dharam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhiaaeeai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhiaai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhiaanah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhiaanai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhiaano",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhiaavah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/dhiaan",
+      "kind": "concept",
+      "label": "Dhiaan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "doojai bhaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/doojaa-bhaau",
+      "kind": "concept",
+      "label": "Doojaa Bhaau"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gobid",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gobindo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govind",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "govindo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/gobind",
+      "kind": "concept",
+      "label": "Gobind"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gopaalah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gopaalai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gopaalo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/gopaal",
+      "kind": "concept",
+      "label": "Gopaal"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gurmukhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukhe",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/gurmukh",
+      "kind": "concept",
+      "label": "Gurmukh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "giaanah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "giaanai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "giaanee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "giaano",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/gyaan",
+      "kind": "concept",
+      "label": "Giaan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "har",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hare",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "haree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "harihaan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/hari",
+      "kind": "concept",
+      "label": "Hari"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hau",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/haumai",
+      "kind": "concept",
+      "label": "Haumai"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hukmah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukme",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "hukmo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/hukam",
+      "kind": "concept",
+      "label": "Hukam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ekankaar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "oankaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/ik-oankaar",
+      "kind": "concept",
+      "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jamdoot",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "jamdootaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "jamkaal",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/jam",
+      "kind": "concept",
+      "label": "Jam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jotee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/jot",
+      "kind": "concept",
+      "label": "Jot"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/kaal",
+      "kind": "concept",
+      "label": "Kaal"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/kaam",
+      "kind": "concept",
+      "label": "Kaam"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/karam",
+      "kind": "concept",
+      "label": "Karam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kartaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaarai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kartaaro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "karte",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/kartaar",
+      "kind": "concept",
+      "label": "Kartaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kripaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/kirpaa",
+      "kind": "concept",
+      "label": "Kirpaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "karodh",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "krodho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/krodh",
+      "kind": "concept",
+      "label": "Krodh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "lobhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "lobho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/lobh",
+      "kind": "concept",
+      "label": "Lobh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maadhu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "maadhve",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/maadho",
+      "kind": "concept",
+      "label": "Maadho"
+    },
+    {
+      "aliases": [
+        {
+          "a": "maaiaan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/maaiaa",
+      "kind": "concept",
+      "label": "Maaiaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manooaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/man",
+      "kind": "concept",
+      "label": "Man"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manmukhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manmukhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manmukho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/manmukh",
+      "kind": "concept",
+      "label": "Manmukh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mohah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "mohai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "moho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/moh",
+      "kind": "concept",
+      "label": "Moh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "mukat",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "muktee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/mukti",
+      "kind": "concept",
+      "label": "Mukti"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muraare",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "muraaree",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/muraar",
+      "kind": "concept",
+      "label": "Muraar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naanu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naau",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naavai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/naam",
+      "kind": "concept",
+      "label": "Naam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naaraain",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naaraainah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naaraainai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naaraaino",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naraain",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naraainah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naraainai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naraaino",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/naaraaein",
+      "kind": "concept",
+      "label": "Naaraaein"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nadrah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadrai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/nadar",
+      "kind": "concept",
+      "label": "Nadar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "niranjnah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjnai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "niranjno",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/niranjan",
+      "kind": "concept",
+      "label": "Niranjan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prabhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhoo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/prabh",
+      "kind": "concept",
+      "label": "Prabh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parsaad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "parsaadee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasaad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/prasaad",
+      "kind": "concept",
+      "label": "Gur Prasaad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "preet",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "preetam",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/prem",
+      "kind": "concept",
+      "label": "Prem"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-aasaa",
+      "kind": "concept",
+      "label": "Raag Aasaa"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-bairaaree",
+      "kind": "concept",
+      "label": "Raag Bairaaree"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-basant",
+      "kind": "concept",
+      "label": "Raag Basant"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-bhairao",
+      "kind": "concept",
+      "label": "Raag Bhairao"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-bihaagraa",
+      "kind": "concept",
+      "label": "Raag Bihaagraa"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-bilaaval",
+      "kind": "concept",
+      "label": "Raag Bilaaval"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-dayv-gandhaaree",
+      "kind": "concept",
+      "label": "Raag Dayv Gandhaaree"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-dhanaasree",
+      "kind": "concept",
+      "label": "Raag Dhanaasree"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-gauree",
+      "kind": "concept",
+      "label": "Raag Gauree"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-gond",
+      "kind": "concept",
+      "label": "Raag Gond"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-gujri",
+      "kind": "concept",
+      "label": "Raag Gujri"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-jaithsree",
+      "kind": "concept",
+      "label": "Raag Jaithsree"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-kaanraa",
+      "kind": "concept",
+      "label": "Raag Kaanraa"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-kalyaan",
+      "kind": "concept",
+      "label": "Raag Kalyaan"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-kaydaaraa",
+      "kind": "concept",
+      "label": "Raag Kaydaaraa"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-maajh",
+      "kind": "concept",
+      "label": "Raag Maajh"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-maalee-gauraa",
+      "kind": "concept",
+      "label": "Raag Maalee Gauraa"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-maaroo",
+      "kind": "concept",
+      "label": "Raag Maaroo"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-malaar",
+      "kind": "concept",
+      "label": "Raag Malaar"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-nat-naaraayan",
+      "kind": "concept",
+      "label": "Raag Nat Naaraayan"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-prabhaatee",
+      "kind": "concept",
+      "label": "Raag Prabhaatee"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-raamkalee",
+      "kind": "concept",
+      "label": "Raag Raamkalee"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-saarang",
+      "kind": "concept",
+      "label": "Raag Saarang"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-soohee",
+      "kind": "concept",
+      "label": "Raag Soohee"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-sorath",
+      "kind": "concept",
+      "label": "Raag Sorath"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-tilang",
+      "kind": "concept",
+      "label": "Raag Tilang"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-todee",
+      "kind": "concept",
+      "label": "Raag Todee"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-tukhaari",
+      "kind": "concept",
+      "label": "Raag Tukhaari"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/raag-vadhans",
+      "kind": "concept",
+      "label": "Raag Vadhans"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "raamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameeaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "rameee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/raam",
+      "kind": "concept",
+      "label": "Raam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saadh sang",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saadhsang",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saadhsangat",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/saadh-sangat",
+      "kind": "concept",
+      "label": "Saadh Sangat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sabdah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabdai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabde",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sabdo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "shabdo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/sabad",
+      "kind": "concept",
+      "label": "Sabad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saach",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saacho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sacho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/sach",
+      "kind": "concept",
+      "label": "Sach"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sahij",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahje",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sahjo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/sahaj",
+      "kind": "concept",
+      "label": "Sahaj"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/salok-vaaran-thay-vadheek",
+      "kind": "concept",
+      "label": "Salok Vaaran Thay Vadheek"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sangtah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sangtai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sangto",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satsangat",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/sangat",
+      "kind": "concept",
+      "label": "Sangat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "santokhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "santokhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "santokho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/santokh",
+      "kind": "concept",
+      "label": "Santokh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satgur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/satguru",
+      "kind": "concept",
+      "label": "Satguru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sev",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sevah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "seviaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/seva",
+      "kind": "concept",
+      "label": "Sevaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "simar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simrah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simranah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simranai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simrano",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simrat",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "simreeai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/simran",
+      "kind": "concept",
+      "label": "Simran"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/siree-raag",
+      "kind": "concept",
+      "label": "Siree Raag"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/so-dar",
+      "kind": "concept",
+      "label": "So Dar"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/so-purakh",
+      "kind": "concept",
+      "label": "So Purakh"
+    },
+    {
+      "aliases": [],
+      "id": "m4:concept/sohila",
+      "kind": "concept",
+      "label": "Sohila"
+    },
+    {
+      "aliases": [
+        {
+          "a": "thaakurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "thaakurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "thaakuro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/thaakur",
+      "kind": "concept",
+      "label": "Thaakur"
+    },
+    {
+      "aliases": [
+        {
+          "a": "trai gunee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "traigun",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "trih gun",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:concept/trai-gun",
+      "kind": "concept",
+      "label": "Trai Gun"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/ajaamal",
+      "kind": "person",
+      "label": "Ajaamal"
+    },
+    {
+      "aliases": [
+        {
+          "a": "angad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/angad",
+      "kind": "person",
+      "label": "Guru Angad"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/baalmeek",
+      "kind": "person",
+      "label": "Baalmeek"
+    },
+    {
+      "aliases": [
+        {
+          "a": "bidur",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/bidar",
+      "kind": "person",
+      "label": "Bidar"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/bisan",
+      "kind": "person",
+      "label": "Bisan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "brahmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "brahme",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/brahmaa",
+      "kind": "person",
+      "label": "Brahmaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhannaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhannai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dhanne",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/dhanna",
+      "kind": "person",
+      "label": "Bhagat Dhanna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dhrooa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/dhroo",
+      "kind": "person",
+      "label": "Dhroo"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dropdee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "droptee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/dropati",
+      "kind": "person",
+      "label": "Dropati"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/gorakh",
+      "kind": "person",
+      "label": "Gorakh"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/harnaakhas",
+      "kind": "person",
+      "label": "Harnaakhas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jaideu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "jaidev",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/jaidev",
+      "kind": "person",
+      "label": "Bhagat Jaidev"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/janak",
+      "kind": "person",
+      "label": "Janak"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kabeer",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kabeeraa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/kabir",
+      "kind": "person",
+      "label": "Bhagat Kabir"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/kans",
+      "kind": "person",
+      "label": "Kans"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kisan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/krisan",
+      "kind": "person",
+      "label": "Krisan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "siv",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/mahes",
+      "kind": "person",
+      "label": "Mahes"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/naarad",
+      "kind": "person",
+      "label": "Naarad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naamdea",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamdei",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamdeu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamdev",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/namdev",
+      "kind": "person",
+      "label": "Bhagat Namdev"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prahilaad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/prahlaad",
+      "kind": "person",
+      "label": "Prahlaad"
+    },
+    {
+      "aliases": [],
+      "id": "m4:person/raavan",
+      "kind": "person",
+      "label": "Raavan"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raamdaas",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/ramdas",
+      "kind": "person",
+      "label": "Guru Ramdas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "raidaas",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ravidaas",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "ravidaasaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/ravidas",
+      "kind": "person",
+      "label": "Bhagat Ravidas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sain",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/sain",
+      "kind": "person",
+      "label": "Bhagat Sain"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sudaame",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/sudaamaa",
+      "kind": "person",
+      "label": "Sudaamaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tilochan",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "trilochan",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:person/trilochan",
+      "kind": "person",
+      "label": "Bhagat Trilochan"
+    },
+    {
+      "aliases": [],
+      "id": "m4:place/baikunth",
+      "kind": "place",
+      "label": "Baikunth"
+    },
+    {
+      "aliases": [],
+      "id": "m4:place/gaiaa",
+      "kind": "place",
+      "label": "Gaiaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gang",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:place/gangaa",
+      "kind": "place",
+      "label": "Gangaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jamun",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:place/jamunaa",
+      "kind": "place",
+      "label": "Jamunaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "banaaras",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "banaarsee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "kaansee",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "m4:place/kaasee",
+      "kind": "place",
+      "label": "Kaasee"
+    },
+    {
+      "aliases": [],
+      "id": "m4:place/kedaar",
+      "kind": "place",
+      "label": "Kedaar"
+    },
+    {
+      "aliases": [],
+      "id": "m4:place/sumer",
+      "kind": "place",
+      "label": "Sumer"
+    }
+  ]
+}

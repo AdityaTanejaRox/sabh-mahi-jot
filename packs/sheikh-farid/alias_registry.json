@@ -1,0 +1,485 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "alaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "alah",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/allah",
+      "kind": "concept",
+      "label": "Allah"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dargaah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargahai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dargaho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/dargah",
+      "kind": "concept",
+      "label": "Dargah"
+    },
+    {
+      "aliases": [
+        {
+          "a": "dharmah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "dharmo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/dharam",
+      "kind": "concept",
+      "label": "Dharam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "gurmukhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukhe",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "gurmukho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/gurmukh",
+      "kind": "concept",
+      "label": "Gurmukh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "hau",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/haumai",
+      "kind": "concept",
+      "label": "Haumai"
+    },
+    {
+      "aliases": [
+        {
+          "a": "ekankaar",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "oankaar",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/ik-oankaar",
+      "kind": "concept",
+      "label": "Ik Oankaar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "khudaaee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "khudaai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/khudaa",
+      "kind": "concept",
+      "label": "Khudaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "kripaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/kirpaa",
+      "kind": "concept",
+      "label": "Kirpaa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "manai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "manooaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/man",
+      "kind": "concept",
+      "label": "Man"
+    },
+    {
+      "aliases": [
+        {
+          "a": "naai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naamo",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naanu",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naau",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "naavai",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/naam",
+      "kind": "concept",
+      "label": "Naam"
+    },
+    {
+      "aliases": [
+        {
+          "a": "nadrah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadrai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadree",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "nadro",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/nadar",
+      "kind": "concept",
+      "label": "Nadar"
+    },
+    {
+      "aliases": [
+        {
+          "a": "prabhah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prabhoo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/prabh",
+      "kind": "concept",
+      "label": "Prabh"
+    },
+    {
+      "aliases": [
+        {
+          "a": "parsaad",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "parsaadee",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "prasaad",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/prasaad",
+      "kind": "concept",
+      "label": "Gur Prasaad"
+    },
+    {
+      "aliases": [
+        {
+          "a": "preet",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "preetam",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "premo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/prem",
+      "kind": "concept",
+      "label": "Prem"
+    },
+    {
+      "aliases": [],
+      "id": "farid:concept/raag-aasaa",
+      "kind": "concept",
+      "label": "Raag Aasaa"
+    },
+    {
+      "aliases": [],
+      "id": "farid:concept/raag-soohee",
+      "kind": "concept",
+      "label": "Raag Soohee"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saadh sang",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saadhsang",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saadhsangat",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/saadh-sangat",
+      "kind": "concept",
+      "label": "Saadh Sangat"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saach",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "saacho",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachaa",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sachai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sache",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "sacho",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/sach",
+      "kind": "concept",
+      "label": "Sach"
+    },
+    {
+      "aliases": [],
+      "id": "farid:concept/salok-fareed-jee",
+      "kind": "concept",
+      "label": "Salok Fareed Jee"
+    },
+    {
+      "aliases": [
+        {
+          "a": "satgur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigur",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurah",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satigurai",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguro",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "satiguroo",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:concept/satguru",
+      "kind": "concept",
+      "label": "Satguru"
+    },
+    {
+      "aliases": [
+        {
+          "a": "phareed",
+          "lang": "pa",
+          "t": "inflected"
+        },
+        {
+          "a": "phareedaa",
+          "lang": "pa",
+          "t": "inflected"
+        }
+      ],
+      "id": "farid:person/farid",
+      "kind": "person",
+      "label": "Sheikh Farid"
+    },
+    {
+      "aliases": [],
+      "id": "farid:place/gaiaa",
+      "kind": "place",
+      "label": "Gaiaa"
+    }
+  ]
+}

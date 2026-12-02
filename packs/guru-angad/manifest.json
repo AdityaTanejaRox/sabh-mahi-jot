@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "m2",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/m2",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/m2.structure.json",
+      "title": "Guru Angad Dev Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "m2",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "guru-angad",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The second Guru, Bhai Lehna made Angad, 'a limb' of Nanak: saloks on the Guru's grace and the disciple's surrender.",
+  "title": {
+    "en": "Guru Angad Dev Ji",
+    "iast": "Mahalla 2",
+    "sa": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#c97b4a",
+    "accent_light": "#c97b4a",
+    "order": 2,
+    "short": "Mahalla 2"
+  },
+  "version": "2026-12-02"
+}

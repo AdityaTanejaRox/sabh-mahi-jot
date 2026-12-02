@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "m3",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/m3",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/m3.structure.json",
+      "title": "Guru Amar Das Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "m3",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "guru-amar-das",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The third Guru: the Shabad of the Guru against haumai, and Anand, the bliss of the soul's union.",
+  "title": {
+    "en": "Guru Amar Das Ji",
+    "iast": "Mahalla 3",
+    "sa": "ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#7fa36b",
+    "accent_light": "#7fa36b",
+    "order": 3,
+    "short": "Mahalla 3"
+  },
+  "version": "2026-12-02"
+}

@@ -1,0 +1,62 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Sri Guru Granth Sahib, standard 1,430-ang (saroop) pagination, via the Shabad OS database",
+      "id": "m4",
+      "levels": [
+        "raag",
+        "ang",
+        "pankti"
+      ],
+      "passages": "corpus/m4",
+      "sources": [
+        "src:sggs-shabados"
+      ],
+      "structure": "corpus/m4.structure.json",
+      "title": "Guru Ram Das Ji"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine (raag · ang · pankti)",
+      "L2 shabad authorship and raags",
+      "L2 lexicon-tagged figures, places and ideas"
+    ],
+    "pending": "line-by-line study renderings and the extracted teachings (gloss + queue)"
+  },
+  "id": "m4",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "Gurbani (public); source data MIT"
+  },
+  "slug": "guru-ram-das",
+  "sources": [
+    {
+      "id": "src:sggs-shabados",
+      "lang": "pa",
+      "licence": "MIT (Shabad OS database); Gurbani itself is not copyrighted",
+      "notes": "Primary Gurmukhi only (asset SSA2), vishraam marks removed for display; Shabad OS's third-party translations are not used. Romanisation by deterministic code.",
+      "redistribute": true,
+      "retrieved": "2026-12-02",
+      "role": "primary-text",
+      "sha256": "1f81ec92495214f3fa58e0bd4c203897bff5f2d5ad6033ca66affcf74ff31bc5",
+      "title": "Sri Guru Granth Sahib (Gurmukhi), Shabad OS database",
+      "url": "https://github.com/shabados/database"
+    }
+  ],
+  "thesis": "The fourth Guru: the longing of the soul-bride for Hari, and the Lavan of the wedding with the Lord.",
+  "title": {
+    "en": "Guru Ram Das Ji",
+    "iast": "Mahalla 4",
+    "sa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
+  },
+  "tradition": "gurmat",
+  "ui": {
+    "accent": "#5f9fb4",
+    "accent_light": "#5f9fb4",
+    "order": 4,
+    "short": "Mahalla 4"
+  },
+  "version": "2026-12-02"
+}
